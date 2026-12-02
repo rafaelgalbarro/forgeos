@@ -1,0 +1,321 @@
+<stdin>:3: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+
+=== TELEGRAM: mensajes de operaciones reales (ledger) ===
+2026-11-25T03:00 OANDA | [OANDA] 💱 FX venta AUD_JPY (REAL) 0.01 lotes (1000 uds) @ 105.248 · SL 105.53100 · TP 104.68200 riesgo ≈ 1.62 EUR (2.4%) · apal. 8.8x · M15_EMA_CROSS_fast20_slow50_A2_R2_Sasia M15: cruce EMA20/EMA50 a favor de EMA200 · solo sesión
+2026-11-25T07:00 OANDA | [OANDA] 💱 compra USD_JPY (REAL) 0.01 lotes @ 159.266 · SL 159.043 · TP seguridad 160.159 · riesgo ≈ 1.28 EUR USD/JPY · 4UJ: precio sobre SMA48 y ATR(7) cruza su media de 30 M30
+2026-11-25T07:04 OANDA | [OANDA] 🟢 FX cerrada AUD_JPY (REAL) TP venta 1000 uds 105.248 → 104.682 · P&L 3.25 EUR (2.00R)
+2026-11-25T07:30 OANDA | [OANDA] 🔴 FX cerrada USD_JPY (REAL) RULE compra 1000 uds 159.266 → 159.076 · P&L -1.09 EUR (-0.85R)
+2026-11-25T07:36 KRAKEN | [KRAKEN] 🔴 SHORT EXIT Futures PF_ETHUSD @ 1641.3000 | TREND_PULLBACK_1H_SHORT TAKE_PROFIT lev=2 funding=€-0.0013 net=€0.50
+2026-11-25T07:37 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_NEARUSD 5 @ $2.81 | TREND_PULLBACK_1H_SHORT lev=2 stop=$2.873
+2026-11-25T07:37 KRAKEN | [KRAKEN] 🟢 LONG EXIT Futures PF_SOLUSD @ 67.7900 | BTC_SEASONAL_22UTC STOP_LOSS lev=2 funding=€-0.0003 net=€-0.37
+2026-11-25T07:45 OANDA | [OANDA] 💱 venta USD_JPY (REAL) 0.01 lotes @ 159.048 · SL 159.23 · TP seguridad 158.503 · riesgo ≈ 1.05 EUR USD/JPY · Cruce EMA18/EMA28 confirmado por RVI(10) M15
+2026-11-25T08:00 OANDA | [OANDA] 🔴 FX cerrada USD_JPY (REAL) SL venta 1000 uds 159.048 → 159.232 · P&L -1.06 EUR (-1.01R)
+2026-11-25T08:30 KRAKEN | [KRAKEN] 🔴 SHORT EXIT Futures PF_NEARUSD @ 2.8738 | TREND_PULLBACK_1H_SHORT STOP_LOSS lev=2 funding=€-0.0000 net=€-0.30
+2026-11-25T08:31 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_OPUSD 240 @ $0.07 | TREND_PULLBACK_1H_SHORT lev=2 stop=$0.06961
+2026-11-25T09:00 OANDA | [OANDA] 💱 venta USD_CHF (REAL) 0.01 lotes @ 0.83365 · SL 0.8355 · TP seguridad 0.83087 · riesgo ≈ 2.03 EUR USD/CHF · Envolvente a favor de tendencia en la EMA 20 (EMA20>EMA50) con volumen ≥ 1,5× la media M30
+2026-11-25T12:07 OANDA | [OANDA] 🟢 FX cerrada USD_CHF (REAL) TP venta 1000 uds 0.83365 → 0.83086 · P&L 3.07 EUR (1.51R)
+2026-11-25T12:30 OANDA | [OANDA] 💱 venta USD_JPY (REAL) 0.01 lotes @ 159.248 · SL 159.44 · TP seguridad 158.672 · riesgo ≈ 1.10 EUR USD/JPY · Cruce EMA18/EMA28 confirmado por RVI(10) M15
+2026-11-25T14:15 OANDA | [OANDA] 🔴 FX cerrada USD_JPY (REAL) RULE venta 1000 uds 159.248 → 159.384 · P&L -0.78 EUR (-0.71R)
+2026-11-25T14:35 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_OPUSD 250 @ $0.07 | TREND_PULLBACK_1H_SHORT lev=2 stop=$0.06676
+2026-11-25T15:00 OANDA | [OANDA] 💱 compra USD_JPY (REAL) 0.01 lotes @ 159.244 · SL 158.969 · TP seguridad 160.069 · riesgo ≈ 1.58 EUR USD/JPY · Martillo / estrella fugaz en banda de Bollinger con volumen alto y ADX < 25 (rango) M30
+2026-11-25T15:02 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_ETHUSD 0.009 @ $1662.80 | TREND_PULLBACK_1H_SHORT lev=2 stop=$1691.7
+2026-11-25T15:12 KRAKEN | [KRAKEN] ⚪ Entrada no ejecutada y cancelada: SHORT PF_ETHUSD | TREND_PULLBACK_1H_SHORT
+2026-11-25T15:13 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_XRPUSD 18 @ $0.90 | TREND_PULLBACK_1H_SHORT lev=2 stop=$0.9097
+2026-11-25T16:34 OANDA | [OANDA] 🔴 FX cerrada USD_JPY (REAL) SL compra 1000 uds 159.244 → 158.964 · P&L -1.61 EUR (-1.02R)
+2026-11-25T17:05 KRAKEN | [KRAKEN] 🔴 SHORT EXIT Futures PF_XRPUSD @ 0.9100 | TREND_PULLBACK_1H_SHORT STOP_LOSS lev=2 funding=€0.0002 net=€-0.28
+2026-11-25T17:06 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_HYPEUSD 0.2 @ $58.74 | TREND_PULLBACK_1H_SHORT lev=2 stop=$60.07
+2026-11-25T17:42 KRAKEN | [KRAKEN] 🔴 SHORT EXIT Futures PF_HYPEUSD @ 60.1620 | TREND_PULLBACK_1H_SHORT STOP_LOSS lev=2 funding=€-0.0001 net=€-0.29
+2026-11-25T17:42 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_UNIUSD 3.5 @ $4.67 | TREND_PULLBACK_1H_SHORT lev=2 stop=$4.775
+2026-11-25T21:00 KRAKEN | [KRAKEN] 🔴 SHORT EXIT Futures PF_DOTUSD @ 0.6614 | C40_F26_BULLDOZER_H1 RULE_EXIT lev=2 funding=€-0.0023 net=€0.17
+2026-11-25T21:00 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_NEARUSD 5 @ $3.03 | C40_F27_4UJ_H4 lev=2 stop=$3.2721
+2026-11-25T21:00 KRAKEN | [KRAKEN] 🟢 LONG Futures PF_DOTUSD 24.8 @ $0.66 | C40_F26_BULLDOZER_H1 lev=2 stop=$0.6432
+2026-11-25T21:01 KRAKEN | [KRAKEN] 🟢 LONG Futures PF_XRPUSD 17 @ $0.94 | C40_F24_YEN_H1 lev=2 stop=$0.9199
+2026-11-26T00:00 KRAKEN | [KRAKEN] 🔴 SHORT EXIT Futures PF_NEARUSD @ 3.0577 | C40_F27_4UJ_H4 RULE_EXIT lev=2 funding=€-0.0015 net=€-0.17
+2026-11-26T00:01 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_AAVEUSD 0.17 @ $95.48 | TREND_PULLBACK_1H_SHORT lev=2 stop=$97.45
+2026-11-26T00:11 KRAKEN | [KRAKEN] 🔴 SHORT EXIT Futures PF_UNIUSD @ 4.7810 | TREND_PULLBACK_1H_SHORT STOP_LOSS lev=2 funding=€-0.0007 net=€-0.39
+2026-11-26T00:12 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_OPUSD 236 @ $0.07 | TREND_PULLBACK_1H_SHORT lev=2 stop=$0.07067
+2026-11-26T00:17 KRAKEN | [KRAKEN] 🔴 SHORT EXIT Futures PF_AAVEUSD @ 97.4300 | TREND_PULLBACK_1H_SHORT STOP_LOSS lev=2 funding=€-0.0001 net=€-0.34
+2026-11-26T00:18 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_ETCUSD 2.7 @ $5.95 | TREND_PULLBACK_1H_SHORT lev=2 stop=$6.03
+2026-11-26T00:28 KRAKEN | [KRAKEN] ⚪ Entrada no ejecutada y cancelada: SHORT PF_ETCUSD | TREND_PULLBACK_1H_SHORT
+2026-11-26T00:29 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_ETCUSD 2.7 @ $5.92 | TREND_PULLBACK_1H_SHORT lev=2 stop=$5.998
+2026-11-26T02:40 KRAKEN | [KRAKEN] 🔴 SHORT EXIT Futures PF_OPUSD @ 0.0707 | TREND_PULLBACK_1H_SHORT STOP_LOSS lev=2 funding=€0.0014 net=€-0.27
+2026-11-26T02:41 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_AAVEUSD 0.17 @ $96.50 | TREND_PULLBACK_1H_SHORT lev=2 stop=$98.48
+2026-11-26T06:39 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_OPUSD 239 @ $0.07 | TREND_PULLBACK_1H_SHORT lev=2 stop=$0.0697
+2026-11-26T06:50 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_OPUSD 240 @ $0.07 | TREND_PULLBACK_1H_SHORT lev=2 stop=$0.0694
+2026-11-26T07:01 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_OPUSD 240 @ $0.07 | TREND_PULLBACK_1H_SHORT lev=2 stop=$0.06932
+2026-11-26T08:21 IB | [IB] ✅ [EJECUTADO] 🇪🇺 EUROPA BUY AMS × 1 @ $61.68 📊 Confianza: 65% | MOMENTUM+TECHNICAL 🎯 Stop: $60.45 | Target: $65.38 (+6%) ⏱ 09:21:57 Madrid
+2026-11-26T08:21 IB | [IB] ✅ [EJECUTADO] 🇪🇺 EUROPA BUY AENA × 4 @ $28.14 📊 Confianza: 73% | EU-2 Pullback EMA21 🎯 Stop: $27.20 | Target: $29.10 (+3%) ⏱ 09:21:58 Madrid
+2026-11-26T09:00 OANDA | [OANDA] 💱 venta USD_JPY (REAL) 0.01 lotes @ 159.114 · SL 159.302 · TP seguridad 158.55 · riesgo ≈ 1.08 EUR USD/JPY · MACD doble: precio sobre SMA60, MACD(30,60) > 0 y MACD(6,12) cruza 0 M30
+2026-11-26T10:00 OANDA | [OANDA] 🔴 FX cerrada USD_JPY (REAL) RULE venta 1000 uds 159.114 → 159.235 · P&L -0.69 EUR (-0.64R)
+2026-11-26T10:38 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_UNIUSD 3.4 @ $4.74 | TREND_PULLBACK_1H_SHORT lev=2 stop=$4.844
+2026-11-26T10:49 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_UNIUSD 3.4 @ $4.71 | TREND_PULLBACK_1H_SHORT lev=2 stop=$4.82
+2026-11-26T12:00 KRAKEN | [KRAKEN] 🟢 LONG Futures PF_ADAUSD 110 @ $0.15 | C40_F02_SIDUS_H4 lev=2 stop=$0.14078
+2026-11-26T12:10 KRAKEN | [KRAKEN] ⚪ Entrada no ejecutada y cancelada: LONG PF_ADAUSD | C40_F02_SIDUS_H4
+2026-11-26T12:11 KRAKEN | [KRAKEN] 🟢 LONG Futures PF_ADAUSD 110 @ $0.15 | C40_F02_SIDUS_H4 lev=2 stop=$0.14137
+2026-11-26T14:00 OANDA | [OANDA] 💱 compra GOLD (REAL) 0.001 lotes @ 3571.02 · SL 3544.38 · TP seguridad 3650.93 · riesgo ≈ 2.45 EUR GOLD · MACD doble: precio sobre SMA60, MACD(30,60) > 0 y MACD(6,12) cruza 0 M30
+2026-11-26T15:09 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_AAVEUSD 0.17 @ $92.49 | TREND_PULLBACK_1H_SHORT lev=2 stop=$94.37
+2026-11-26T15:30 OANDA | [OANDA] 💱 compra USD_JPY (REAL) 0.01 lotes @ 159.259 · SL 159.118 · TP seguridad 159.682 · riesgo ≈ 0.81 EUR USD/JPY · MACD doble: precio sobre SMA60, MACD(30,60) > 0 y MACD(6,12) cruza 0 M30
+2026-11-26T18:58 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_OPUSD 235 @ $0.07 | TREND_PULLBACK_1H_SHORT lev=2 stop=$0.07105
+2026-11-26T19:09 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_OPUSD 235 @ $0.07 | TREND_PULLBACK_1H_SHORT lev=2 stop=$0.07101
+2026-11-27T02:00 OANDA | [OANDA] 🟢 FX cerrada GOLD (REAL) TIME compra 0 uds 3571.02 → 3591.35 · P&L 1.76 EUR (0.76R)
+2026-11-27T02:18 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_ZECUSD 0.02 @ $726.35 | TREND_PULLBACK_1H_SHORT lev=2 stop=$747.69
+2026-11-27T02:26 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_AAVEUSD 0.17 @ $96.67 | TREND_PULLBACK_1H_SHORT lev=2 stop=$98.61
+2026-11-27T02:41 KRAKEN | [KRAKEN] 🔴 SHORT EXIT Futures PF_ZECUSD @ 748.2900 | TREND_PULLBACK_1H_SHORT STOP_LOSS lev=2 funding=€-0.0001 net=€-0.45
+2026-11-27T02:42 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_ETCUSD 2.7 @ $6.00 | TREND_PULLBACK_1H_SHORT lev=2 stop=$6.084
+2026-11-27T02:53 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_ETCUSD 2.7 @ $5.99 | TREND_PULLBACK_1H_SHORT lev=2 stop=$6.077
+2026-11-27T03:00 OANDA | [OANDA] 🔴 FX cerrada USD_JPY (REAL) RULE compra 1000 uds 159.259 → 159.174 · P&L -0.45 EUR (-0.60R)
+2026-11-27T03:04 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_ETCUSD 2.7 @ $5.98 | TREND_PULLBACK_1H_SHORT lev=2 stop=$6.064
+2026-11-27T08:18 IB | [IB] ✅ [EJECUTADO] 🇪🇺 EUROPA BUY BBVA × 1 @ $22.13 📊 Confianza: 65% | MOMENTUM 🎯 Stop: $21.69 | Target: $23.46 (+6%) ⏱ 09:18:24 Madrid
+2026-11-27T08:44 IB | [IB] ✅ [EJECUTADO] 🇪🇺 EUROPA BUY IAG × 2 @ $5.30 📊 Confianza: 73% | EU-2 Pullback EMA21 🎯 Stop: $5.16 | Target: $5.49 (+4%) ⏱ 09:44:56 Madrid
+2026-11-27T13:45 OANDA | [OANDA] 💱 compra AUD_USD (REAL) 0.01 lotes @ 0.66595 · SL 0.66496 · TP seguridad 0.66891 · riesgo ≈ 0.90 EUR AUD/USD · Bollinger + RSI(7) en extremo con ADX < 32 (rango) M15
+2026-11-27T14:38 OANDA | [OANDA] 🔴 FX cerrada AUD_USD (REAL) SL compra 1000 uds 0.66595 → 0.66496 · P&L -0.90 EUR (-1.00R)
+2026-11-27T14:42 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_OPUSD 233 @ $0.07 | TREND_PULLBACK_1H_SHORT lev=2 stop=$0.0716
+2026-11-27T15:01 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_AAVEUSD 0.17 @ $92.48 | TREND_PULLBACK_1H_SHORT lev=2 stop=$94.34
+2026-11-27T15:37 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_ETCUSD 2.8 @ $5.86 | TREND_PULLBACK_1H_SHORT lev=2 stop=$5.937
+2026-11-27T16:00 KRAKEN | [KRAKEN] 🟢 LONG EXIT Futures PF_DOTUSD @ 0.6649 | C40_F26_BULLDOZER_H1 RULE_EXIT lev=2 funding=€-0.0204 net=€0.08
+2026-11-28T00:00 KRAKEN | [KRAKEN] 🟢 LONG EXIT Futures PF_ADAUSD @ 0.1483 | C40_F02_SIDUS_H4 RULE_EXIT lev=2 funding=€-0.0033 net=€-0.02
+2026-11-28T00:09 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_UNIUSD 3.3 @ $4.83 | TREND_PULLBACK_1H_SHORT lev=2 stop=$4.942
+2026-11-28T15:38 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_AAVEUSD 0.17 @ $92.74 | TREND_PULLBACK_1H_SHORT lev=2 stop=$94.66
+2026-11-28T18:30 KRAKEN | [KRAKEN] 🟢 LONG Futures PF_DOTUSD 25.7 @ $0.64 | C40_F17_TWO_STOCH_M30 lev=2 stop=$0.6311
+2026-11-29T00:09 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_UNIUSD 3.4 @ $4.69 | TREND_PULLBACK_1H_SHORT lev=2 stop=$4.791
+2026-11-29T06:30 KRAKEN | [KRAKEN] 🟢 LONG EXIT Futures PF_DOTUSD @ 0.6382 | C40_F17_TWO_STOCH_M30 TIME_EXIT lev=2 funding=€-0.0059 net=€0.03
+2026-11-29T15:38 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_AAVEUSD 0.17 @ $92.25 | TREND_PULLBACK_1H_SHORT lev=2 stop=$94.14
+2026-11-29T18:17 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_OPUSD 227 @ $0.07 | TREND_PULLBACK_1H_SHORT lev=2 stop=$0.0731
+2026-11-29T18:28 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_OPUSD 228 @ $0.07 | TREND_PULLBACK_1H_SHORT lev=2 stop=$0.07279
+2026-11-29T21:32 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_OPUSD 236 @ $0.07 | TREND_PULLBACK_1H_SHORT lev=2 stop=$0.07037
+2026-11-30T00:10 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_UNIUSD 3.5 @ $4.65 | TREND_PULLBACK_1H_SHORT lev=2 stop=$4.751
+2026-11-30T02:00 OANDA | [OANDA] 💱 compra EUR_USD (REAL) 0.02 lotes @ 1.09077 · SL 1.09005 · TP seguridad 1.09285 · riesgo ≈ 1.32 EUR EUR/USD · reversión sesión asiática M15 (E1)
+2026-11-30T05:00 OANDA | [OANDA] 🟢 FX cerrada EUR_USD (REAL) TIME compra 2000 uds 1.09077 → 1.09237 · P&L 2.93 EUR (2.22R)
+2026-11-30T08:00 OANDA | [OANDA] 💱 compra AUD_USD (REAL) 0.01 lotes @ 0.66306 · SL 0.66215 · TP seguridad 0.66578 · riesgo ≈ 0.83 EUR AUD/USD · Bollinger + RSI(7) en extremo con ADX < 32 (rango) M15
+2026-11-30T08:33 OANDA | [OANDA] 🔴 FX cerrada AUD_USD (REAL) SL compra 1000 uds 0.66306 → 0.66215 · P&L -0.83 EUR (-1.00R)
+2026-11-30T11:00 OANDA | [OANDA] 💱 venta AUD_NZD (REAL) 0.01 lotes @ 1.2153100000000001 · SL 1.22106 · TP seguridad 1.19805 · riesgo ≈ 2.87 EUR AUD/NZD · Ruptura de Kumo (8,29,34) + giro del AO H4
+2026-11-30T11:01 KRAKEN | [KRAKEN] 🟢 LONG Futures PF_DOTUSD 25.4 @ $0.64 | C40_F26_BULLDOZER_H1 lev=2 stop=$0.6295
+2026-11-30T15:00 OANDA | [OANDA] 💱 compra GOLD (REAL) 0.001 lotes @ 3653.08 · SL 3623.01 · TP seguridad 3698.19 · riesgo ≈ 2.79 EUR GOLD · Envolvente a favor de tendencia en la EMA 20 (EMA20>EMA50) con volumen ≥ 1,5× la media M30
+2026-11-30T21:33 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_AAVEUSD 0.17 @ $93.78 | TREND_PULLBACK_1H_SHORT lev=2 stop=$95.69
+2026-11-30T22:13 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_ETHUSD 0.009 @ $1652.70 | TREND_PULLBACK_1H_SHORT lev=2 stop=$1677.8
+2026-11-30T22:17 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_OPUSD 230 @ $0.07 | TREND_PULLBACK_1H_SHORT lev=2 stop=$0.07185
+2026-11-30T23:17 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_ETCUSD 2.8 @ $5.78 | TREND_PULLBACK_1H_SHORT lev=2 stop=$5.856
+2026-11-30T23:53 OANDA | [OANDA] 🔴 FX cerrada GOLD (REAL) SL compra 0 uds 3653.08 → 3622.95 · P&L -2.88 EUR (-1.00R)
+2026-12-01T00:00 KRAKEN | [KRAKEN] 🟢 LONG Futures PF_NEARUSD 5 @ $3.13 | C40_F27_4UJ_H4 lev=2 stop=$2.9462
+2026-12-01T02:18 KRAKEN | [KRAKEN] 🔴 SHORT EXIT Futures PF_ETHUSD @ 1677.5000 | TREND_PULLBACK_1H_SHORT STOP_LOSS lev=2 funding=€-0.0001 net=€-0.23
+2026-12-01T02:18 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_AAVEUSD 0.16 @ $96.21 | TREND_PULLBACK_1H_SHORT lev=2 stop=$98.16
+2026-12-01T02:21 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_OPUSD 227 @ $0.07 | TREND_PULLBACK_1H_SHORT lev=2 stop=$0.07303
+2026-12-01T02:52 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_XRPUSD 17 @ $0.96 | TREND_PULLBACK_1H_SHORT lev=2 stop=$0.9676
+2026-12-01T04:37 OANDA | [OANDA] 🔴 FX cerrada AUD_NZD (REAL) SL venta 1000 uds 1.2153100000000001 → 1.22109 · P&L -2.94 EUR (-1.01R)
+2026-12-01T09:34 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_OPUSD 223 @ $0.07 | TREND_PULLBACK_1H_SHORT lev=2 stop=$0.07428
+2026-12-01T09:45 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_OPUSD 224 @ $0.07 | TREND_PULLBACK_1H_SHORT lev=2 stop=$0.07394
+2026-12-01T09:56 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_OPUSD 225 @ $0.07 | TREND_PULLBACK_1H_SHORT lev=2 stop=$0.07372
+2026-12-01T14:57 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_ETCUSD 2.8 @ $5.78 | TREND_PULLBACK_1H_SHORT lev=2 stop=$5.856
+2026-12-01T15:08 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_ETCUSD 2.8 @ $5.76 | TREND_PULLBACK_1H_SHORT lev=2 stop=$5.84
+2026-12-01T15:19 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_ETCUSD 2.8 @ $5.74 | TREND_PULLBACK_1H_SHORT lev=2 stop=$5.822
+2026-12-02T02:52 KRAKEN | [KRAKEN] 🔴 SHORT EXIT Futures PF_XRPUSD @ 0.9449 | TREND_PULLBACK_1H_SHORT TIME_EXIT lev=2 funding=€0.0050 net=€0.16
+2026-12-02T02:52 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_UNIUSD 3.3 @ $4.79 | TREND_PULLBACK_1H_SHORT lev=2 stop=$4.902
+2026-12-02T03:00 OANDA | [OANDA] 💱 venta CAD_JPY (REAL) 0.01 lotes @ 112.656 · SL 113.124 · TP seguridad 111.253 · riesgo ≈ 2.68 EUR CAD/JPY · Bollinger + RSI(7) en extremo con ADX < 32 (rango) H4
+2026-12-02T04:00 KRAKEN | [KRAKEN] 🟢 LONG EXIT Futures PF_DOTUSD @ 0.6665 | C40_F26_BULLDOZER_H1 RULE_EXIT lev=2 funding=€-0.0110 net=€0.57
+2026-12-02T07:30 OANDA | [OANDA] 💱 venta US100 (REAL) 0.001 lotes @ 27255.1 · SL 27392.1 · TP seguridad 26844.2 · riesgo ≈ 2.55 EUR US100 · Ruptura de Kumo (8,29,34) + giro del AO M30
+2026-12-02T08:00 KRAKEN | [KRAKEN] 🟢 LONG Futures PF_AAVEUSD 0.16 @ $97.23 | C40_F31_3EMA_STOCH_M30 lev=2 stop=$96.11
+2026-12-02T08:03 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_OPUSD 222 @ $0.07 | TREND_PULLBACK_1H_SHORT lev=2 stop=$0.07444
+2026-12-02T08:10 KRAKEN | [KRAKEN] ⚪ Entrada no ejecutada y cancelada: LONG PF_AAVEUSD | C40_F31_3EMA_STOCH_M30
+2026-12-02T08:11 KRAKEN | [KRAKEN] 🟢 LONG Futures PF_AAVEUSD 0.16 @ $97.94 | C40_F31_3EMA_STOCH_M30 lev=2 stop=$96.81
+2026-12-02T08:14 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_OPUSD 223 @ $0.07 | TREND_PULLBACK_1H_SHORT lev=2 stop=$0.07397
+2026-12-02T09:40 KRAKEN | [KRAKEN] 🟢 LONG EXIT Futures PF_AAVEUSD @ 96.7700 | C40_F31_3EMA_STOCH_M30 STOP_LOSS lev=2 funding=€0.0001 net=€-0.08
+2026-12-02T09:48 OANDA | [OANDA] 🔴 FX cerrada CAD_JPY (REAL) SL venta 1000 uds 112.656 → 113.125 · P&L -2.68 EUR (-1.00R)
+2026-12-02T12:18 OANDA | [OANDA] 🔴 FX cerrada US100 (REAL) SL venta 0 uds 27255.1 → 27392.6 · P&L -2.56 EUR (-1.00R)
+2026-12-02T12:51 KRAKEN | [KRAKEN] 🟢 LONG Futures PF_AAVEUSD 0.16 @ $97.35 | C40_F31_3EMA_STOCH_M30 lev=2 stop=$96.15
+2026-12-02T12:56 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_ETCUSD 2.9 @ $5.57 | TREND_PULLBACK_1H_SHORT lev=2 stop=$5.649
+2026-12-02T13:45 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_XBTUSD 0.0002 @ $59833.00 | TREND_PULLBACK_1H_SHORT lev=2 stop=$60487
+2026-12-02T13:55 KRAKEN | [KRAKEN] ⚪ Entrada no ejecutada y cancelada: SHORT PF_XBTUSD | TREND_PULLBACK_1H_SHORT
+2026-12-02T13:56 KRAKEN | [KRAKEN] 🟢 SHORT Futures PF_XBTUSD 0.0002 @ $59795.00 | TREND_PULLBACK_1H_SHORT lev=2 stop=$60452
+
+=== KRAKEN: diario cripto (reales cerradas y abiertas) ===
+2026-11-25T17:05 TREND_PULLBACK_1H_SHORT PF_XRPUSD short entrada 0.895 salida 0.9099999999999999 motivo STOP_LOSS neto€ -0.278 dur_min 112 mae% None mfe% None 
+2026-11-25T17:06 TREND_PULLBACK_1H_SHORT PF_HYPEUSD short entrada 58.742 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-25T17:42 TREND_PULLBACK_1H_SHORT PF_HYPEUSD short entrada 58.742 salida 60.162 motivo STOP_LOSS neto€ -0.29 dur_min 36 mae% None mfe% None 
+2026-11-25T17:42 TREND_PULLBACK_1H_SHORT PF_UNIUSD short entrada 4.671 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-25T21:00 C40_F26_BULLDOZER_H1 PF_DOTUSD short entrada 0.6685 salida 0.6614 motivo RULE_EXIT neto€ 0.166 dur_min 1969 mae% None mfe% None 
+2026-11-25T21:00 C40_F27_4UJ_H4 PF_NEARUSD short entrada 3.0254 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-25T21:00 C40_F26_BULLDOZER_H1 PF_DOTUSD long entrada 0.6614 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-26T00:00 C40_F27_4UJ_H4 PF_NEARUSD short entrada 3.0254 salida 3.05768 motivo RULE_EXIT neto€ -0.169 dur_min 180 mae% None mfe% None 
+2026-11-26T00:01 TREND_PULLBACK_1H_SHORT PF_AAVEUSD short entrada 95.48 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-26T00:11 TREND_PULLBACK_1H_SHORT PF_UNIUSD short entrada 4.671 salida 4.781 motivo STOP_LOSS neto€ -0.393 dur_min 389 mae% None mfe% None 
+2026-11-26T00:12 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.06961 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-26T00:17 TREND_PULLBACK_1H_SHORT PF_AAVEUSD short entrada 95.48 salida 97.43 motivo STOP_LOSS neto€ -0.34 dur_min 16 mae% None mfe% None 
+2026-11-26T00:18 TREND_PULLBACK_1H_SHORT PF_ETCUSD short entrada 5.951 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-26T00:28 TREND_PULLBACK_1H_SHORT PF_ETCUSD short entrada 5.951 salida 5.951 motivo ENTRY_NOT_FILLED neto€ 0 dur_min 10 mae% None mfe% None 
+2026-11-26T00:29 TREND_PULLBACK_1H_SHORT PF_ETCUSD short entrada 5.917 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-26T02:40 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.06961 salida 0.0707 motivo STOP_LOSS neto€ -0.267 dur_min 148 mae% None mfe% None 
+2026-11-26T02:41 TREND_PULLBACK_1H_SHORT PF_AAVEUSD short entrada 96.5 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-26T03:45 TREND_PULLBACK_1H_SHORT PF_ETCUSD short entrada 5.917 salida 6.001000000000001 motivo STOP_LOSS neto€ -0.238 dur_min 197 mae% None mfe% None 
+2026-11-26T06:39 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.06866 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-26T06:49 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.06866 salida 0.06866 motivo ENTRY_NOT_FILLED neto€ 0 dur_min 10 mae% None mfe% None 
+2026-11-26T06:50 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.06838 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-26T07:00 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.06838 salida 0.06838 motivo ENTRY_NOT_FILLED neto€ 0 dur_min 10 mae% None mfe% None 
+2026-11-26T07:01 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.06828 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-26T10:37 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.06828 salida 0.06933000000000002 motivo STOP_LOSS neto€ -0.263 dur_min 216 mae% None mfe% None 
+2026-11-26T10:38 TREND_PULLBACK_1H_SHORT PF_UNIUSD short entrada 4.738 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-26T10:48 TREND_PULLBACK_1H_SHORT PF_UNIUSD short entrada 4.738 salida 4.738 motivo ENTRY_NOT_FILLED neto€ 0 dur_min 10 mae% None mfe% None 
+2026-11-26T10:49 TREND_PULLBACK_1H_SHORT PF_UNIUSD short entrada 4.714 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-26T12:00 C40_F02_SIDUS_H4 PF_ADAUSD long entrada 0.14848 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-26T12:10 C40_F02_SIDUS_H4 PF_ADAUSD long entrada 0.14848 salida 0.14848 motivo ENTRY_NOT_FILLED neto€ 0 dur_min 10 mae% None mfe% None 
+2026-11-26T12:00 C40_F02_SIDUS_H4 PF_ADAUSD long entrada 0.14848 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-26T15:08 TREND_PULLBACK_1H_SHORT PF_AAVEUSD short entrada 96.5 salida 92.46 motivo TAKE_PROFIT neto€ 0.679 dur_min 747 mae% None mfe% None 
+2026-11-26T15:09 TREND_PULLBACK_1H_SHORT PF_AAVEUSD short entrada 92.49 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-26T18:58 TREND_PULLBACK_1H_SHORT PF_AAVEUSD short entrada 92.49 salida 94.44 motivo STOP_LOSS neto€ -0.34 dur_min 229 mae% None mfe% None 
+2026-11-26T18:58 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.06999 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-26T19:08 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.06999 salida 0.06999 motivo ENTRY_NOT_FILLED neto€ 0 dur_min 10 mae% None mfe% None 
+2026-11-26T19:09 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.06997 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-27T02:18 TREND_PULLBACK_1H_SHORT PF_UNIUSD short entrada 4.714 salida 4.8229999999999995 motivo STOP_LOSS neto€ -0.384 dur_min 929 mae% None mfe% None 
+2026-11-27T02:18 TREND_PULLBACK_1H_SHORT PF_ZECUSD short entrada 726.35 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-27T02:26 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.06997 salida 0.07105999999999998 motivo STOP_LOSS neto€ -0.268 dur_min 436 mae% None mfe% None 
+2026-11-27T02:26 TREND_PULLBACK_1H_SHORT PF_AAVEUSD short entrada 96.67 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-27T02:41 TREND_PULLBACK_1H_SHORT PF_ZECUSD short entrada 726.35 salida 748.29 motivo STOP_LOSS neto€ -0.446 dur_min 23 mae% None mfe% None 
+2026-11-27T02:42 TREND_PULLBACK_1H_SHORT PF_ETCUSD short entrada 6.001 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-27T02:52 TREND_PULLBACK_1H_SHORT PF_ETCUSD short entrada 6.001 salida 6.001 motivo ENTRY_NOT_FILLED neto€ 0 dur_min 10 mae% None mfe% None 
+2026-11-27T02:53 TREND_PULLBACK_1H_SHORT PF_ETCUSD short entrada 5.994 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-27T03:03 TREND_PULLBACK_1H_SHORT PF_ETCUSD short entrada 5.994 salida 5.994 motivo ENTRY_NOT_FILLED neto€ 0 dur_min 10 mae% None mfe% None 
+2026-11-27T03:04 TREND_PULLBACK_1H_SHORT PF_ETCUSD short entrada 5.982 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-27T14:42 TREND_PULLBACK_1H_SHORT PF_ETCUSD short entrada 5.982 salida 5.808 motivo TAKE_PROFIT neto€ 0.459 dur_min 698 mae% None mfe% None 
+2026-11-27T14:42 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.07062 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-27T15:00 TREND_PULLBACK_1H_SHORT PF_AAVEUSD short entrada 96.67 salida 92.54294117647059 motivo TAKE_PROFIT neto€ 0.694 dur_min 754 mae% None mfe% None 
+2026-11-27T15:01 TREND_PULLBACK_1H_SHORT PF_AAVEUSD short entrada 92.48 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-27T15:36 TREND_PULLBACK_1H_SHORT PF_AAVEUSD short entrada 92.48 salida 94.49000000000001 motivo STOP_LOSS neto€ -0.35 dur_min 35 mae% None mfe% None 
+2026-11-27T15:37 TREND_PULLBACK_1H_SHORT PF_ETCUSD short entrada 5.858 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-27T16:00 C40_F26_BULLDOZER_H1 PF_DOTUSD long entrada 0.6614 salida 0.6648572580645162 motivo RULE_EXIT neto€ 0.077 dur_min 2580 mae% None mfe% None 
+2026-11-28T00:00 C40_F02_SIDUS_H4 PF_ADAUSD long entrada 0.14848 salida 0.14833 motivo RULE_EXIT neto€ -0.025 dur_min 2161 mae% None mfe% None 
+2026-11-28T00:09 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.07062 salida 0.07162 motivo STOP_LOSS neto€ -0.245 dur_min 567 mae% None mfe% None 
+2026-11-28T00:09 TREND_PULLBACK_1H_SHORT PF_UNIUSD short entrada 4.833 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-28T15:37 TREND_PULLBACK_1H_SHORT PF_ETCUSD short entrada 5.858 salida 5.734 motivo TIME_EXIT neto€ 0.336 dur_min 1440 mae% None mfe% None 
+2026-11-28T15:38 TREND_PULLBACK_1H_SHORT PF_AAVEUSD short entrada 92.74 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-28T18:30 C40_F17_TWO_STOCH_M30 PF_DOTUSD long entrada 0.6368 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-29T00:09 TREND_PULLBACK_1H_SHORT PF_UNIUSD short entrada 4.833 salida 4.684 motivo TIME_EXIT neto€ 0.482 dur_min 1440 mae% None mfe% None 
+2026-11-29T00:09 TREND_PULLBACK_1H_SHORT PF_UNIUSD short entrada 4.686 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-29T06:30 C40_F17_TWO_STOCH_M30 PF_DOTUSD long entrada 0.6368 salida 0.6382 motivo TIME_EXIT neto€ 0.028 dur_min 720 mae% None mfe% None 
+2026-11-29T06:30 C40_F17_TWO_STOCH_M30 PF_DOTUSD long entrada 0.6368 salida 0.6382 motivo STOP_LOSS neto€ 0.028 dur_min 720 mae% None mfe% None 
+2026-11-29T15:38 TREND_PULLBACK_1H_SHORT PF_AAVEUSD short entrada 92.74 salida 92.25 motivo TIME_EXIT neto€ 0.075 dur_min 1440 mae% None mfe% None 
+2026-11-29T15:38 TREND_PULLBACK_1H_SHORT PF_AAVEUSD short entrada 92.25 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-29T18:16 TREND_PULLBACK_1H_SHORT PF_AAVEUSD short entrada 92.25 salida 94.27999999999999 motivo STOP_LOSS neto€ -0.353 dur_min 158 mae% None mfe% None 
+2026-11-29T18:17 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.07211 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-29T18:27 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.07211 salida 0.07211 motivo ENTRY_NOT_FILLED neto€ 0 dur_min 10 mae% None mfe% None 
+2026-11-29T18:28 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.07183 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-29T21:32 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.07183 salida 0.06959 motivo TAKE_PROFIT neto€ 0.502 dur_min 183 mae% None mfe% None 
+2026-11-29T21:32 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.06936 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-30T00:09 TREND_PULLBACK_1H_SHORT PF_UNIUSD short entrada 4.686 salida 4.642 motivo TIME_EXIT neto€ 0.127 dur_min 1440 mae% None mfe% None 
+2026-11-30T00:10 TREND_PULLBACK_1H_SHORT PF_UNIUSD short entrada 4.647 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-30T11:00 C40_F26_BULLDOZER_H1 PF_DOTUSD long entrada 0.6437 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-30T21:32 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.06936 salida 0.06922 motivo TIME_EXIT neto€ 0.025 dur_min 1440 mae% None mfe% None 
+2026-11-30T21:33 TREND_PULLBACK_1H_SHORT PF_AAVEUSD short entrada 93.78 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-30T22:13 TREND_PULLBACK_1H_SHORT PF_UNIUSD short entrada 4.647 salida 4.755 motivo STOP_LOSS neto€ -0.387 dur_min 1324 mae% None mfe% None 
+2026-11-30T22:13 TREND_PULLBACK_1H_SHORT PF_ETHUSD short entrada 1652.7 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-30T22:17 TREND_PULLBACK_1H_SHORT PF_AAVEUSD short entrada 93.78 salida 95.81 motivo STOP_LOSS neto€ -0.353 dur_min 44 mae% None mfe% None 
+2026-11-30T22:17 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.07078 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-11-30T23:17 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.07078 salida 0.0719 motivo STOP_LOSS neto€ -0.266 dur_min 60 mae% None mfe% None 
+2026-11-30T23:17 TREND_PULLBACK_1H_SHORT PF_ETCUSD short entrada 5.776 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-12-01T00:00 C40_F27_4UJ_H4 PF_NEARUSD long entrada 3.1346 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-12-01T02:18 TREND_PULLBACK_1H_SHORT PF_ETHUSD short entrada 1652.7 salida 1677.5 motivo STOP_LOSS neto€ -0.231 dur_min 244 mae% None mfe% None 
+2026-12-01T02:18 TREND_PULLBACK_1H_SHORT PF_AAVEUSD short entrada 96.21 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-12-01T02:20 TREND_PULLBACK_1H_SHORT PF_ETCUSD short entrada 5.776 salida 5.862 motivo STOP_LOSS neto€ -0.249 dur_min 182 mae% None mfe% None 
+2026-12-01T02:21 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.07196 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-12-01T02:51 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.07196 salida 0.07312 motivo STOP_LOSS neto€ -0.272 dur_min 30 mae% None mfe% None 
+2026-12-01T02:52 TREND_PULLBACK_1H_SHORT PF_XRPUSD short entrada 0.9552 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-12-01T09:33 TREND_PULLBACK_1H_SHORT PF_AAVEUSD short entrada 96.21 salida 98.18 motivo STOP_LOSS neto€ -0.323 dur_min 436 mae% None mfe% None 
+2026-12-01T09:34 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.07317 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-12-01T09:44 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.07317 salida 0.07317 motivo ENTRY_NOT_FILLED neto€ 0 dur_min 10 mae% None mfe% None 
+2026-12-01T09:45 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.07282 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-12-01T09:55 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.07282 salida 0.07282 motivo ENTRY_NOT_FILLED neto€ 0 dur_min 10 mae% None mfe% None 
+2026-12-01T09:56 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.07261 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-12-01T14:56 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.07261 salida 0.07374 motivo STOP_LOSS neto€ -0.263 dur_min 300 mae% None mfe% None 
+2026-12-01T14:57 TREND_PULLBACK_1H_SHORT PF_ETCUSD short entrada 5.778 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-12-01T15:07 TREND_PULLBACK_1H_SHORT PF_ETCUSD short entrada 5.778 salida 5.778 motivo ENTRY_NOT_FILLED neto€ 0 dur_min 10 mae% None mfe% None 
+2026-12-01T15:08 TREND_PULLBACK_1H_SHORT PF_ETCUSD short entrada 5.76 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-12-01T15:18 TREND_PULLBACK_1H_SHORT PF_ETCUSD short entrada 5.76 salida 5.76 motivo ENTRY_NOT_FILLED neto€ 0 dur_min 10 mae% None mfe% None 
+2026-12-01T15:19 TREND_PULLBACK_1H_SHORT PF_ETCUSD short entrada 5.744 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-12-02T02:52 TREND_PULLBACK_1H_SHORT PF_XRPUSD short entrada 0.9552 salida 0.9448999999999999 motivo TIME_EXIT neto€ 0.162 dur_min 1440 mae% None mfe% None 
+2026-12-02T02:52 TREND_PULLBACK_1H_SHORT PF_UNIUSD short entrada 4.795 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-12-02T04:00 C40_F26_BULLDOZER_H1 PF_DOTUSD long entrada 0.6437 salida 0.6665 motivo RULE_EXIT neto€ 0.571 dur_min 2459 mae% None mfe% None 
+2026-12-02T08:00 C40_F31_3EMA_STOCH_M30 PF_AAVEUSD long entrada 97.23 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-12-02T08:03 TREND_PULLBACK_1H_SHORT PF_UNIUSD short entrada 4.795 salida 4.907 motivo STOP_LOSS neto€ -0.377 dur_min 310 mae% None mfe% None 
+2026-12-02T08:03 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.07334 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-12-02T08:10 C40_F31_3EMA_STOCH_M30 PF_AAVEUSD long entrada 97.23 salida 97.23 motivo ENTRY_NOT_FILLED neto€ 0 dur_min 10 mae% None mfe% None 
+2026-12-02T08:00 C40_F31_3EMA_STOCH_M30 PF_AAVEUSD long entrada 97.23 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-12-02T08:13 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.07334 salida 0.07334 motivo ENTRY_NOT_FILLED neto€ 0 dur_min 10 mae% None mfe% None 
+2026-12-02T08:14 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.07286 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-12-02T09:40 C40_F31_3EMA_STOCH_M30 PF_AAVEUSD long entrada 97.23 salida 96.77 motivo STOP_LOSS neto€ -0.081 dur_min 101 mae% None mfe% None 
+2026-12-02T12:51 C40_F31_3EMA_STOCH_M30 PF_AAVEUSD long entrada 97.35 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-12-02T12:56 TREND_PULLBACK_1H_SHORT PF_ETCUSD short entrada 5.744 salida 5.577 motivo TAKE_PROFIT neto€ 0.456 dur_min 1297 mae% None mfe% None 
+2026-12-02T12:56 TREND_PULLBACK_1H_SHORT PF_ETCUSD short entrada 5.572 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-12-02T13:45 TREND_PULLBACK_1H_SHORT PF_OPUSD short entrada 0.07286 salida 0.07406 motivo STOP_LOSS neto€ -0.276 dur_min 331 mae% None mfe% None 
+2026-12-02T13:45 TREND_PULLBACK_1H_SHORT PF_XBTUSD short entrada 59833 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+2026-12-02T13:55 TREND_PULLBACK_1H_SHORT PF_XBTUSD short entrada 59833 salida 59833 motivo ENTRY_NOT_FILLED neto€ 0 dur_min 10 mae% None mfe% None 
+2026-12-02T13:56 TREND_PULLBACK_1H_SHORT PF_XBTUSD short entrada 59795 salida None motivo None neto€ None dur_min None mae% None mfe% None abierta
+total neto cerradas €: -2.86
+   TREND_PULLBACK_1H_SHORT ops 49 ganadas 11 neto€ -3.45
+   C40_F27_4UJ_H4 ops 1 ganadas 0 neto€ -0.17
+   C40_F31_3EMA_STOCH_M30 ops 2 ganadas 0 neto€ -0.08
+   C40_F02_SIDUS_H4 ops 2 ganadas 0 neto€ -0.02
+   C40_F17_TWO_STOCH_M30 ops 2 ganadas 2 neto€ 0.06
+   C40_F26_BULLDOZER_H1 ops 3 ganadas 3 neto€ 0.81
+
+=== IBKR: propuestas ejecutadas (broker) ===
+2026-11-25T15:42 REJECTED Inactive BUY LRCX qty 1.0 lmt 175.11 | IBKR status=Inactive (not Submitted/PreSubmitted/Filled)
+2026-11-25T17:11 REJECTED Inactive BUY PLTR qty 1.0 lmt 158.615 | 202 Order Canceled - reason: [BRACKET_TP id=2556]
+2026-11-26T08:03 REJECTED PendingSubmit BUY IBE qty 9.0 lmt 22.72 | IBKR status=PendingSubmit (not Submitted/PreSubmitted/Filled)
+2026-11-26T08:09 EXECUTED Submitted BUY IBE qty 9.0 lmt 22.72 | 
+2026-11-26T08:17 EXECUTED Submitted BUY REP qty 4.0 lmt 27.6 | 
+2026-11-26T08:17 EXECUTED Submitted BUY FER qty 2.0 lmt 53.6 | 
+2026-11-26T08:17 REJECTED NO_ACK BUY PHIA qty 5.0 lmt 26.9 | 460 No trading permissions.
+2026-11-26T08:17 REJECTED NO_ACK BUY TTE qty 1.0 lmt 78.04 | 460 No trading permissions.
+2026-11-26T08:21 EXECUTED Filled BUY AENA qty 4.0 lmt 28.14 | 
+2026-11-26T08:21 EXECUTED Filled BUY AMS qty 1.0 lmt 61.68 | 
+2026-11-26T08:21 REJECTED Inactive BUY IAG qty 25.0 lmt 5.278 | 202 Order Canceled - reason: [BRACKET_TP id=2586]
+2026-11-26T08:21 REJECTED Inactive BUY FER qty 2.0 lmt 53.54 | 202 Order Canceled - reason: [BRACKET_TP id=2580]
+2026-11-26T08:21 REJECTED NO_ACK BUY BMW qty 1.0 lmt 55.86 | 460 No trading permissions.
+2026-11-26T09:43 REJECTED NO_ACK BUY INGA qty 1.0 lmt 26.885 | 460 No trading permissions.
+2026-11-27T08:17 EXECUTED Submitted BUY SAN qty 1.0 lmt 10.606 | 
+2026-11-27T08:17 EXECUTED Filled BUY BBVA qty 1.0 lmt 22.13 | 
+2026-11-27T08:44 EXECUTED Filled BUY IAG qty 2.0 lmt 5.304 | 
+
+=== IBKR: ventas/cierres en logs (monitor) ===
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+11|forgeos | [PositionMonitor] HYDC legacy orphan — no re-registrar / no SELL
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

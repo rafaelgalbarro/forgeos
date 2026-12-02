@@ -1,8 +1,8 @@
 
-=== AJUSTE FOREX_BOT_MIN_LOT_MAX_RISK_PCT ===
-antes: 5
-FOREX_BOT_MIN_LOT_MAX_RISK_PCT=2
-forgeos-forex-bot reiniciado
+=== AJUSTE IB_MAX_ROUNDTRIP_COST_PCT ===
+antes: 2
+IB_MAX_ROUNDTRIP_COST_PCT=1.5
+forgeos y scheduler reiniciados
 --- preparación ---
 líneas clave: 7
 256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)

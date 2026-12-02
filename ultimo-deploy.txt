@@ -1,34 +1,28 @@
 
 === COMPROBACIONES PREVIAS ===
-Desplegando 2c88b45 Revisión 02/12: filtro de historial real (rodaje) en OANDA y Kraken, freno por estrategia más rápido, comisión BME 3 €
+Desplegando 7bd92c8 Kraken: filtro de historial con 30 operaciones reales cuando las hay
 
 === COPIA DE ESTADO Y ACTUALIZACIÓN ===
-estado copiado en /root/forgeos-state-20261202-153252 (sin caché)
-Updating 6b7a3c3..2c88b45
+estado copiado en /root/forgeos-state-20261202-154221 (sin caché)
+Updating 2c88b45..7bd92c8
 Fast-forward
- deploy/remote/forgeos-remote.sh                    | 59 ++++++++++++++++++++++
- lib/forex-bot/engine-extra.ts                      |  6 ++-
- lib/forex-bot/engine.ts                            |  6 ++-
- lib/forex-bot/killswitch.ts                        | 24 ++++++++-
- lib/trading/costs/ibkr-stock-costs.ts              |  6 +--
- .../crypto/__tests__/futures-engine-e2e.test.ts    |  1 +
- lib/trading/crypto/futures-engine.ts               | 41 +++++++++++++++
- 7 files changed, 135 insertions(+), 8 deletions(-)
+ lib/trading/crypto/futures-engine.ts | 14 +++++++++++---
+ 1 file changed, 11 insertions(+), 3 deletions(-)
 
 === TESTS DEL BROKER ===
 ...................                                                      [100%]
-19 passed in 0.42s
+19 passed in 0.47s
 
 === BUILD ===
 procesos MT5 antes: terminal=2 puente=1 wine=5
-Mem:            7746        3173        1177           6        3708        4572
-Swap:           4095         206        3889
+Mem:            7746        2639        2404           6        3015        5106
+Swap:           4095         226        3869
      0 MB COMMAND
-   685 MB java
-   553 MB next-server
-   379 MB node
-   255 MB node
-   176 MB node
+   691 MB java
+   384 MB next-server
+   283 MB node
+   195 MB node
+   124 MB node
 
 up to date in 1s
    Generating static pages (153/204) 

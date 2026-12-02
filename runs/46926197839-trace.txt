@@ -1,0 +1,48 @@
+
+=== TRAZA AENA en forgeos (últimas 6000 líneas) ===
+11|forgeos | [EODHD] AENA ignorado tras 3 fallos consecutivos de precio
+11|forgeos | [AutoExecute] AENA → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] AENA precio EODHD €28.70 Δ0.49% (EU — sin IBKR quotes)
+11|forgeos | [AutoExecute] AENA → precio: $28.70 (EODHD-REALTIME)
+11|forgeos | [ProStrategy] AENA: EU_LOCAL Madrid/BM 17:01 Europe/Madrid open=true usPhase=REGULAR forge=USA_REGULAR eligible=[EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION]
+11|forgeos | [ProStrategy] AENA: EU evaluadas [EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION] hits=0
+11|forgeos | [ProStrategy] AENA: ninguna señal (EUROPE) evaluadas=[EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION]
+11|forgeos | [AutoExecute] AENA → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] AENA precio EODHD €28.72 Δ0.56% (EU — sin IBKR quotes)
+11|forgeos | [AutoExecute] AENA → precio: $28.72 (EODHD-REALTIME)
+11|forgeos | [ProStrategy] AENA: EU_LOCAL Madrid/BM 17:05 Europe/Madrid open=true usPhase=REGULAR forge=USA_REGULAR eligible=[EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION]
+11|forgeos | [ProStrategy] AENA: EU evaluadas [EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION] hits=0
+11|forgeos | [Signal] AENA BUY agents=MOMENTUM+TECHNICAL conf=65%
+11|forgeos | [Capital] AENA EUR → U15513057 utilizable €123.15 (cuenta U15513057 | EUR cash €123.15 (USD $31.47 no usado para compras EUR))
+11|forgeos | [PreOrder] AENA BUY
+11|forgeos |   ❌ RECHAZADO: posición duplicada en AENA
+11|forgeos | [Signal] AENA: BUY status=REJECTED_RISK conf=65% reason=posición duplicada en AENA
+11|forgeos | [AutoExecute] AENA → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] AENA precio EODHD €28.70 Δ0.49% (EU — sin IBKR quotes)
+11|forgeos | [AutoExecute] AENA → precio: $28.70 (EODHD-REALTIME)
+11|forgeos | [ProStrategy] AENA: EU_LOCAL Madrid/BM 17:09 Europe/Madrid open=true usPhase=REGULAR forge=USA_REGULAR eligible=[EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION]
+11|forgeos | [ProStrategy] AENA: EU evaluadas [EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION] hits=0
+11|forgeos | [ProStrategy] AENA: ninguna señal (EUROPE) evaluadas=[EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION]
+11|forgeos | [AutoExecute] AENA → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] AENA sin precio, skip
+11|forgeos | [AutoExecute] AENA → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] AENA sin precio, skip
+11|forgeos | [AutoExecute] AENA → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] AENA sin precio, skip
+11|forgeos | [AutoExecute] AENA → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] AENA sin precio, skip
+11|forgeos | [AutoExecute] AENA → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] AENA sin precio, skip
+
+=== TRAZA AENA en broker ===
+18|ibkr-br |   symbol: "AENA"
+18|ibkr-br |   localSymbol: "AENA"
+18|ibkr-br |   tradingClass: "AENA"
+18|ibkr-br |   symbol: "AENA"
+18|ibkr-br |   localSymbol: "AENA"
+18|ibkr-br |   tradingClass: "AENA"
+18|ibkr-br | 16:31:07 [ibapi.utils] INFO ANSWER updatePortfolio {'contract': 125391488039504: ConId: 793083522, Symbol: AENA, SecType: STK, LastTradeDateOrContractMonth: , Strike: 0, Right: , Multiplier: , Exchange: BM, PrimaryExchange: , Currency: EUR, LocalS
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

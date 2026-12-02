@@ -1,0 +1,57 @@
+
+=== Resultado real por estrategia (desde ARG días, por defecto 45) ===
+<stdin>:3: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+
+## OANDA (real)
+estrategia | ops | ganadas | neto € | suma R | PF | últimas 8 R | racha pérdidas | sombra: ops / suma R
+F04_KUMO_AUDNZD_H4 AUD_NZD | 3 | 0 | -9.81 | -3.01 | 0.00 | -3.01 | 3 | 0 / 0.00
+H4_RSI_REVERT_lo30_hi70_A1.5_R1.5 AUD_CAD | 4 | 0 | -9.39 | -4.00 | 0.00 | -4.00 | 4 | 0 / 0.00
+F04_KUMO_GOLD_M15 GOLD | 5 | 0 | -6.78 | -3.90 | 0.00 | -3.90 | 5 | 13 / 3.72
+F10_BB_RSI_ADX_CADJPY_H4 CAD_JPY | 2 | 0 | -4.89 | -1.61 | 0.00 | -1.61 | 2 | 0 / 0.00
+MR_GBPUSD_H4_LMT GBP_USD | 2 | 1 | -4.19 | -0.95 | 0.05 | -0.95 | 1 | 1 / -0.10
+F20_EMA_RVI_USDJPY_M15 USD_JPY | 4 | 0 | -3.65 | -3.75 | 0.00 | -3.75 | 4 | 10 / -4.77
+H4_EMA_CROSS_fast12_slow26_A1.5_R2 AUD_NZD | 2 | 0 | -3.58 | -2.02 | 0.00 | -2.02 | 2 | 3 / 0.31
+F10_BB_RSI_ADX_AUDCAD_H4 AUD_CAD | 1 | 0 | -3.03 | -1.00 | 0.00 | -1.00 | 1 | 0 / 0.00
+F05_ELDER_MOM_USDJPY_M30 USD_JPY | 3 | 0 | -2.89 | -2.39 | 0.00 | -2.39 | 3 | 17 / -7.28
+V01_ENGULF_EMA_VOL_GOLD_M30 GOLD | 1 | 0 | -2.88 | -1.00 | 0.00 | -1.00 | 1 | 1 / -0.42
+F33_DOUBLE_MACD_USDJPY_M30 USD_JPY | 3 | 0 | -2.68 | -2.26 | 0.00 | -2.26 | 3 | 6 / -5.05
+F35_SARDAR_GBPAUD_M30 GBP_AUD | 1 | 0 | -2.68 | -1.00 | 0.00 | -1.00 | 1 | 0 / 0.00
+F04_KUMO_US100_M30 US100 | 1 | 0 | -2.56 | -1.00 | 0.00 | -1.00 | 1 | 2 / 2.57
+F27_4UJ_USDJPY_M30 USD_JPY | 7 | 2 | -1.69 | -0.33 | 0.93 | -0.33 | 4 | 4 / -2.12
+F10_BB_RSI_ADX_AUDUSD_M15 AUD_USD | 3 | 1 | -1.27 | -1.50 | 0.25 | -1.50 | 2 | 2 / -1.08
+F04_KUMO_EURUSD_M15 EUR_USD | 1 | 0 | -1.01 | -1.01 | 0.00 | -1.01 | 1 | 21 / -17.05
+ST_G1_GOLD_H1 GOLD | 1 | 0 | -0.86 | -1.01 | 0.00 | -1.01 | 1 | 0 / 0.00
+V02_PINBAR_BB_VOL_USDJPY_M30 USD_JPY | 3 | 2 | -0.82 | -0.43 | 0.58 | -0.43 | 1 | 2 / 0.45
+V01_ENGULF_EMA_VOL_USDCHF_M30 USD_CHF | 3 | 1 | -0.17 | -0.53 | 0.74 | -0.53 | 0 | 0 / 0.00
+M15_STOCH_TREND_A2_R1.5_Sny USD_CAD | 1 | 1 | 1.66 | 1.51 | 99.00 | 1.51 | 0 | 0 / 0.00
+M15_EMA_CROSS_fast20_slow50_A2_R2_Sasia AUD_JPY | 2 | 1 | 2.41 | 1.00 | 2.00 | 1.00 | 0 | 0 / 0.00
+ST_E1_EURUSD_M15 EUR_USD | 2 | 1 | 2.43 | 1.22 | 2.22 | 1.22 | 0 | 0 / 0.00
+MR_EURUSD_H4_LMT EUR_USD | 1 | 1 | 3.69 | 0.85 | 99.00 | 0.85 | 0 | 1 / -1.00
+F35_SARDAR_EURJPY_H4 EUR_JPY | 1 | 1 | 5.70 | 1.43 | 99.00 | 1.43 | 0 | 0 / 0.00
+F33_DOUBLE_MACD_GOLD_M30 GOLD | 3 | 2 | 5.99 | 3.63 | 27.33 | 3.63 | 0 | 2 / 1.08
+F04_KUMO_USDJPY_H1 USD_JPY | 4 | 3 | 6.16 | 3.12 | 7.80 | 3.12 | 0 | 4 / -1.63
+
+## Kraken (real)
+estrategia | ops | ganadas | neto € | suma R | PF | últimas 8 R | racha pérdidas | sombra: ops / suma R
+C40_F27_4UJ_H4 short | 5 | 1 | -2.59 | -2.18 | 0.16 | -2.18 | 4 | 1 / -1.00
+RS_VS_BTC_1H_SHORT short | 103 | 46 | -2.02 | 6.31 | 1.11 | -5.18 | 2 | 994 / -14.75
+RSI2_TREND_15M long | 16 | 8 | -1.73 | -4.70 | 0.44 | -5.33 | 1 | 427 / -33.68
+BTC_SEASONAL_22UTC long | 15 | 6 | -1.47 | -3.60 | 0.51 | -0.77 | 2 | 50 / -6.91
+FUNDING_REVERSAL_1H long | 2 | 0 | -1.11 | -3.04 | 0.00 | -3.04 | 2 | 14 / 0.57
+C40_F02_SIDUS_H4 long | 2 | 0 | -0.91 | -1.03 | 0.00 | -1.03 | 2 | 0 / 0.00
+C40_F39_ENV_MACD_M30 long | 3 | 0 | -0.50 | -3.38 | 0.00 | -3.38 | 3 | 2 / 2.71
+C40_F24_YEN_H1 short | 3 | 1 | -0.44 | -1.34 | 0.01 | -1.34 | 2 | 15 / 8.59
+C40_F02_SIDUS_H4 short | 1 | 0 | -0.35 | -0.36 | 0.00 | -0.36 | 1 | 2 / -2.01
+C40_F31_3EMA_STOCH_M30 long | 2 | 0 | -0.33 | -1.42 | 0.00 | -1.42 | 2 | 4 / 0.47
+C40_F09_BB_STOCH_H4 long | 3 | 1 | -0.24 | -0.62 | 0.71 | -0.62 | 0 | 0 / 0.00
+RSI2_TREND_1H long | 15 | 7 | -0.14 | -1.13 | 0.76 | -2.01 | 3 | 57 / -12.08
+C40_F26_BULLDOZER_H1 short | 2 | 1 | 0.16 | 0.40 | 71.00 | 0.40 | 0 | 1 / 3.17
+C40_F26_BULLDOZER_H1 long | 3 | 2 | 0.27 | 0.79 | 1.78 | 0.79 | 0 | 1 / -1.01
+C40_F17_TWO_STOCH_M30 long | 5 | 3 | 0.55 | 0.95 | 1.91 | 0.95 | 0 | 1 / -1.02
+C40_F01_WILLIAMS_M30 short | 2 | 2 | 0.78 | 1.72 | 99.00 | 1.72 | 0 | 1 / -1.03
+C40_F24_YEN_H1 long | 12 | 9 | 2.24 | 16.25 | 6.34 | 12.55 | 2 | 2 / -1.26
+TREND_PULLBACK_1H_SHORT short | 173 | 75 | 17.32 | 70.66 | 1.75 | -3.34 | 1 | 522 / 9.02
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

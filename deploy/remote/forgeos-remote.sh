@@ -1033,6 +1033,65 @@ case "$ACTION" in
     sec "FMP: últimas líneas"
     pm2 logs --lines 40000 --nostream 2>&1 | grep -iE "\[FMP\]|financialmodelingprep" | tail -15 | cut -c1-220
     ;;
+  live-scorecard)
+    # Read-only: real-money result of every strategy (forex + crypto), with its shadow twin for comparison.
+    sec "Resultado real por estrategia (desde ARG días, por defecto 45)"
+    DAYS="${ARG:-45}" python3 - <<'PY'
+import json, os, datetime as dt
+days = int(os.environ.get("DAYS") or 45)
+since = dt.datetime.utcnow() - dt.timedelta(days=days)
+def ts(x):
+    try: return dt.datetime.fromisoformat(str(x).replace("Z","+00:00")).replace(tzinfo=None)
+    except Exception: return None
+def table(title, rows):
+    print("\n## " + title)
+    print("estrategia | ops | ganadas | neto € | suma R | PF | últimas 8 R | racha pérdidas | sombra: ops / suma R")
+    for k, v in sorted(rows.items(), key=lambda x: x[1]["eur"]):
+        rs = v["r"]; g = sum(x for x in rs if x > 0); l = -sum(x for x in rs if x < 0)
+        pf = (g / l) if l > 0 else 99
+        streak = 0
+        for x in reversed(rs):
+            if x < 0: streak += 1
+            else: break
+        sh = v.get("sh", [])
+        print("%s | %d | %d | %.2f | %.2f | %.2f | %.2f | %d | %d / %.2f" % (k, len(rs), sum(1 for x in rs if x > 0), v["eur"], sum(rs), pf, sum(rs[-8:]), streak, len(sh), sum(sh)))
+# forex
+T = json.load(open(".forgeos/forex-bot/trades.json")) if os.path.exists(".forgeos/forex-bot/trades.json") else []
+if isinstance(T, dict): T = T.get("trades", [])
+fx = {}
+for t in sorted(T, key=lambda t: str(t.get("closedAt") or "")):
+    c = ts(t.get("closedAt"))
+    if not c or c < since or t.get("rMultiple") is None: continue
+    k = "%s %s" % (t.get("strategy"), t.get("instrument"))
+    d = fx.setdefault(k, {"r": [], "eur": 0.0, "sh": []})
+    if t.get("mode") == "shadow": d["sh"].append(float(t["rMultiple"]))
+    else: d["r"].append(float(t["rMultiple"])); d["eur"] += float(t.get("pnl") or 0)
+table("OANDA (real)", {k: v for k, v in fx.items() if v["r"]})
+# crypto
+cr = {}
+p = ".forgeos/journal/crypto-trades.jsonl"
+rows = []
+if os.path.exists(p):
+    for l in open(p):
+        try: rows.append(json.loads(l))
+        except Exception: pass
+for r in sorted(rows, key=lambda r: str(r.get("closedAt") or r.get("at") or "")):
+    if not r.get("exitReason") or r.get("exitReason") == "ENTRY_NOT_FILLED": continue
+    a = ts(r.get("at"))
+    if not a or a < since: continue
+    n = r.get("netPnlEur")
+    if n is None: continue
+    k = "%s %s" % (r.get("strategy"), r.get("positionSide") or r.get("side"))
+    d = cr.setdefault(k, {"r": [], "eur": 0.0, "sh": []})
+    rr = r.get("rMultiple")
+    if rr is None:
+        risk = r.get("riskEur") or 0
+        rr = (n / risk) if risk else (1.0 if n > 0 else -1.0)
+    if r.get("shadow"): d["sh"].append(float(rr))
+    else: d["r"].append(float(rr)); d["eur"] += float(n)
+table("Kraken (real)", {k: v for k, v in cr.items() if v["r"]})
+PY
+    ;;
   forex-forum40-lock-all)
     # Owner order: every passing row of ONE timeframe → real (ARG = M30, or CM30 for Kraken).
     # Rows of other timeframes are not touched; rows of this timeframe that do not pass are unlocked.

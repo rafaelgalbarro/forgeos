@@ -1,74 +1,74 @@
 
 === IBKR: ejecuciones en los logs (compras y ventas) ===
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
-11|forgeos | [Exit/stocks] revisadas=1 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Telegram] BUY Filled → bucket horario (sin alerta): BAC ibkrId=2610
+11|forgeos | [Telegram] BUY Filled → bucket horario (sin alerta): NKE ibkrId=2628
+11|forgeos | [Exit/stocks] revisadas=2 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=2 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=2 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=2 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=2 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=2 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=2 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=2 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=2 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=2 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=2 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=2 cerradas=0 parciales=0 trailing_activos=0
 
 === IBKR: diario local de operaciones de acciones (si existe) ===
 ml
 portfolio-optimizer-state.json
+cache
+db.sqlite
 telegram-trades
 reports
-db.sqlite
 forex-bot
-cache
 crypto-forum40-latest.json
 alerts-state.json
 intraday-backtest-latest.json

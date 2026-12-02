@@ -1092,6 +1092,54 @@ for r in sorted(rows, key=lambda r: str(r.get("closedAt") or r.get("at") or ""))
 table("Kraken (real)", {k: v for k, v in cr.items() if v["r"]})
 PY
     ;;
+  live-stats)
+    # Read-only: real vs simulated results per strategy (OANDA + Kraken futures), last ARG days (default 30).
+    DAYS="${ARG:-30}" python3 - <<'PY'
+import json, os, collections, datetime
+days = int(os.environ.get("DAYS") or 30)
+cut = (datetime.datetime.utcnow() - datetime.timedelta(days=days)).isoformat()
+R = "/var/www/forgeos/.forgeos"
+def table(title, rows):
+    print("\n=== %s (últimos %d días) ===" % (title, days))
+    print("modo|estrategia|ops|ganadas|neto|R_total|R_medio")
+    for (mode, k), v in sorted(rows.items(), key=lambda x: (x[0][0], x[1][2])):
+        n, w, p, r = v
+        print("%s|%s|%d|%d|%.2f|%.2f|%.3f" % (mode, k, n, w, p, r, r / n if n else 0))
+try:
+    T = json.load(open(R + "/forex-bot/trades.json"))
+    T = T.get("trades", T) if isinstance(T, dict) else T
+    agg = collections.defaultdict(lambda: [0, 0, 0.0, 0.0])
+    for t in T:
+        if not t.get("closedAt") or t["closedAt"] < cut: continue
+        mode = "REAL" if t.get("mode") != "shadow" else "sim"
+        a = agg[(mode, t.get("strategy", "?"))]
+        p = float(t.get("pnl") or 0); r = float(t.get("rMultiple") or 0)
+        a[0] += 1; a[1] += r > 0; a[2] += p; a[3] += r
+    table("OANDA", agg)
+except Exception as e:
+    print("OANDA error", e)
+try:
+    last = {}
+    for line in open(R + "/journal/crypto-trades.jsonl"):
+        try: t = json.loads(line)
+        except Exception: continue
+        if t.get("venue") != "futures": continue
+        key = t.get("signalKey") or (t.get("at"), t.get("strategy"), t.get("pair"))
+        last[str(key)] = t
+    agg = collections.defaultdict(lambda: [0, 0, 0.0, 0.0])
+    for t in last.values():
+        if t.get("open") or t.get("netPnlEur") is None or (t.get("at") or "") < cut: continue
+        if t.get("exitReason") == "ENTRY_NOT_FILLED": continue
+        mode = "sim" if t.get("shadow") else "REAL"
+        side = "short" if (t.get("positionSide") == "short" or t.get("side") == "SELL") else "long"
+        a = agg[(mode, "%s_%s" % (t.get("strategy"), side))]
+        p = float(t["netPnlEur"]); r = float(t.get("rMultiple") or 0)
+        a[0] += 1; a[1] += p > 0; a[2] += p; a[3] += r
+    table("KRAKEN futuros", agg)
+except Exception as e:
+    print("KRAKEN error", e)
+PY
+    ;;
   forex-forum40-lock-all)
     # Owner order: every passing row of ONE timeframe → real (ARG = M30, or CM30 for Kraken).
     # Rows of other timeframes are not touched; rows of this timeframe that do not pass are unlocked.

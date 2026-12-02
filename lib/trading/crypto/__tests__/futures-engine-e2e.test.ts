@@ -141,6 +141,7 @@ describe("futures engine e2e (simulated WS)", () => {
     fs.mkdirSync(path.join(tmp, ".forgeos", "journal"), { recursive: true });
     process.env.FORGEOS_CACHE_DIR = path.join(tmp, ".forgeos", "cache");
     process.env.FORGEOS_ROOT = tmp;
+    process.env.FUTURES_FWD_MIN_TRADES = "0"; // forward gate off: empty journal in this test
     vi.resetModules();
   });
 

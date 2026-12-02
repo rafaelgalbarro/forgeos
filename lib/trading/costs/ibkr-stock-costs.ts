@@ -18,8 +18,8 @@ export function ibkrCommissionPerSide(ccy: StockCcy, shares: number, price: numb
     const perShare = Math.max(1, 0.005 * Math.max(1, shares));
     return Math.min(perShare, 0.01 * value);
   }
-  const min = Number(process.env.IBKR_EU_MIN_COMMISSION ?? "2");
-  return Math.max(Number.isFinite(min) ? min : 2, 0.0005 * value);
+  const min = Number(process.env.IBKR_EU_MIN_COMMISSION ?? "3"); // BME fills 11/2026: ~€2.97 per order
+  return Math.max(Number.isFinite(min) ? min : 3, 0.0005 * value);
 }
 
 /** Round-trip commission as % of the order value. */
@@ -45,7 +45,7 @@ export function ibkrCostGate(args: { ccy: StockCcy; shares: number; price: numbe
   const costPct = ibkrRoundTripCostPct(ccy, shares, price);
   const targetPct = args.targetPrice && args.targetPrice > price && price > 0 ? ((args.targetPrice - price) / price) * 100 : null;
   const maxPct = Math.min(maxRoundTripCostPct(), targetPct != null ? targetPct / 3 : Infinity);
-  const minSide = String(ccy).toUpperCase() === "USD" ? 1 : Number(process.env.IBKR_EU_MIN_COMMISSION ?? "2") || 2;
+  const minSide = String(ccy).toUpperCase() === "USD" ? 1 : Number(process.env.IBKR_EU_MIN_COMMISSION ?? "3") || 3;
   const minValue = maxPct > 0 && Number.isFinite(maxPct) ? (2 * minSide * 100) / maxPct : Infinity;
   const ok = costPct <= maxPct + 1e-9;
   return {

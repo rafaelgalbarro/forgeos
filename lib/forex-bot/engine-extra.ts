@@ -21,7 +21,7 @@ import { mt5Candles, mt5Close, mt5Closed, mt5Order, mt5Positions, mt5SymbolInfo,
 import { convert, sizeFxLots, type FxRates } from "./risk";
 import { newsBlockReason, type NewsEvent } from "./news";
 import { isWeekendFlattenTime } from "./sessions";
-import { killSwitchState } from "./killswitch";
+import { forwardGate, killSwitchState } from "./killswitch";
 import { e1Signal, g1Signal } from "./shortterm";
 import { F40_MAX_BARS, f40Rule, f40RuleExitOnLast, f40SignalOnLast, inLiquidHours, type F40Result } from "./forum40";
 import type { FxCandle, FxSide, FxTrade } from "./types";
@@ -287,7 +287,9 @@ export async function runExtraStrategies(ctx: ExtraCtx): Promise<number> {
     const bid = i?.bid ?? null; const ask = i?.ask ?? null;
     const ks = killSwitchState(ctx.trades, a.id);
     if (ks.demoted && a.real) ctx.notes.push(`${a.id}: en simulación por ${ks.reason}`);
-    const real = a.real && !ctx.brokerBlock && !ks.demoted;
+    const fg = forwardGate(ctx.trades, a.id, a.instrument);
+    if (!fg.ok && a.real && !ks.demoted) ctx.notes.push(`${a.id}: en simulación (${fg.reason})`);
+    const real = a.real && !ctx.brokerBlock && !ks.demoted && fg.ok;
     let px: number | null = null;
     if (real || (bid && ask)) {
       if (!bid || !ask) continue;

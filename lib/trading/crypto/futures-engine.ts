@@ -110,6 +110,44 @@ function liquidationDistancePct(
   return (liq - mark) / mark;
 }
 
+/**
+ * Forward gate (review 02/12): real money only for a strategy+direction whose own record since it
+ * started (real + simulated legs on Kraken Futures) is positive over its last FUTURES_FWD_WINDOW (20)
+ * closed trades, with at least FUTURES_FWD_MIN_TRADES (5). Otherwise it keeps running in simulation.
+ */
+let fwdCache: { at: number; map: Map<string, { n: number; sumR: number }> } | null = null;
+function futuresForwardGate(strategy: string, side: "long" | "short"): { ok: boolean; reason: string | null } {
+  const minN = Math.max(0, Number(process.env.FUTURES_FWD_MIN_TRADES ?? "5") || 0);
+  const win = Math.max(3, Number(process.env.FUTURES_FWD_WINDOW ?? "20") || 20);
+  if (minN === 0) return { ok: true, reason: null };
+  if (!fwdCache || Date.now() - fwdCache.at > 60_000) {
+    const groups = new Map<string, number[]>();
+    const rows = readCryptoJournal(8000)
+      .filter((t) => t.exitReason && t.exitReason !== "ENTRY_NOT_FILLED" && t.netPnlEur != null && (t as { venue?: string }).venue !== "spot")
+      .sort((a, b) => String(a.at).localeCompare(String(b.at)));
+    for (const t of rows) {
+      const sd = (t as { positionSide?: "long" | "short" }).positionSide ?? (t.side === "SELL" ? "short" : "long");
+      let r = t.rMultiple ?? null;
+      if (r == null && t.stopLoss && t.entry && t.netPct != null) {
+        const stopPct = Math.abs(t.entry - t.stopLoss) / t.entry;
+        if (stopPct > 0) r = t.netPct / 100 / stopPct;
+      }
+      if (r == null) r = (t.netPnlEur ?? 0) > 0 ? 1 : -1;
+      const k = `${String(t.strategy).toUpperCase()}|${sd}`;
+      const g = groups.get(k) ?? [];
+      g.push(r);
+      groups.set(k, g);
+    }
+    const map = new Map<string, { n: number; sumR: number }>();
+    for (const [k, g] of groups) map.set(k, { n: g.length, sumR: g.slice(-win).reduce((x, y) => x + y, 0) });
+    fwdCache = { at: Date.now(), map };
+  }
+  const rec = fwdCache.map.get(`${strategy.toUpperCase()}|${side}`) ?? { n: 0, sumR: 0 };
+  if (rec.n < minN) return { ok: false, reason: `rodaje_${rec.n}_${minN}` };
+  if (rec.sumR <= 0) return { ok: false, reason: `fwd_${rec.sumR.toFixed(1)}R` };
+  return { ok: true, reason: null };
+}
+
 export async function startKrakenFuturesEngine(): Promise<void> {
   if (!isKrakenFuturesConfigured()) {
     console.warn("[Kraken/Futures] sin credenciales — solo diagnóstico");
@@ -784,6 +822,8 @@ export async function runKrakenFuturesAnalysisCycle(): Promise<{
       listOpenCryptoJournal({ shadow: false }).filter((t) => t.venue === "futures" && t.open && (t.positionSide ?? (t.side === "SELL" ? "short" : "long")) === legDir).length +
       executedSides.filter((x) => x === legDir).length;
     const sideFull = sameSideOpen >= sameSideCap;
+    const fwd = futuresForwardGate(sig.strategyId, legDir);
+    if (!fwd.ok && isFuturesStrategyLive(sig.strategyId)) held.push(`${pf}:${sig.strategyId}:${fwd.reason}`);
     if (sideFull && isFuturesStrategyLive(sig.strategyId)) held.push(`${pf}:${sig.strategyId}:max_${legDir}_${sameSideCap}`);
     const live =
       !shadowOn &&
@@ -791,6 +831,7 @@ export async function runKrakenFuturesAnalysisCycle(): Promise<{
       gate.ok &&
       risk.ok &&
       !sideFull &&
+      fwd.ok &&
       openCount + executed.length < maxPos;
     if (!shadowOn && isFuturesStrategyLive(sig.strategyId) && !gate.ok) {
       held.push(`${sig.pair}:${sig.strategyId}:gate:${gate.reason ?? "blocked"}`);

@@ -1,28 +1,28 @@
 
 === COMPROBACIONES PREVIAS ===
-Desplegando 7bd92c8 Kraken: filtro de historial con 30 operaciones reales cuando las hay
+Desplegando e9e7b8c Kraken: filtro de historial en euros netos (real + simulado, últimas 30)
 
 === COPIA DE ESTADO Y ACTUALIZACIÓN ===
-estado copiado en /root/forgeos-state-20261202-154221 (sin caché)
-Updating 2c88b45..7bd92c8
+estado copiado en /root/forgeos-state-20261202-154857 (sin caché)
+Updating 7bd92c8..e9e7b8c
 Fast-forward
- lib/trading/crypto/futures-engine.ts | 14 +++++++++++---
- 1 file changed, 11 insertions(+), 3 deletions(-)
+ lib/trading/crypto/futures-engine.ts | 28 ++++++++--------------------
+ 1 file changed, 8 insertions(+), 20 deletions(-)
 
 === TESTS DEL BROKER ===
 ...................                                                      [100%]
-19 passed in 0.47s
+19 passed in 0.46s
 
 === BUILD ===
 procesos MT5 antes: terminal=2 puente=1 wine=5
-Mem:            7746        2639        2404           6        3015        5106
-Swap:           4095         226        3869
+Mem:            7746        3220        1871           6        2967        4525
+Swap:           4095         227        3868
      0 MB COMMAND
-   691 MB java
-   384 MB next-server
-   283 MB node
-   195 MB node
-   124 MB node
+   838 MB node
+   692 MB java
+   343 MB next-server
+   150 MB node
+   130 MB node
 
 up to date in 1s
    Generating static pages (153/204) 

@@ -1,0 +1,46 @@
+
+=== COMPROBACIONES PREVIAS ===
+Desplegando e9e7b8c Kraken: filtro de historial en euros netos (real + simulado, últimas 30)
+
+=== COPIA DE ESTADO Y ACTUALIZACIÓN ===
+estado copiado en /root/forgeos-state-20261202-154857 (sin caché)
+Updating 7bd92c8..e9e7b8c
+Fast-forward
+ lib/trading/crypto/futures-engine.ts | 28 ++++++++--------------------
+ 1 file changed, 8 insertions(+), 20 deletions(-)
+
+=== TESTS DEL BROKER ===
+...................                                                      [100%]
+19 passed in 0.46s
+
+=== BUILD ===
+procesos MT5 antes: terminal=2 puente=1 wine=5
+Mem:            7746        3220        1871           6        2967        4525
+Swap:           4095         227        3868
+     0 MB COMMAND
+   838 MB node
+   692 MB java
+   343 MB next-server
+   150 MB node
+   130 MB node
+
+up to date in 1s
+   Generating static pages (153/204) 
+ ✓ Generating static pages (204/204)
+
+=== REINICIO ===
+reiniciados: forgeos forgeos-scheduler forgeos-crypto-engine ibkr-broker
+reiniciado: forgeos-forex-bot
+reiniciado: forgeos-eodhd-us-ws
+reiniciado: forgeos-alerts
+reiniciado: forgeos-scanner
+reiniciado: forgeos-reports
+reiniciado: forgeos-mt5-bridge
+forgeos online
+forgeos-scheduler online
+ibkr-broker online
+forgeos-crypto-engine online
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

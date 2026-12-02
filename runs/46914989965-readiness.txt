@@ -1,0 +1,200 @@
+
+=== CONFIGURACIÓN .env.local (sin secretos) ===
+ANTHROPIC_API_KEY=(definida)
+GROQ_API_KEY=(definida)
+TELEGRAM_BOT_TOKEN=(definida)
+TELEGRAM_CHAT_ID=(definida)
+IBKR_SERVICE_URL=http://127.0.0.1:8002
+IBKR_INTERNAL_API_KEY=(definida)
+LIVE_TRADING_ENABLED=true
+IBKR_READ_ONLY=false
+FOREX_ENABLED=true
+FOREX_MAX_SPREAD_PIPS=3
+FOREX_MAX_POSITIONS=3
+FOREX_RISK_PCT=2
+FOREX_STOP_PIPS=20
+FOREX_TP_PIPS=40
+FOREX_MIN_CONFIDENCE=0.75
+RESEND_API_KEY=(definida)
+IBKR_ACCOUNT_ID=U24225949
+POLYGON_API_KEY=(definida)
+FINNHUB_API_KEY=(definida)
+ALPHA_VANTAGE_API_KEY=(definida)
+FMP_API_KEY=(definida)
+ALPACA_API_KEY=(definida)
+ALPACA_SECRET=(definida)
+EODHD_API_KEY=(definida)
+KRAKEN_API_KEY=(definida)
+KRAKEN_API_SECRET=(definida)
+CRYPTO_BROKER=kraken
+CRYPTO_LIVE_MAX_NOTIONAL_EUR=15
+CRYPTO_LIVE_MAX_POSITIONS=4
+CRYPTO_ENGINE_EXTERNAL=1
+CRYPTO_LIVE_STRATEGIES=
+STOCKS_EXECUTION_ENABLED=true
+STOCKS_EXECUTION_US=true
+STOCKS_EXECUTION_EU=true
+IBKR_FRACTIONAL_ENABLED=false
+KRAKEN_FUTURES_API_KEY=(definida)
+KRAKEN_FUTURES_API_SECRET=(definida)
+STOCKS_EXECUTION_PREMARKET=true
+CRYPTO_VENUE=futures
+FUTURES_SHADOW_MODE=false
+FUTURES_MAX_LEVERAGE=2
+FUTURES_LIVE_STRATEGIES=TREND_PULLBACK_1H_SHORT
+US_PRICE_SOURCE=auto
+MT5_BRIDGE_KEY=(definida)
+FOREX_BOT_LIVE_CONFIRM=true
+FOREX_BOT_MODE=live
+FOREX_BOT_MIN_LOT_MAX_RISK_PCT=5
+FOREX_BOT_MAX_POSITIONS=3
+STOCKS_MONITOR_HOLD=INTC
+FUTURES_EXTRA_DISABLED=RSI2_TREND,FUNDING,RS_VS,BTC_SEASONAL
+
+=== CONFIGURACIÓN broker services/ibkr-broker/.env (sin secretos) ===
+INTERNAL_API_KEY=(definida)
+APPROVAL_SECRET=(definida)
+IBKR_HOST=127.0.0.1
+IBKR_PORT=4003
+IBKR_CLIENT_ID=10
+IBKR_READ_ONLY=false
+LIVE_TRADING_ENABLED=true
+MAX_ORDER_NOTIONAL=250
+MAX_ORDER_QUANTITY=100000
+ALLOWED_CURRENCIES=EUR,USD
+ALLOWED_EXCHANGES=SMART
+FOREX_ENABLED=true
+IBKR_ACCOUNT_ID=U24225949
+IBKR_CONNECT_TIMEOUT_SECONDS=30
+
+=== FRENOS Y BLOQUEOS ===
+--- ibkr-stocks-execution-pause.json
+(no existe)
+
+--- ibkr-broker-no-ack-symbol-day.json
+{
+  "updatedAt": "2026-11-26T09:43:39.928101+00:00",
+  "symbols": {
+    "HOOD": "2026-10-19",
+    "ORCL": "2026-10-19",
+    "AENA": "2026-10-20",
+    "BMW": "2026-11-26",
+    "REP": "2026-10-22",
+    "MBG": "2026-11-16",
+    "SAN": "2026-10-21",
+    "FER": "2026-10-21",
+    "INGA": "2026-11-26",
+    "DTE": "2026-11-04",
+    "BAS": "2026-10-28",
+    "BNP": "2026-11-05",
+    "INTC": "2026-10-30",
+    "AIR": "2026-11-05",
+    "SAP": "2026-11-12",
+    "TTE": "2026-11-26",
+    "PHIA": "2026-11-26"
+  }
+}
+--- ibkr-non-tradable.json
+{
+  "updatedAt": "2026-11-27T09:46:09.742Z",
+  "entries": {
+    "HYDC": {
+      "symbol": "HYDC",
+      "code": null,
+      "message": "Posición antigua del usuario: no vender",
+      "ibkrStatus": "ManualBlock",
+      "addedAt": "2026-10-12T20:29:25.018746Z",
+      "telegramSent": true
+    }
+  }
+}
+--- kraken-futures-daily-risk.json
+{
+  "dayKey": "2026-12-02",
+  "dayStartCapital": 74.3928,
+  "dayPnl": 0.3237000000000023,
+  "exitsOnly": false,
+  "dailyLimitHit": false
+}
+
+=== PRE-MERCADO: preparación para operar en real ===
+señales registradas=92 cerradas=92 mejoraron=72 → listo=True (requiere ≥20 cerradas y mayoría mejorando)
+
+=== CUENTAS IBKR (efectivo y posiciones) ===
+U15513057 base= EUR NAV= 363.77 Disponible= 152.13 USD= 31.47 EUR= 123.15
+U24225949 base= EUR NAV= 128.15 Disponible= 99.67 USD= 108.22 EUR= 0.00
+   U24225949 HYDC 2.0 USD coste= 2.0243
+   U15513057 BBVA 1.0 EUR coste= 25.1
+   U15513057 GNLN 0.25 USD coste= 42.696
+   U15513057 CGBSF 2000.0 USD coste= 0.079049
+   U15513057 AMS 1.0 EUR coste= 64.62
+   U15513057 IAG 2.0 EUR coste= 6.8
+   U24225949 FLYX 2.3786 USD coste= 5.73063985
+   U24225949 INND 30000.0 USD coste= 0.000707
+   U15513057 AENA 4.0 EUR coste= 28.89
+   U15513057 REP 0.0 EUR coste= 0.0
+   U24225949 RECX 2500.0 USD coste= 0.00808
+   U15513057 APTX.OLD 100.0 USD coste= 0.027348
+   U24225949 APLT.CVR 300.0 USD coste= 0.0137
+
+=== BROKER: último error de Python (Traceback) ===
+
+=== ACCIONES: decisiones recientes del ciclo ===
+11|forgeos | [Cycle/stocks] STOCKS_EXECUTION_PREMARKET=true — live-ready: 72/92 premarket improved vs open entry
+11|forgeos | [Cycle/stocks] STOCKS_EXECUTION_PREMARKET=true — live-ready: 72/92 premarket improved vs open entry
+11|forgeos | [Cycle/stocks] STOCKS_EXECUTION_PREMARKET=true — live-ready: 72/92 premarket improved vs open entry
+11|forgeos | [Cycle/stocks] STOCKS_EXECUTION_PREMARKET=true — live-ready: 72/92 premarket improved vs open entry
+11|forgeos | [Cycle/stocks] STOCKS_EXECUTION_PREMARKET=true — live-ready: 72/92 premarket improved vs open entry
+11|forgeos | [Cycle/stocks] STOCKS_EXECUTION_PREMARKET=true — live-ready: 72/92 premarket improved vs open entry
+11|forgeos | [AutoExecute] NVDA → skip (timeout IBKR)
+11|forgeos | [Cycle/stocks] STOCKS_EXECUTION_PREMARKET=true — live-ready: 72/92 premarket improved vs open entry
+
+=== ACCIONES: resumen de ciclos ===
+11|forgeos | [ProStrategy] PYPL: US_LISTED 10:25 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERS
+11|forgeos | [ProStrategy] XYZ: US_LISTED 10:25 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSA
+11|forgeos | [ProStrategy] HOOD: US_LISTED 10:25 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERS
+11|forgeos | [ProStrategy] SOFI: US_LISTED 10:25 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERS
+11|forgeos | [ProStrategy] LLY: US_LISTED 10:25 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSA
+11|forgeos | [ProStrategy] UNH: US_LISTED 10:25 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSA
+11|forgeos | [ProStrategy] JNJ: US_LISTED 10:25 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSA
+11|forgeos | [ProStrategy] ABBV: US_LISTED 10:25 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERS
+11|forgeos | [ProStrategy] MRK: US_LISTED 10:25 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSA
+11|forgeos | [Cycle/stocks] ✅ 98 results, pending=0 phase=USA_REGULAR
+
+=== SCHEDULER ===
+17|forgeos | [Scheduler] Próximo ciclo typed (stocks+crypto+forex) en 180s…
+17|forgeos | [Scheduler] stocks/scan HTTP 200: {"ok":true,"at":"2026-12-02T15:07:35.757Z","screened":0,"prefiltered":0,"analyzed":0,"selectedCount":0,"top":[]}
+17|forgeos | [Scheduler] Ciclos typed completados: 2026-12-02T15:08:05.360Z ok=3 skipped=0 stocks, crypto, forex
+17|forgeos | [Scheduler] Próximo ciclo typed (stocks+crypto+forex) en 180s…
+17|forgeos | [Scheduler] Ciclos typed completados: 2026-12-02T15:11:37.664Z ok=3 skipped=0 stocks, crypto, forex
+17|forgeos | [Scheduler] Próximo ciclo typed (stocks+crypto+forex) en 180s…
+17|forgeos | [Scheduler] Ciclos typed completados: 2026-12-02T15:15:15.454Z ok=3 skipped=0 stocks, crypto, forex
+17|forgeos | [Scheduler] Próximo ciclo typed (stocks+crypto+forex) en 180s…
+17|forgeos | [Scheduler] Ciclos typed completados: 2026-12-02T15:18:47.614Z ok=3 skipped=0 stocks, crypto, forex
+17|forgeos | [Scheduler] Próximo ciclo typed (stocks+crypto+forex) en 180s…
+17|forgeos | [Scheduler] stocks/in-play HTTP 200: {"ok":true,"at":"2026-12-02T15:21:48.680Z","count":0,"symbols":[]}
+17|forgeos | [Scheduler] Ciclos typed completados: 2026-12-02T15:22:20.098Z ok=3 skipped=0 stocks, crypto, forex
+17|forgeos | [Scheduler] Próximo ciclo typed (stocks+crypto+forex) en 180s…
+17|forgeos | [Scheduler] stocks/scan HTTP 200: {"ok":true,"at":"2026-12-02T15:25:21.924Z","screened":0,"prefiltered":0,"analyzed":0,"selectedCount":0,"top":[]}
+17|forgeos | [Scheduler] Ciclos typed completados: 2026-12-02T15:25:51.514Z ok=3 skipped=0 stocks, crypto, forex
+
+=== CRIPTO: motor ===
+2026-12-02 15:23:41 +00:00: [Kraken/Futures] cycle margin=45.3069 symbols=15 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=8 orders=0 shadow=4 held=[PF_UNIUSD:TREND_PULLBACK_1H_SHORT:max_short_2 | PF_AAVEUSD:TREND_PULLBACK_1H_SHOR
+2026-12-02 15:23:41 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=8 orders=0 held=7 6040ms
+2026-12-02 15:24:40 +00:00: [Kraken/Futures] cycle margin=45.3137 symbols=15 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=7 orders=0 shadow=3 held=[PF_UNIUSD:TREND_PULLBACK_1H_SHORT:max_short_2 | PF_AAVEUSD:TREND_PULLBACK_1H_SHOR
+2026-12-02 15:24:41 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=7 orders=0 held=7 5676ms
+2026-12-02 15:25:40 +00:00: [Kraken/Futures] cycle margin=45.3213 symbols=15 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=7 orders=0 shadow=3 held=[PF_UNIUSD:TREND_PULLBACK_1H_SHORT:max_short_2 | PF_AAVEUSD:TREND_PULLBACK_1H_SHOR
+2026-12-02 15:25:41 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=7 orders=0 held=7 5629ms
+2026-12-02 15:26:41 +00:00: [Kraken/Futures] cycle margin=45.3165 symbols=15 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=8 orders=0 shadow=4 held=[PF_UNIUSD:TREND_PULLBACK_1H_SHORT:max_short_2 | PF_AAVEUSD:TREND_PULLBACK_1H_SHOR
+2026-12-02 15:26:41 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=8 orders=0 held=7 5800ms
+2026-12-02 15:27:41 +00:00: [Kraken/Futures] cycle margin=45.3117 symbols=15 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=7 orders=0 shadow=3 held=[PF_UNIUSD:TREND_PULLBACK_1H_SHORT:max_short_2 | PF_AAVEUSD:TREND_PULLBACK_1H_SHOR
+2026-12-02 15:27:41 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=7 orders=0 held=7 5748ms
+2026-12-02 08:11:11 +00:00: [Telegram] sendMessage falló — sin message_id en respuesta
+2026-12-02 08:11:21 +00:00: [Kraken/Futures] PF_AAVEUSD: posición viva sin journal abierto → reabierta (C40_F31_3EMA_STOCH_M30)
+2026-12-02 08:14:12 +00:00: [Telegram] sendMessage failed: fetch failed
+2026-12-02 08:14:12 +00:00: [Telegram] sendMessage falló — sin message_id en respuesta
+2026-12-02 12:56:06 +00:00: [Kraken/Futures] ⚠ PF_ETCUSD sin stop reduce-only en el exchange
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

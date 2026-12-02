@@ -1,7 +1,7 @@
 
-=== AJUSTE IB_MAX_ROUNDTRIP_COST_PCT ===
-antes: 2
-IB_MAX_ROUNDTRIP_COST_PCT=1.5
+=== AJUSTE IB_COST_GATE ===
+antes: true
+IB_COST_GATE=true
 forgeos y scheduler reiniciados
 --- preparación ---
 líneas clave: 7

@@ -1,14 +1,14 @@
 
 === BOT FOREX ===
-proceso: online reinicios: 68
+proceso: online reinicios: 70
 modo: live (vacío = shadow) · OANDA: no configurado · entorno: 
 --- últimos ciclos
-2026-12-02 15:23:34 +00:00: 2026-12-02T15:23:33.909Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.32 EUR abiertas=0 simuladas=14 entradas=0 pnlHoy=-5.24 | freno diario activo
-2026-12-02 15:24:34 +00:00: 2026-12-02T15:24:33.921Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.32 EUR abiertas=0 simuladas=14 entradas=0 pnlHoy=-5.24 | freno diario activo
-2026-12-02 15:25:34 +00:00: 2026-12-02T15:25:33.935Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.32 EUR abiertas=0 simuladas=14 entradas=0 pnlHoy=-5.24 | freno diario activo
-2026-12-02 15:26:34 +00:00: 2026-12-02T15:26:33.949Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.32 EUR abiertas=0 simuladas=14 entradas=0 pnlHoy=-5.24 | freno diario activo
-2026-12-02 15:27:34 +00:00: 2026-12-02T15:27:33.962Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.32 EUR abiertas=0 simuladas=14 entradas=0 pnlHoy=-5.24 | freno diario activo
-2026-12-02 15:28:34 +00:00: 2026-12-02T15:28:33.975Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.32 EUR abiertas=0 simuladas=14 entradas=0 pnlHoy=-5.24 | freno diario activo
+2026-12-02 15:36:40 +00:00: [ForexBot] boot pid=2447894 entry=forex-bot-main.ts mode=live
+2026-12-02 15:36:40 +00:00: [ForexBot] arranque intervalo=60000ms
+2026-12-02 15:36:49 +00:00: 2026-12-02T15:36:40.857Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=500.00 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | EUR_USD MT5: fetch failed | GBP_USD MT5: fetch failed | USD_JPY MT5: fetch failed | AUD_USD MT5: fetch failed | USD_CAD MT5: fetch failed | USD_CHF MT5: fetch failed
+2026-12-02 15:37:43 +00:00: 2026-12-02T15:37:40.981Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=61.32 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | freno diario activo
+2026-12-02 15:38:41 +00:00: 2026-12-02T15:38:40.995Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=61.32 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | freno diario activo
+2026-12-02 15:39:41 +00:00: 2026-12-02T15:39:41.019Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=61.32 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | freno diario activo
 --- resumen diario
 2026-12-02 03:00:30 +00:00: [Telegram] sendMessage HTTP 400: {"ok":false,"error_code":400,"description":"Bad Request: can't parse entities: Unsupported start tag \"\" at byte offset 172"}
 2026-12-02 03:00:30 +00:00: [Telegram] sendMessage falló — sin message_id en respuesta
@@ -29,12 +29,12 @@ live V01_ENGULF_EMA_VOL_GOLD_M30 GOLD long 0.001 abierta 2026-11-30T15:00 entrad
 live F04_KUMO_AUDNZD_H4 AUD_NZD short 0.01 abierta 2026-11-30T11:00 entrada 1.2153100000000001 SL 1.22106 TP 1.19805 | cierre 2026-12-01T04:37 SL P&L -2.94 R -1.01
 live F10_BB_RSI_ADX_CADJPY_H4 CAD_JPY short 0.01 abierta 2026-12-02T03:00 entrada 112.656 SL 113.124 TP 111.253 | cierre 2026-12-02T09:48 SL P&L -2.68 R -1.0
 live F04_KUMO_US100_M30 US100 short 0.001 abierta 2026-12-02T07:30 entrada 27255.1 SL 27392.1 TP 26844.2 | cierre 2026-12-02T12:18 SL P&L -2.56 R -1.0
+shadow F12_PSAR_MACD_EURAUD_D1 EUR_AUD short 0 abierta 2026-12-01T00:00 entrada 1.6452900000000001 SL 1.66592 TP 1.58339 | cierre abierta None P&L None R None
 shadow F12_PSAR_MACD_US500_D1 US500 long 0 abierta 2026-12-01T00:00 entrada 7371.7 SL 7060.4 TP 8305.6 | cierre abierta None P&L None R None
 shadow F25_THREE_RSI_GBPCHF_D1 GBP_CHF long 0 abierta 2026-12-02T00:00 entrada 1.10276 SL 1.09212 TP 1.13469 | cierre abierta None P&L None R None
 shadow F05_ELDER_MOM_US500_D1 US500 long 0 abierta 2026-12-02T00:00 entrada 7408 SL 7106.7 TP 8311.8 | cierre abierta None P&L None R None
 shadow F37_UMI_USDJPY_H1 USD_JPY long 0.01 abierta 2026-12-02T06:00 entrada 160.731 SL 160.423 TP 161.656 | cierre abierta None P&L None R None
 shadow F17_TWO_STOCH_US100_H4 US100 short 0 abierta 2026-12-02T07:00 entrada 27282.5 SL 27867.4 TP 25527.7 | cierre abierta None P&L None R None
-shadow F05_ELDER_MOM_USDJPY_M30 USD_JPY long 0.01 abierta 2026-12-02T08:00 entrada 160.861 SL 160.646 TP 161.506 | cierre abierta None P&L None R None
 --- preparación ---
 líneas clave: 7
 256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)

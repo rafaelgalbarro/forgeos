@@ -3,12 +3,12 @@
 proceso: online reinicios: 72
 modo: live (vacío = shadow) · OANDA: no configurado · entorno: 
 --- últimos ciclos
-2026-12-02 15:57:07 +00:00: 2026-12-02T15:57:06.965Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=500.00 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | EUR_USD MT5: fetch failed | GBP_USD MT5: fetch failed | USD_JPY MT5: fetch failed | AUD_USD MT5: fetch failed | USD_CAD MT5: fetch failed | USD_CHF MT5: fetch failed
-2026-12-02 15:58:07 +00:00: 2026-12-02T15:58:06.974Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=61.32 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | freno diario activo
-2026-12-02 15:59:07 +00:00: 2026-12-02T15:59:07.004Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=61.32 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | freno diario activo
-2026-12-02 16:00:09 +00:00: 2026-12-02T16:00:07.035Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.32 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | freno diario activo
-2026-12-02 16:01:07 +00:00: 2026-12-02T16:01:07.063Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.32 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | freno diario activo
-2026-12-02 16:02:07 +00:00: 2026-12-02T16:02:07.063Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.32 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | freno diario activo
+2026-12-02 16:19:07 +00:00: 2026-12-02T16:19:07.404Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.32 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | freno diario activo
+2026-12-02 16:20:07 +00:00: 2026-12-02T16:20:07.432Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.32 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | freno diario activo
+2026-12-02 16:21:07 +00:00: 2026-12-02T16:21:07.440Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.32 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | freno diario activo
+2026-12-02 16:22:07 +00:00: 2026-12-02T16:22:07.465Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.32 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | freno diario activo
+2026-12-02 16:23:07 +00:00: 2026-12-02T16:23:07.482Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.32 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | freno diario activo
+2026-12-02 16:24:07 +00:00: 2026-12-02T16:24:07.494Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.32 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | freno diario activo
 --- resumen diario
 2026-12-02 03:00:30 +00:00: [Telegram] sendMessage HTTP 400: {"ok":false,"error_code":400,"description":"Bad Request: can't parse entities: Unsupported start tag \"\" at byte offset 172"}
 2026-12-02 03:00:30 +00:00: [Telegram] sendMessage falló — sin message_id en respuesta

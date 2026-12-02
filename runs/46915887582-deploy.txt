@@ -1,0 +1,52 @@
+
+=== COMPROBACIONES PREVIAS ===
+Desplegando 2c88b45 Revisión 02/12: filtro de historial real (rodaje) en OANDA y Kraken, freno por estrategia más rápido, comisión BME 3 €
+
+=== COPIA DE ESTADO Y ACTUALIZACIÓN ===
+estado copiado en /root/forgeos-state-20261202-153252 (sin caché)
+Updating 6b7a3c3..2c88b45
+Fast-forward
+ deploy/remote/forgeos-remote.sh                    | 59 ++++++++++++++++++++++
+ lib/forex-bot/engine-extra.ts                      |  6 ++-
+ lib/forex-bot/engine.ts                            |  6 ++-
+ lib/forex-bot/killswitch.ts                        | 24 ++++++++-
+ lib/trading/costs/ibkr-stock-costs.ts              |  6 +--
+ .../crypto/__tests__/futures-engine-e2e.test.ts    |  1 +
+ lib/trading/crypto/futures-engine.ts               | 41 +++++++++++++++
+ 7 files changed, 135 insertions(+), 8 deletions(-)
+
+=== TESTS DEL BROKER ===
+...................                                                      [100%]
+19 passed in 0.42s
+
+=== BUILD ===
+procesos MT5 antes: terminal=2 puente=1 wine=5
+Mem:            7746        3173        1177           6        3708        4572
+Swap:           4095         206        3889
+     0 MB COMMAND
+   685 MB java
+   553 MB next-server
+   379 MB node
+   255 MB node
+   176 MB node
+
+up to date in 1s
+   Generating static pages (153/204) 
+ ✓ Generating static pages (204/204)
+
+=== REINICIO ===
+reiniciados: forgeos forgeos-scheduler forgeos-crypto-engine ibkr-broker
+reiniciado: forgeos-forex-bot
+reiniciado: forgeos-eodhd-us-ws
+reiniciado: forgeos-alerts
+reiniciado: forgeos-scanner
+reiniciado: forgeos-reports
+reiniciado: forgeos-mt5-bridge
+forgeos online
+forgeos-scheduler online
+ibkr-broker online
+forgeos-crypto-engine online
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

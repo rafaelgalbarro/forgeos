@@ -1,15 +1,19 @@
 
 === COMPROBACIONES PREVIAS ===
-Desplegando 6b7a3c3 IB: cada cierre hecho por IB se avisa una sola vez (antes 4 mensajes y repetido tras reinicio); Kraken: desactivar por prefijo
+Desplegando 2c88b45 Revisión 02/12: filtro de historial real (rodaje) en OANDA y Kraken, freno por estrategia más rápido, comisión BME 3 €
 
 === COPIA DE ESTADO Y ACTUALIZACIÓN ===
-estado copiado en /root/forgeos-state-20261125-170616 (sin caché)
-Updating a4dba5b..6b7a3c3
+estado copiado en /root/forgeos-state-20261202-153252 (sin caché)
+Updating 6b7a3c3..2c88b45
 Fast-forward
- deploy/remote/forgeos-remote.sh      | 20 +++++++++++++++++---
- lib/trading/crypto/futures-config.ts |  4 +++-
- src/core/trading/position-monitor.ts | 22 ++++++++++++++++++++--
- 3 files changed, 40 insertions(+), 6 deletions(-)
+ deploy/remote/forgeos-remote.sh                    | 59 ++++++++++++++++++++++
+ lib/forex-bot/engine-extra.ts                      |  6 ++-
+ lib/forex-bot/engine.ts                            |  6 ++-
+ lib/forex-bot/killswitch.ts                        | 24 ++++++++-
+ lib/trading/costs/ibkr-stock-costs.ts              |  6 +--
+ .../crypto/__tests__/futures-engine-e2e.test.ts    |  1 +
+ lib/trading/crypto/futures-engine.ts               | 41 +++++++++++++++
+ 7 files changed, 135 insertions(+), 8 deletions(-)
 
 === TESTS DEL BROKER ===
 ...................                                                      [100%]
@@ -17,14 +21,14 @@ Fast-forward
 
 === BUILD ===
 procesos MT5 antes: terminal=2 puente=1 wine=5
-Mem:            7746        3150         957           4        3948        4595
-Swap:           4095         207        3888
+Mem:            7746        3173        1177           6        3708        4572
+Swap:           4095         206        3889
      0 MB COMMAND
-   706 MB java
-   576 MB node
-   415 MB next-server
-   262 MB node
-   164 MB node
+   685 MB java
+   553 MB next-server
+   379 MB node
+   255 MB node
+   176 MB node
 
 up to date in 1s
    Generating static pages (153/204) 

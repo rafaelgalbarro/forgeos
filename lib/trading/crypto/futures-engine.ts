@@ -115,44 +115,32 @@ function liquidationDistancePct(
  * started (real + simulated legs on Kraken Futures) is positive over its last FUTURES_FWD_WINDOW (30)
  * closed trades, with at least FUTURES_FWD_MIN_TRADES (5). Otherwise it keeps running in simulation.
  */
-let fwdCache: { at: number; map: Map<string, { n: number; sumR: number }> } | null = null;
+let fwdCache: { at: number; map: Map<string, { n: number; sum: number }> } | null = null;
 function futuresForwardGate(strategy: string, side: "long" | "short"): { ok: boolean; reason: string | null } {
   const minN = Math.max(0, Number(process.env.FUTURES_FWD_MIN_TRADES ?? "5") || 0);
   const win = Math.max(3, Number(process.env.FUTURES_FWD_WINDOW ?? "30") || 30);
   if (minN === 0) return { ok: true, reason: null };
   if (!fwdCache || Date.now() - fwdCache.at > 60_000) {
+    // judged in net € (what the account actually gets), real and simulated legs in time order: a
+    // blocked strategy keeps producing simulated legs, so it can earn its way back
     const groups = new Map<string, number[]>();
-    const realGroups = new Map<string, number[]>();
     const rows = readCryptoJournal(8000)
       .filter((t) => t.exitReason && t.exitReason !== "ENTRY_NOT_FILLED" && t.netPnlEur != null && (t as { venue?: string }).venue !== "spot")
       .sort((a, b) => String(a.at).localeCompare(String(b.at)));
     for (const t of rows) {
       const sd = (t as { positionSide?: "long" | "short" }).positionSide ?? (t.side === "SELL" ? "short" : "long");
-      let r = t.rMultiple ?? null;
-      if (r == null && t.stopLoss && t.entry && t.netPct != null) {
-        const stopPct = Math.abs(t.entry - t.stopLoss) / t.entry;
-        if (stopPct > 0) r = t.netPct / 100 / stopPct;
-      }
-      if (r == null) r = (t.netPnlEur ?? 0) > 0 ? 1 : -1;
       const k = `${String(t.strategy).toUpperCase()}|${sd}`;
       const g = groups.get(k) ?? [];
-      g.push(r);
+      g.push(Number(t.netPnlEur));
       groups.set(k, g);
-      if (!t.shadow) { const rg = realGroups.get(k) ?? []; rg.push(r); realGroups.set(k, rg); }
     }
-    // A strategy with a full window of REAL trades is judged on those (simulated legs include signals on
-    // other contracts/times that real money never took); otherwise on real + simulated together.
-    const map = new Map<string, { n: number; sumR: number }>();
-    for (const [k, g] of groups) {
-      const rg = realGroups.get(k) ?? [];
-      const src = rg.length >= win ? rg : g;
-      map.set(k, { n: g.length, sumR: src.slice(-win).reduce((x, y) => x + y, 0) });
-    }
+    const map = new Map<string, { n: number; sum: number }>();
+    for (const [k, g] of groups) map.set(k, { n: g.length, sum: g.slice(-win).reduce((x, y) => x + y, 0) });
     fwdCache = { at: Date.now(), map };
   }
-  const rec = fwdCache.map.get(`${strategy.toUpperCase()}|${side}`) ?? { n: 0, sumR: 0 };
+  const rec = fwdCache.map.get(`${strategy.toUpperCase()}|${side}`) ?? { n: 0, sum: 0 };
   if (rec.n < minN) return { ok: false, reason: `rodaje_${rec.n}_${minN}` };
-  if (rec.sumR <= 0) return { ok: false, reason: `fwd_${rec.sumR.toFixed(1)}R` };
+  if (rec.sum <= 0) return { ok: false, reason: `fwd_${rec.sum.toFixed(2)}EUR` };
   return { ok: true, reason: null };
 }
 

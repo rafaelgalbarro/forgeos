@@ -1,14 +1,14 @@
 
 === BOT FOREX ===
-proceso: online reinicios: 70
+proceso: online reinicios: 72
 modo: live (vacío = shadow) · OANDA: no configurado · entorno: 
 --- últimos ciclos
-2026-12-02 15:36:40 +00:00: [ForexBot] boot pid=2447894 entry=forex-bot-main.ts mode=live
-2026-12-02 15:36:40 +00:00: [ForexBot] arranque intervalo=60000ms
-2026-12-02 15:36:49 +00:00: 2026-12-02T15:36:40.857Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=500.00 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | EUR_USD MT5: fetch failed | GBP_USD MT5: fetch failed | USD_JPY MT5: fetch failed | AUD_USD MT5: fetch failed | USD_CAD MT5: fetch failed | USD_CHF MT5: fetch failed
-2026-12-02 15:37:43 +00:00: 2026-12-02T15:37:40.981Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=61.32 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | freno diario activo
-2026-12-02 15:38:41 +00:00: 2026-12-02T15:38:40.995Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=61.32 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | freno diario activo
-2026-12-02 15:39:41 +00:00: 2026-12-02T15:39:41.019Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=61.32 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | freno diario activo
+2026-12-02 15:51:06 +00:00: [ForexBot] boot pid=2451351 entry=forex-bot-main.ts mode=live
+2026-12-02 15:51:06 +00:00: [ForexBot] arranque intervalo=60000ms
+2026-12-02 15:51:15 +00:00: 2026-12-02T15:51:06.726Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=500.00 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | EUR_USD MT5: fetch failed | GBP_USD MT5: fetch failed | USD_JPY MT5: fetch failed | AUD_USD MT5: fetch failed | USD_CAD MT5: fetch failed | USD_CHF MT5: fetch failed
+2026-12-02 15:52:07 +00:00: 2026-12-02T15:52:06.838Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=500.00 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | EUR_USD MT5: fetch failed | GBP_USD MT5: fetch failed | USD_JPY MT5: fetch failed | AUD_USD MT5: fetch failed | USD_CAD MT5: fetch failed | USD_CHF MT5: fetch failed
+2026-12-02 15:53:07 +00:00: 2026-12-02T15:53:06.866Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=500.00 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | EUR_USD MT5: fetch failed | GBP_USD MT5: fetch failed | USD_JPY MT5: fetch failed | AUD_USD MT5: fetch failed | USD_CAD MT5: fetch failed | USD_CHF MT5: fetch failed
+2026-12-02 15:54:09 +00:00: 2026-12-02T15:54:06.877Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=61.32 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | sin órdenes reales: cuenta MT5 sin permiso de trading (OANDA) [10017 Trade disabled] | freno diario activo
 --- resumen diario
 2026-12-02 03:00:30 +00:00: [Telegram] sendMessage HTTP 400: {"ok":false,"error_code":400,"description":"Bad Request: can't parse entities: Unsupported start tag \"\" at byte offset 172"}
 2026-12-02 03:00:30 +00:00: [Telegram] sendMessage falló — sin message_id en respuesta

@@ -1,0 +1,41 @@
+
+=== BOT FOREX ===
+proceso: online reinicios: 72
+modo: live (vacío = shadow) · OANDA: no configurado · entorno: 
+--- últimos ciclos
+2026-12-02 15:51:06 +00:00: [ForexBot] boot pid=2451351 entry=forex-bot-main.ts mode=live
+2026-12-02 15:51:06 +00:00: [ForexBot] arranque intervalo=60000ms
+2026-12-02 15:51:15 +00:00: 2026-12-02T15:51:06.726Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=500.00 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | EUR_USD MT5: fetch failed | GBP_USD MT5: fetch failed | USD_JPY MT5: fetch failed | AUD_USD MT5: fetch failed | USD_CAD MT5: fetch failed | USD_CHF MT5: fetch failed
+2026-12-02 15:52:07 +00:00: 2026-12-02T15:52:06.838Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=500.00 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | EUR_USD MT5: fetch failed | GBP_USD MT5: fetch failed | USD_JPY MT5: fetch failed | AUD_USD MT5: fetch failed | USD_CAD MT5: fetch failed | USD_CHF MT5: fetch failed
+2026-12-02 15:53:07 +00:00: 2026-12-02T15:53:06.866Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=500.00 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | EUR_USD MT5: fetch failed | GBP_USD MT5: fetch failed | USD_JPY MT5: fetch failed | AUD_USD MT5: fetch failed | USD_CAD MT5: fetch failed | USD_CHF MT5: fetch failed
+2026-12-02 15:54:09 +00:00: 2026-12-02T15:54:06.877Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=61.32 EUR abiertas=0 simuladas=13 entradas=0 pnlHoy=-5.24 | sin órdenes reales: cuenta MT5 sin permiso de trading (OANDA) [10017 Trade disabled] | freno diario activo
+--- resumen diario
+2026-12-02 03:00:30 +00:00: [Telegram] sendMessage HTTP 400: {"ok":false,"error_code":400,"description":"Bad Request: can't parse entities: Unsupported start tag \"\" at byte offset 172"}
+2026-12-02 03:00:30 +00:00: [Telegram] sendMessage falló — sin message_id en respuesta
+--- operaciones
+reales: 64 · simuladas: 400
+live F27_4UJ_USDJPY_M30 USD_JPY long 0.01 abierta 2026-11-25T07:00 entrada 159.266 SL 159.043 TP 160.159 | cierre 2026-11-25T07:30 RULE P&L -1.09 R -0.85
+live F20_EMA_RVI_USDJPY_M15 USD_JPY short 0.01 abierta 2026-11-25T07:45 entrada 159.048 SL 159.23 TP 158.503 | cierre 2026-11-25T08:00 SL P&L -1.06 R -1.01
+live V01_ENGULF_EMA_VOL_USDCHF_M30 USD_CHF short 0.01 abierta 2026-11-25T09:00 entrada 0.83365 SL 0.8355 TP 0.83087 | cierre 2026-11-25T12:07 TP P&L 3.07 R 1.51
+live F20_EMA_RVI_USDJPY_M15 USD_JPY short 0.01 abierta 2026-11-25T12:30 entrada 159.248 SL 159.44 TP 158.672 | cierre 2026-11-25T14:15 RULE P&L -0.78 R -0.71
+live V02_PINBAR_BB_VOL_USDJPY_M30 USD_JPY long 0.01 abierta 2026-11-25T15:00 entrada 159.244 SL 158.969 TP 160.069 | cierre 2026-11-25T16:34 SL P&L -1.61 R -1.02
+live F33_DOUBLE_MACD_USDJPY_M30 USD_JPY short 0.01 abierta 2026-11-26T09:00 entrada 159.114 SL 159.302 TP 158.55 | cierre 2026-11-26T10:00 RULE P&L -0.69 R -0.64
+live F33_DOUBLE_MACD_GOLD_M30 GOLD long 0.001 abierta 2026-11-26T14:00 entrada 3571.02 SL 3544.38 TP 3650.93 | cierre 2026-11-27T02:00 TIME P&L 1.76 R 0.76
+live F33_DOUBLE_MACD_USDJPY_M30 USD_JPY long 0.01 abierta 2026-11-26T15:30 entrada 159.259 SL 159.118 TP 159.682 | cierre 2026-11-27T03:00 RULE P&L -0.45 R -0.6
+live F10_BB_RSI_ADX_AUDUSD_M15 AUD_USD long 0.01 abierta 2026-11-27T13:45 entrada 0.66595 SL 0.66496 TP 0.66891 | cierre 2026-11-27T14:38 SL P&L -0.9 R -1
+live ST_E1_EURUSD_M15 EUR_USD long 0.02 abierta 2026-11-30T02:00 entrada 1.09077 SL 1.09005 TP 1.09285 | cierre 2026-11-30T05:00 TIME P&L 2.93 R 2.22
+live F10_BB_RSI_ADX_AUDUSD_M15 AUD_USD long 0.01 abierta 2026-11-30T08:00 entrada 0.66306 SL 0.66215 TP 0.66578 | cierre 2026-11-30T08:33 SL P&L -0.83 R -1
+live V01_ENGULF_EMA_VOL_GOLD_M30 GOLD long 0.001 abierta 2026-11-30T15:00 entrada 3653.08 SL 3623.01 TP 3698.19 | cierre 2026-11-30T23:53 SL P&L -2.88 R -1.0
+live F04_KUMO_AUDNZD_H4 AUD_NZD short 0.01 abierta 2026-11-30T11:00 entrada 1.2153100000000001 SL 1.22106 TP 1.19805 | cierre 2026-12-01T04:37 SL P&L -2.94 R -1.01
+live F10_BB_RSI_ADX_CADJPY_H4 CAD_JPY short 0.01 abierta 2026-12-02T03:00 entrada 112.656 SL 113.124 TP 111.253 | cierre 2026-12-02T09:48 SL P&L -2.68 R -1.0
+live F04_KUMO_US100_M30 US100 short 0.001 abierta 2026-12-02T07:30 entrada 27255.1 SL 27392.1 TP 26844.2 | cierre 2026-12-02T12:18 SL P&L -2.56 R -1.0
+shadow F12_PSAR_MACD_EURAUD_D1 EUR_AUD short 0 abierta 2026-12-01T00:00 entrada 1.6452900000000001 SL 1.66592 TP 1.58339 | cierre abierta None P&L None R None
+shadow F12_PSAR_MACD_US500_D1 US500 long 0 abierta 2026-12-01T00:00 entrada 7371.7 SL 7060.4 TP 8305.6 | cierre abierta None P&L None R None
+shadow F25_THREE_RSI_GBPCHF_D1 GBP_CHF long 0 abierta 2026-12-02T00:00 entrada 1.10276 SL 1.09212 TP 1.13469 | cierre abierta None P&L None R None
+shadow F05_ELDER_MOM_US500_D1 US500 long 0 abierta 2026-12-02T00:00 entrada 7408 SL 7106.7 TP 8311.8 | cierre abierta None P&L None R None
+shadow F37_UMI_USDJPY_H1 USD_JPY long 0.01 abierta 2026-12-02T06:00 entrada 160.731 SL 160.423 TP 161.656 | cierre abierta None P&L None R None
+shadow F17_TWO_STOCH_US100_H4 US100 short 0 abierta 2026-12-02T07:00 entrada 27282.5 SL 27867.4 TP 25527.7 | cierre abierta None P&L None R None
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

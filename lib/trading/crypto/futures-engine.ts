@@ -112,16 +112,17 @@ function liquidationDistancePct(
 
 /**
  * Forward gate (review 02/12): real money only for a strategy+direction whose own record since it
- * started (real + simulated legs on Kraken Futures) is positive over its last FUTURES_FWD_WINDOW (20)
+ * started (real + simulated legs on Kraken Futures) is positive over its last FUTURES_FWD_WINDOW (30)
  * closed trades, with at least FUTURES_FWD_MIN_TRADES (5). Otherwise it keeps running in simulation.
  */
 let fwdCache: { at: number; map: Map<string, { n: number; sumR: number }> } | null = null;
 function futuresForwardGate(strategy: string, side: "long" | "short"): { ok: boolean; reason: string | null } {
   const minN = Math.max(0, Number(process.env.FUTURES_FWD_MIN_TRADES ?? "5") || 0);
-  const win = Math.max(3, Number(process.env.FUTURES_FWD_WINDOW ?? "20") || 20);
+  const win = Math.max(3, Number(process.env.FUTURES_FWD_WINDOW ?? "30") || 30);
   if (minN === 0) return { ok: true, reason: null };
   if (!fwdCache || Date.now() - fwdCache.at > 60_000) {
     const groups = new Map<string, number[]>();
+    const realGroups = new Map<string, number[]>();
     const rows = readCryptoJournal(8000)
       .filter((t) => t.exitReason && t.exitReason !== "ENTRY_NOT_FILLED" && t.netPnlEur != null && (t as { venue?: string }).venue !== "spot")
       .sort((a, b) => String(a.at).localeCompare(String(b.at)));
@@ -137,9 +138,16 @@ function futuresForwardGate(strategy: string, side: "long" | "short"): { ok: boo
       const g = groups.get(k) ?? [];
       g.push(r);
       groups.set(k, g);
+      if (!t.shadow) { const rg = realGroups.get(k) ?? []; rg.push(r); realGroups.set(k, rg); }
     }
+    // A strategy with a full window of REAL trades is judged on those (simulated legs include signals on
+    // other contracts/times that real money never took); otherwise on real + simulated together.
     const map = new Map<string, { n: number; sumR: number }>();
-    for (const [k, g] of groups) map.set(k, { n: g.length, sumR: g.slice(-win).reduce((x, y) => x + y, 0) });
+    for (const [k, g] of groups) {
+      const rg = realGroups.get(k) ?? [];
+      const src = rg.length >= win ? rg : g;
+      map.set(k, { n: g.length, sumR: src.slice(-win).reduce((x, y) => x + y, 0) });
+    }
     fwdCache = { at: Date.now(), map };
   }
   const rec = fwdCache.map.get(`${strategy.toUpperCase()}|${side}`) ?? { n: 0, sumR: 0 };

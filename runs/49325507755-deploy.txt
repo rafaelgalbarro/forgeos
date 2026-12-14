@@ -1,0 +1,56 @@
+
+=== COMPROBACIONES PREVIAS ===
+Desplegando a4f2050 Estudio 14/12: OANDA real solo desde H1; Kraken: resultado real desde el registro de la cuenta, objetivo como orden limitada, corrección del histórico; backtest de filtro de tendencia
+
+=== COPIA DE ESTADO Y ACTUALIZACIÓN ===
+estado copiado en /root/forgeos-state-20261214-154415 (sin caché)
+Updating 9f67a8c..a4f2050
+Fast-forward
+ deploy/remote/forgeos-remote.sh       | 69 ++++++++++++++++++++++++-
+ lib/brokers/kraken-futures/adapter.ts | 51 ++++++++++++++++++-
+ lib/forex-bot/engine-extra.ts         |  6 ++-
+ lib/forex-bot/engine.ts               |  4 +-
+ lib/forex-bot/forum40.ts              | 23 ++++++++-
+ lib/forex-bot/killswitch.ts           |  9 ++++
+ lib/trading/crypto/futures-engine.ts  | 23 +++++++--
+ lib/trading/crypto/journal-crypto.ts  | 11 ++--
+ scripts/forex-bot.cjs                 |  2 +-
+ scripts/fx-trend-filter.ts            | 94 +++++++++++++++++++++++++++++++++++
+ 10 files changed, 277 insertions(+), 15 deletions(-)
+ create mode 100644 scripts/fx-trend-filter.ts
+
+=== TESTS DEL BROKER ===
+...................                                                      [100%]
+19 passed in 0.43s
+
+=== BUILD ===
+procesos MT5 antes: terminal=2 puente=1 wine=5
+Mem:            7746        3071        2213           6        2776        4674
+Swap:           4095         519        3576
+     0 MB COMMAND
+   672 MB java
+   484 MB node
+   369 MB next-server
+   210 MB node
+   154 MB python3
+
+up to date in 1s
+   Generating static pages (153/204) 
+ ✓ Generating static pages (204/204)
+
+=== REINICIO ===
+reiniciados: forgeos forgeos-scheduler forgeos-crypto-engine ibkr-broker
+reiniciado: forgeos-forex-bot
+reiniciado: forgeos-eodhd-us-ws
+reiniciado: forgeos-alerts
+reiniciado: forgeos-scanner
+reiniciado: forgeos-reports
+reiniciado: forgeos-mt5-bridge
+forgeos online
+forgeos-scheduler online
+ibkr-broker online
+forgeos-crypto-engine online
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

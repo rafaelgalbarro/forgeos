@@ -1,31 +1,29 @@
 
 === COMPROBACIONES PREVIAS ===
-Desplegando 1ca4975 kraken-ledger: registro de cuenta (solo lectura)
+Desplegando 9f67a8c kraken-ledger: filas de ejecuciones opcionales
 
 === COPIA DE ESTADO Y ACTUALIZACIÓN ===
-estado copiado en /root/forgeos-state-20261214-152150 (sin caché)
-Updating 1a5a16a..1ca4975
+estado copiado en /root/forgeos-state-20261214-152557 (sin caché)
+Updating 1ca4975..9f67a8c
 Fast-forward
- deploy/remote/forgeos-remote.sh |  5 +++
- scripts/forex-bot.cjs           |  2 +-
- scripts/kraken-ledger.ts        | 71 +++++++++++++++++++++++++++++++++++++++++
- 3 files changed, 77 insertions(+), 1 deletion(-)
- create mode 100644 scripts/kraken-ledger.ts
+ deploy/remote/forgeos-remote.sh | 2 +-
+ scripts/kraken-ledger.ts        | 6 ++++++
+ 2 files changed, 7 insertions(+), 1 deletion(-)
 
 === TESTS DEL BROKER ===
 ...................                                                      [100%]
-19 passed in 0.36s
+19 passed in 0.38s
 
 === BUILD ===
-procesos MT5 antes: terminal=1 puente=1 wine=5
-Mem:            7746        3272        1201           6        3587        4473
-Swap:           4095         393        3702
+procesos MT5 antes: terminal=2 puente=0 wine=3
+Mem:            7746        2692        2348           6        3020        5053
+Swap:           4095         474        3621
      0 MB COMMAND
-   818 MB node
-   679 MB java
-   376 MB next-server
-   218 MB node
-   144 MB node
+   614 MB java
+   554 MB node
+   392 MB next-server
+   130 MB node
+   128 MB node
 
 up to date in 1s
    Generating static pages (153/204) 

@@ -1140,6 +1140,37 @@ except Exception as e:
     print("KRAKEN error", e)
 PY
     ;;
+  trade-study)
+    # Read-only (owner 14/12): OANDA configuration + every trade with MFE/MAE, Kraken futures trades.
+    sec "OANDA (estudio)"
+    timeout 2400 node scripts/forex-bot.cjs study "${ARG:-90}" 2>&1 | grep -E "^(CFG|T)\|"
+    sec "KRAKEN (estudio)"
+    DAYS="${ARG:-90}" python3 - <<'PY'
+import json, os, datetime
+days = int(os.environ.get("DAYS") or 90)
+cut = (datetime.datetime.utcnow() - datetime.timedelta(days=days)).isoformat()
+last = {}
+for line in open("/var/www/forgeos/.forgeos/journal/crypto-trades.jsonl"):
+    try: t = json.loads(line)
+    except Exception: continue
+    if t.get("venue") != "futures": continue
+    last[str(t.get("signalKey") or (t.get("at"), t.get("strategy"), t.get("pair")))] = t
+for t in sorted(last.values(), key=lambda x: x.get("at") or ""):
+    if t.get("open") or t.get("netPnlEur") is None: continue
+    if t.get("shadow") and (t.get("at") or "") < cut: continue
+    side = t.get("positionSide") or ("short" if t.get("side") == "SELL" else "long")
+    f = lambda k: "" if t.get(k) is None else t.get(k)
+    print("K|%s|%s|%s|%s|%s|%s|%s|%s|%s|%s|%s|%s|%s|%s|%s|%s" % ("sim" if t.get("shadow") else "REAL", t.get("strategy"), t.get("pair"), side, t.get("at"), f("entry"), f("stopLoss"), f("takeProfit"), f("exit"), f("exitReason"), f("netPnlEur"), f("rMultiple"), f("mfePct"), f("maePct"), f("durationMs"), f("regime")))
+PY
+    sec "KRAKEN configuración"
+    grep -E "^(FUTURES_LIVE_STRATEGIES|FUTURES_EXTRA_DISABLED|FUTURES_MAX_SAME_SIDE|FUTURES_LEVERAGE)=" .env.local 2>/dev/null
+    python3 -c "
+import json
+j=json.load(open('/var/www/forgeos/.forgeos/crypto-forum40-latest.json'))
+for r in j['results']:
+    if r.get('locked') and r.get('liveEligible'): print('C40|%s|%s|%s|%s' % (r['rule'], r['instrument'], r['tf'], r.get('name','')))
+"
+    ;;
   forex-forum40-lock-all)
     # Owner order: every passing row of ONE timeframe → real (ARG = M30, or CM30 for Kraken).
     # Rows of other timeframes are not touched; rows of this timeframe that do not pass are unlocked.

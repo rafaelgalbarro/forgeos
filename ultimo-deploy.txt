@@ -1,31 +1,31 @@
 
 === COMPROBACIONES PREVIAS ===
-Desplegando 1a5a16a estudio de operaciones OANDA/Kraken (solo lectura)
+Desplegando 1ca4975 kraken-ledger: registro de cuenta (solo lectura)
 
 === COPIA DE ESTADO Y ACTUALIZACIÓN ===
-estado copiado en /root/forgeos-state-20261214-151009 (sin caché)
-Updating e9e7b8c..1a5a16a
+estado copiado en /root/forgeos-state-20261214-152150 (sin caché)
+Updating 1a5a16a..1ca4975
 Fast-forward
- deploy/remote/forgeos-remote.sh | 79 +++++++++++++++++++++++++++++++++++++++++
+ deploy/remote/forgeos-remote.sh |  5 +++
  scripts/forex-bot.cjs           |  2 +-
- scripts/fx-study.ts             | 72 +++++++++++++++++++++++++++++++++++++
- 3 files changed, 152 insertions(+), 1 deletion(-)
- create mode 100644 scripts/fx-study.ts
+ scripts/kraken-ledger.ts        | 71 +++++++++++++++++++++++++++++++++++++++++
+ 3 files changed, 77 insertions(+), 1 deletion(-)
+ create mode 100644 scripts/kraken-ledger.ts
 
 === TESTS DEL BROKER ===
 ...................                                                      [100%]
-19 passed in 0.45s
+19 passed in 0.36s
 
 === BUILD ===
-procesos MT5 antes: terminal=2 puente=1 wine=5
-Mem:            7746        3450        1140           4        3467        4295
-Swap:           4095         241        3854
+procesos MT5 antes: terminal=1 puente=1 wine=5
+Mem:            7746        3272        1201           6        3587        4473
+Swap:           4095         393        3702
      0 MB COMMAND
-   763 MB node
-   723 MB java
-   421 MB next-server
-   239 MB node
-   157 MB node
+   818 MB node
+   679 MB java
+   376 MB next-server
+   218 MB node
+   144 MB node
 
 up to date in 1s
    Generating static pages (153/204) 

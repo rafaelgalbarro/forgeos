@@ -1,9 +1,5 @@
-
-=== AJUSTE IB_COST_GATE ===
-antes: true
-IB_COST_GATE=true
-forgeos y scheduler reiniciados
+clave no permitida: FUTURES_SHADOW_MODE
 --- preparación ---
 líneas clave: 7
 256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
-codigo_salida=0
+codigo_salida=2

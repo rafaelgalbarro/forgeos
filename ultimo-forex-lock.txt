@@ -1,4 +1,4 @@
-confirmada para real: F04_KUMO_GOLD_M15 (Ruptura de Kumo (8,29,34) + giro del AO)
+confirmada para real: F35_SARDAR_DE30_H1 (Sardar: RVI(10) cruza 0 con RSI y desviación típica subiendo)
 --- preparación ---
 líneas clave: 7
 256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)

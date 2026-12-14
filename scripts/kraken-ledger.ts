@@ -61,6 +61,12 @@ async function main(): Promise<void> {
   for (const [k, v] of [...byMonth].sort()) console.log(`${k} | ${v.trades} | ${v.pnl.toFixed(3)} | ${v.fee.toFixed(3)} | ${v.funding.toFixed(3)} | ${v.other.toFixed(3)}`);
   const first = inRange[0]; const last = inRange[inRange.length - 1];
   if (first && last) console.log(`saldo: ${num(first.old_balance).toFixed(3)} (${String(first.date).slice(0, 10)}, ${first.asset}) → ${num(last.new_balance).toFixed(3)} (${String(last.date).slice(0, 10)}, ${last.asset})`);
+  if (process.argv[3] === "rows") {
+    for (const r of inRange) {
+      if (!/trade|liquidation/i.test(String(r.info))) continue;
+      console.log(`F|${r.date}|${r.contract ?? r.asset}|${num(r.realized_pnl)}|${num(r.fee)}|${r.trade_price ?? ""}|${r.info}`);
+    }
+  }
   const assets = [...new Set(inRange.map((r) => String(r.asset)))];
   console.log(`activos: ${assets.join(", ")}`);
 }

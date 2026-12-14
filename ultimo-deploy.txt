@@ -1,28 +1,31 @@
 
 === COMPROBACIONES PREVIAS ===
-Desplegando e9e7b8c Kraken: filtro de historial en euros netos (real + simulado, últimas 30)
+Desplegando 1a5a16a estudio de operaciones OANDA/Kraken (solo lectura)
 
 === COPIA DE ESTADO Y ACTUALIZACIÓN ===
-estado copiado en /root/forgeos-state-20261202-154857 (sin caché)
-Updating 7bd92c8..e9e7b8c
+estado copiado en /root/forgeos-state-20261214-151009 (sin caché)
+Updating e9e7b8c..1a5a16a
 Fast-forward
- lib/trading/crypto/futures-engine.ts | 28 ++++++++--------------------
- 1 file changed, 8 insertions(+), 20 deletions(-)
+ deploy/remote/forgeos-remote.sh | 79 +++++++++++++++++++++++++++++++++++++++++
+ scripts/forex-bot.cjs           |  2 +-
+ scripts/fx-study.ts             | 72 +++++++++++++++++++++++++++++++++++++
+ 3 files changed, 152 insertions(+), 1 deletion(-)
+ create mode 100644 scripts/fx-study.ts
 
 === TESTS DEL BROKER ===
 ...................                                                      [100%]
-19 passed in 0.46s
+19 passed in 0.45s
 
 === BUILD ===
 procesos MT5 antes: terminal=2 puente=1 wine=5
-Mem:            7746        3220        1871           6        2967        4525
-Swap:           4095         227        3868
+Mem:            7746        3450        1140           4        3467        4295
+Swap:           4095         241        3854
      0 MB COMMAND
-   838 MB node
-   692 MB java
-   343 MB next-server
-   150 MB node
-   130 MB node
+   763 MB node
+   723 MB java
+   421 MB next-server
+   239 MB node
+   157 MB node
 
 up to date in 1s
    Generating static pages (153/204) 

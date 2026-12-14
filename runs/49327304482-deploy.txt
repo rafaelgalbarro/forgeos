@@ -1,0 +1,46 @@
+
+=== COMPROBACIONES PREVIAS ===
+Desplegando a500779 OANDA: filtro de tendencia (EMA50 de marco superior) en las reglas de la lista de 40
+
+=== COPIA DE ESTADO Y ACTUALIZACIÓN ===
+estado copiado en /root/forgeos-state-20261214-155228 (sin caché)
+Updating a4f2050..a500779
+Fast-forward
+ lib/forex-bot/engine-extra.ts | 28 +++++++++++++++++++++++++++-
+ 1 file changed, 27 insertions(+), 1 deletion(-)
+
+=== TESTS DEL BROKER ===
+...................                                                      [100%]
+19 passed in 0.40s
+
+=== BUILD ===
+procesos MT5 antes: terminal=2 puente=1 wine=5
+Mem:            7746        2702        1999           6        3359        5043
+Swap:           4095         519        3576
+     0 MB COMMAND
+   613 MB java
+   383 MB node
+   352 MB next-server
+   160 MB node
+   147 MB node
+
+up to date in 1s
+   Generating static pages (153/204) 
+ ✓ Generating static pages (204/204)
+
+=== REINICIO ===
+reiniciados: forgeos forgeos-scheduler forgeos-crypto-engine ibkr-broker
+reiniciado: forgeos-forex-bot
+reiniciado: forgeos-eodhd-us-ws
+reiniciado: forgeos-alerts
+reiniciado: forgeos-scanner
+reiniciado: forgeos-reports
+reiniciado: forgeos-mt5-bridge
+forgeos online
+forgeos-scheduler online
+ibkr-broker online
+forgeos-crypto-engine online
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

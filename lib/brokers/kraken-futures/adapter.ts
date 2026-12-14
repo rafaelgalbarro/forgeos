@@ -449,6 +449,45 @@ export class KrakenFuturesAdapter {
     });
   }
 
+  /**
+   * What the exchange actually booked for one contract since `sinceMs` (account log): realized P&L
+   * and fees in the margin currency (USD). Study 14/12: the journal's own estimate (theoretical stop /
+   * target / mark prices) was off by ~25 $ over two months.
+   */
+  async realizedSince(symbol: string, sinceMs: number): Promise<{ pnl: number; fee: number; n: number }> {
+    const path = "/api/history/v3/account-log";
+    const qs = new URLSearchParams({ count: "500", sort: "desc" }).toString();
+    let rows: Array<Record<string, unknown>> = [];
+    for (const signed of [qs, ""]) {
+      const res = await fetch(`https://futures.kraken.com${path}?${qs}`, {
+        headers: krakenFuturesAuthHeaders(path, signed, nextKrakenFuturesNonce()),
+        cache: "no-store",
+        signal: AbortSignal.timeout(15_000),
+      });
+      if (!res.ok) continue;
+      rows = ((await res.json()) as { logs?: Array<Record<string, unknown>> }).logs ?? [];
+      break;
+    }
+    const want = symbol.toLowerCase();
+    const seen = new Map<string, { pnl: number; fee: number }>();
+    for (const r of rows) {
+      if (!/trade|liquidation/i.test(String(r.info ?? ""))) continue;
+      if (String(r.contract ?? r.asset ?? "").toLowerCase() !== want) continue;
+      const t = Date.parse(String(r.date));
+      if (!(t >= sinceMs - 60_000)) continue;
+      // each fill is booked twice (contract + margin rows): keep one P&L, add the fees
+      const key = `${r.date}|${r.trade_price ?? ""}`;
+      const a = seen.get(key) ?? { pnl: 0, fee: 0 };
+      const p = num(r.realized_pnl);
+      if (Math.abs(p) > Math.abs(a.pnl)) a.pnl = p;
+      a.fee += num(r.fee);
+      seen.set(key, a);
+    }
+    let pnl = 0; let fee = 0;
+    for (const v of seen.values()) { pnl += v.pnl; fee += v.fee; }
+    return { pnl, fee, n: seen.size };
+  }
+
   /** Recent fills (Kraken returns the last ~100). */
   async getRecentFills(): Promise<Array<{ symbol: string; side: "buy" | "sell"; size: number; price: number; time: number; fillType: string }>> {
     const raw = await privateCall<{ fills?: Record<string, unknown>[] }>("GET", "/fills");
@@ -482,16 +521,24 @@ export class KrakenFuturesAdapter {
     }));
   }
 
-  /** Reduce-only take-profit on the exchange (trigger on mark price). */
+  /**
+   * Reduce-only take-profit on the exchange. Study 14/12: fees were a quarter of the losses → the
+   * target rests on the book as a limit (maker fee) instead of a triggered market order (taker).
+   * FUTURES_TP_AS_LIMIT=false restores the old trigger order.
+   */
   async placeTakeProfit(params: {
     symbol: string;
     positionSide: "long" | "short";
     size: number;
     triggerPrice: number;
   }): Promise<FuturesOrderResult> {
+    const side = params.positionSide === "long" ? "sell" : "buy";
+    if ((process.env.FUTURES_TP_AS_LIMIT ?? "true").toLowerCase() !== "false") {
+      return this.sendOrder({ symbol: params.symbol, side, size: params.size, orderType: "lmt", limitPrice: params.triggerPrice, reduceOnly: true });
+    }
     return this.sendOrder({
       symbol: params.symbol,
-      side: params.positionSide === "long" ? "sell" : "buy",
+      side,
       size: params.size,
       orderType: "take_profit",
       stopPrice: params.triggerPrice,

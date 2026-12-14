@@ -34,7 +34,7 @@ import { pipSize } from "./indicators";
 import { fxEligibleStrategies, loadFxState, loadFxTrades, loadPairChoices, saveFxState, saveFxTrades } from "./journal";
 import { loadNews, newsBlockReason } from "./news";
 import { runExtraStrategies } from "./engine-extra";
-import { forwardGate, killSwitchState } from "./killswitch";
+import { forwardGate, fxTfAllowedReal, killSwitchState } from "./killswitch";
 import { computeIndicators, signalAt, TF_SEC, type FxTf, type PairChoice } from "./pair-strategies";
 import {
   oandaAccount,
@@ -302,7 +302,7 @@ export async function runForexBotCycle(): Promise<string> {
       const fg = choice?.spec ? forwardGate(trades, choice.spec.id, p) : { ok: true, reason: null };
       if (!fg.ok && choice?.locked && !ks.demoted) notes.push(`${p}: en simulación (${fg.reason})`);
       const tradeMode: FxTrade["mode"] =
-        liveMode && !brokerBlock && !ks.demoted && fg.ok && (mode !== "live" || (choice?.liveEligible && choice.locked)) ? mode : "shadow";
+        liveMode && !brokerBlock && !ks.demoted && fg.ok && (choice?.spec ? fxTfAllowedReal(choice.spec.tf) : true) && (mode !== "live" || (choice?.liveEligible && choice.locked)) ? mode : "shadow";
       const sameMode = stillOpen.filter((t) => t.mode === tradeMode);
       if (sameMode.length >= (tradeMode === "shadow" ? SHADOW_MAX : fxMaxPositions())) continue;
       // Never stack exposure on the same currency (within real or within shadow).

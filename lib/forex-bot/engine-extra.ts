@@ -21,7 +21,7 @@ import { mt5Candles, mt5Close, mt5Closed, mt5Order, mt5Positions, mt5SymbolInfo,
 import { convert, sizeFxLots, type FxRates } from "./risk";
 import { newsBlockReason, type NewsEvent } from "./news";
 import { isWeekendFlattenTime } from "./sessions";
-import { forwardGate, killSwitchState } from "./killswitch";
+import { forwardGate, fxTfAllowedReal, killSwitchState } from "./killswitch";
 import { e1Signal, g1Signal } from "./shortterm";
 import { F40_MAX_BARS, f40Rule, f40RuleExitOnLast, f40SignalOnLast, inLiquidHours, type F40Result } from "./forum40";
 import type { FxCandle, FxSide, FxTrade } from "./types";
@@ -289,7 +289,9 @@ export async function runExtraStrategies(ctx: ExtraCtx): Promise<number> {
     if (ks.demoted && a.real) ctx.notes.push(`${a.id}: en simulación por ${ks.reason}`);
     const fg = forwardGate(ctx.trades, a.id, a.instrument);
     if (!fg.ok && a.real && !ks.demoted) ctx.notes.push(`${a.id}: en simulación (${fg.reason})`);
-    const real = a.real && !ctx.brokerBlock && !ks.demoted && fg.ok;
+    // Study 14/12: M15/M30 lost −86R in 228 simulated and −19 € real trades → real money only from
+    // FX_REAL_MIN_TF (default H1); shorter timeframes keep trading in simulation.
+    const real = a.real && fxTfAllowedReal(a.tf) && !ctx.brokerBlock && !ks.demoted && fg.ok;
     let px: number | null = null;
     if (real || (bid && ask)) {
       if (!bid || !ask) continue;

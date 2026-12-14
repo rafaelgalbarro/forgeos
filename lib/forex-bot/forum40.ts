@@ -556,13 +556,29 @@ export function f40Ctx(bars: readonly FxCandle[]): F40Ctx {
  * Exit variants (study of quicker exits): tpR = fixed take-profit in R (replaces the rule's own),
  * beAtR = once price is +beAtR R in favour, the stop moves to entry (breakeven).
  */
-export type F40Opts = { costPct?: number; noWeekend?: boolean; tpR?: number; beAtR?: number };
+export type F40Opts = { costPct?: number; noWeekend?: boolean; tpR?: number; beAtR?: number; trendLen?: number; trendTf?: number };
 
 export function backtestF40(rule: Rule, bars: readonly FxCandle[], tf: F40Tf, spread: number, costSpread = spread, ctx?: F40Ctx, opts: F40Opts = {}): F40Trade[] {
   const { x, cache } = ctx ?? f40Ctx(bars);
   const pctMult = spread > 0 ? costSpread / spread : 1;
   const weekend = bars.map((b) => !opts.noWeekend && tf !== "D1" && isWeekendFlattenTime(new Date((b.time + TF_SEC[tf]) * 1000)));
   const out: F40Trade[] = [];
+  // trend filter (study 14/12): only trade in the direction of the EMA(trendLen) of a higher timeframe
+  // of trendTf bars (built from these bars; the last higher bar is only used once it has closed)
+  let htfEma: Array<number | null> | null = null;
+  let htfClose: Array<number | null> | null = null;
+  if (opts.trendLen && opts.trendLen > 1) {
+    const k = Math.max(1, Math.round(opts.trendTf ?? 1));
+    const closes: number[] = []; const idxOf: number[] = [];
+    for (let i = 0; i < bars.length; i += 1) if ((i + 1) % k === 0) { closes.push(bars[i]!.close); idxOf.push(i); }
+    const e = ema(closes, opts.trendLen);
+    htfEma = new Array(bars.length).fill(null); htfClose = new Array(bars.length).fill(null);
+    let p = -1;
+    for (let i = 0; i < bars.length; i += 1) {
+      while (p + 1 < idxOf.length && idxOf[p + 1]! <= i) p += 1;
+      if (p >= 0) { htfEma[i] = e[p] ?? null; htfClose[i] = closes[p]!; }
+    }
+  }
   for (let i = 120; i < bars.length - 1; i += 1) {
     if (weekend[i]) continue;
     // M15 (FX/CFD): entries only in the liquid London + New York hours (07:00–20:00 London, Mon–Fri)
@@ -570,6 +586,11 @@ export function backtestF40(rule: Rule, bars: readonly FxCandle[], tf: F40Tf, sp
     let side: FxSide | null = null;
     try { side = rule.entry(x, i, cache); } catch { side = null; }
     if (!side) continue;
+    if (htfEma && htfClose) {
+      const e = htfEma[i]; const c = htfClose[i];
+      if (e == null || c == null) continue;
+      if (side === "long" ? c <= e : c >= e) continue;
+    }
     const a = x.atr14[i];
     if (a == null || !(a > 0)) continue;
     const risk = 2 * a;

@@ -510,7 +510,7 @@ PY
 do_set_flag() {
   local key="${1%%:*}" val="${1#*:}"
   case "$key" in
-    CRYPTO_LIVE_MAX_NOTIONAL_EUR|CRYPTO_LIVE_MAX_POSITIONS|FUTURES_MAX_LEVERAGE|STOCKS_EXECUTION_ENABLED|STOCKS_EXECUTION_US|STOCKS_EXECUTION_EU|STOCKS_EXECUTION_PREMARKET|STOCKS_MAX_POSITIONS_PER_ACCOUNT|FOREX_BOT_MODE|FOREX_BOT_LIVE_CONFIRM|FOREX_BOT_RISK_PCT|FOREX_BOT_MAX_POSITIONS|FOREX_BOT_MIN_LOT_MAX_RISK_PCT|IB_COST_GATE|IB_MAX_ROUNDTRIP_COST_PCT|STOCKS_US_FROM_EUR_ACCOUNT|GAP_GO_ENABLED|GAP_GO_NOTIONAL_USD|STOCKS_CYCLE_MAX_TICKERS|PM_BOT_ENABLED|PM_BOT_NOTIONAL_USD|STOCKS_MONITOR_HOLD|FUTURES_EXTRA_DISABLED|FUTURES_LIVE_STRATEGIES) ;;
+    CRYPTO_LIVE_MAX_NOTIONAL_EUR|CRYPTO_LIVE_MAX_POSITIONS|FUTURES_MAX_LEVERAGE|STOCKS_EXECUTION_ENABLED|STOCKS_EXECUTION_US|STOCKS_EXECUTION_EU|STOCKS_EXECUTION_PREMARKET|STOCKS_MAX_POSITIONS_PER_ACCOUNT|FOREX_BOT_MODE|FOREX_BOT_LIVE_CONFIRM|FOREX_BOT_RISK_PCT|FOREX_BOT_MAX_POSITIONS|FOREX_BOT_MIN_LOT_MAX_RISK_PCT|IB_COST_GATE|IB_MAX_ROUNDTRIP_COST_PCT|STOCKS_US_FROM_EUR_ACCOUNT|GAP_GO_ENABLED|GAP_GO_NOTIONAL_USD|STOCKS_CYCLE_MAX_TICKERS|PM_BOT_ENABLED|PM_BOT_NOTIONAL_USD|STOCKS_MONITOR_HOLD|FUTURES_EXTRA_DISABLED|FUTURES_LIVE_STRATEGIES|FUTURES_SHADOW_MODE|FX_REAL_MIN_TF) ;;
     *) echo "clave no permitida: $key"; exit 2;;
   esac
   if [ "$key" = STOCKS_MONITOR_HOLD ] || [ "$key" = FUTURES_EXTRA_DISABLED ] || [ "$key" = FUTURES_LIVE_STRATEGIES ]; then
@@ -1139,6 +1139,73 @@ try:
 except Exception as e:
     print("KRAKEN error", e)
 PY
+    ;;
+  kraken-journal-fix)
+    # Owner 14/12: rewrite the net P&L of past REAL Kraken Futures closes with what the exchange booked
+    # (account log fills + fees). Backup kept next to the journal.
+    sec "KRAKEN: corregir diario con el registro de la cuenta"
+    timeout 600 node scripts/forex-bot.cjs kledger 2026-10-01 rows 2>/dev/null | grep "^F|" > /tmp/kraken-fills.txt
+    echo "ejecuciones: $(wc -l < /tmp/kraken-fills.txt)"
+    [ -s /tmp/kraken-fills.txt ] || { echo "sin ejecuciones — no se toca nada"; exit 0; }
+    pm2 stop forgeos-crypto-engine >/dev/null 2>&1
+    python3 - <<'PY'
+import json, collections, datetime as dt, shutil, urllib.request
+J = "/var/www/forgeos/.forgeos/journal/crypto-trades.jsonl"
+shutil.copy(J, J + ".bak-20261214")
+try:
+    fx = float(json.load(urllib.request.urlopen("https://api.kraken.com/0/public/Ticker?pair=EURUSD", timeout=15))["result"]["ZEURZUSD"]["c"][0])
+except Exception:
+    fx = 1.16
+g = collections.defaultdict(lambda: [0.0, 0.0])
+for l in open("/tmp/kraken-fills.txt"):
+    _, d, c, p, fee, px, info = l.rstrip("\n").split("|")
+    a = g[(d, c.lower(), px)]
+    if abs(float(p)) > abs(a[0]): a[0] = float(p)
+    a[1] += float(fee)
+fills = [(dt.datetime.fromisoformat(k[0].replace("Z", "+00:00")), k[1], v[0], v[1]) for k, v in g.items()]
+lines = open(J).read().split("\n")
+rows = []
+for i, l in enumerate(lines):
+    if not l.strip(): continue
+    try: t = json.loads(l)
+    except Exception: continue
+    if t.get("venue") != "futures" or t.get("shadow") or not t.get("exitReason") or t.get("exitReason") == "ENTRY_NOT_FILLED" or t.get("netPnlEur") is None: continue
+    end = dt.datetime.fromisoformat(t["at"].replace("Z", "+00:00"))
+    start = end - dt.timedelta(milliseconds=float(t.get("durationMs") or 0))
+    base = (t.get("pfSymbol") or "").lower() or ("pf_" + {"XBT": "xbt", "XDG": "doge"}.get(t["pair"][:-3], t["pair"][:-3].lower()) + "usd")
+    rows.append({"i": i, "t": t, "c": base, "a": start, "b": end, "pnl": 0.0, "fee": 0.0, "n": 0})
+un = 0
+for when, c, p, fee in fills:
+    cand = [x for x in rows if x["c"] == c and x["a"] - dt.timedelta(minutes=3) <= when <= x["b"] + dt.timedelta(minutes=15)]
+    if not cand: un += 1; continue
+    x = min(cand, key=lambda x: abs((when - x["b"]).total_seconds())); x["pnl"] += p; x["fee"] += fee; x["n"] += 1
+fixed = 0; before = after = 0.0
+for x in rows:
+    t = x["t"]; before += float(t["netPnlEur"])
+    if x["n"] == 0:
+        after += float(t["netPnlEur"]); continue
+    new = (x["pnl"] - x["fee"]) / fx
+    old = float(t["netPnlEur"])
+    if t.get("rMultiple") not in (None, 0) and old not in (0,):
+        t["rMultiple"] = float(t["rMultiple"]) * new / old if abs(old) > 1e-6 else t["rMultiple"]
+    t["estimatedNetPnlEur"] = old
+    t["netPnlEur"] = new
+    t["feesEur"] = x["fee"] / fx
+    t["grossPnlEur"] = x["pnl"] / fx
+    t["netSource"] = "exchange"
+    lines[x["i"]] = json.dumps(t)
+    fixed += 1; after += new
+open(J + ".tmp", "w").write("\n".join(lines))
+import os; os.replace(J + ".tmp", J)
+print("EURUSD %.4f · cierres reales: %d · corregidos: %d · ejecuciones sin operación: %d" % (fx, len(rows), fixed, un))
+print("neto del diario: antes %.2f € → ahora %.2f €" % (before, after))
+PY
+    pm2 start forgeos-crypto-engine >/dev/null 2>&1 && echo "forgeos-crypto-engine arrancado"
+    ;;
+  fx-trend-filter)
+    # Read-only backtest (owner 14/12): higher-timeframe trend filter on the 40-list combinations
+    sec "OANDA: filtro de tendencia (backtest)"
+    timeout 3600 node scripts/forex-bot.cjs trendfilter "${ARG:-2026-10-23}" 2>&1 | grep -E "^(C|S)\||^#|marco|error"
     ;;
   kraken-ledger)
     # Read-only: Kraken Futures account log (realized P&L, fees, funding) since ARG (YYYY-MM-DD)

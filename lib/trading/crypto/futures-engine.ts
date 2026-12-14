@@ -378,18 +378,35 @@ async function finalizeFuturesClose(
     holdMs,
     side,
   });
+  // Real legs: what Kraken actually booked (fills, fees) instead of the theoretical exit price.
+  let exchangeNetEur: number | null = null;
+  let feesEur = tradingFeesEur;
+  if (!open.shadow && Number.isFinite(openedAt)) {
+    try {
+      const booked = await adapter.realizedSince(pf, openedAt);
+      if (booked.n > 0) {
+        const eurUsd = await adapter.getEurUsdRate().catch(() => 0);
+        const fx = eurUsd > 0.5 ? eurUsd : 1.08;
+        exchangeNetEur = (booked.pnl - booked.fee) / fx;
+        feesEur = booked.fee / fx;
+      }
+    } catch (err) {
+      console.warn(`[Kraken/Futures] registro de cuenta ${pf}:`, err instanceof Error ? err.message : err);
+    }
+  }
   closeCryptoJournalOpen({
     open,
     exit,
     exitReason,
-    feesEur: tradingFeesEur,
+    feesEur,
     fundingPaidEur: fundingPaid,
+    exchangeNetEur,
   });
   const gross =
     side === "short"
       ? (open.entry - exit) * qty
       : (exit - open.entry) * qty;
-  const net = gross - tradingFeesEur - Math.max(0, fundingPaid);
+  const net = exchangeNetEur ?? gross - tradingFeesEur - Math.max(0, fundingPaid);
   const line = formatFuturesCloseTelegram(open, exit, exitReason, {
     fundingPaidEur: fundingPaid,
     netPnlEur: net,
@@ -578,7 +595,7 @@ export async function runFuturesExitLoop(): Promise<void> {
       const mine = openOrders.filter((o) => o.symbol === pf && o.reduceOnly);
       // TP must cover the whole position (several entries can stack on one contract).
       const tpCovered = mine
-        .filter((o) => o.orderType.includes("take_profit"))
+        .filter((o) => o.orderType.includes("take_profit") || o.orderType === "lmt")
         .reduce((a, o) => a + (o.size > 0 ? o.size : 0), 0);
       const tpMissing = Number(Math.max(0, pos.size - tpCovered).toFixed(8));
       const hasTp = tpMissing <= 0;

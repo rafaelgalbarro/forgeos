@@ -359,6 +359,8 @@ export function closeCryptoJournalOpen(params: {
   fundingPaidEur?: number;
   mfePct?: number | null;
   maePct?: number | null;
+  /** Real legs: net P&L booked by the exchange (EUR), replaces the price-based estimate. */
+  exchangeNetEur?: number | null;
 }): void {
   const o = params.open;
   const qty =
@@ -377,7 +379,8 @@ export function closeCryptoJournalOpen(params: {
   const tradingFees = params.feesEur ?? 0;
   const fundingPaid = params.fundingPaidEur ?? o.fundingPaidEur ?? 0;
   const fees = tradingFees + Math.max(0, fundingPaid);
-  const net = gross - tradingFees - Math.max(0, fundingPaid);
+  const exchangeNet = params.exchangeNetEur != null && Number.isFinite(params.exchangeNetEur) ? params.exchangeNetEur : null;
+  const net = exchangeNet ?? gross - tradingFees - Math.max(0, fundingPaid);
   const notional = o.entry * qty;
   const openedAt = Date.parse(o.at);
   const stopDist =
@@ -397,7 +400,7 @@ export function closeCryptoJournalOpen(params: {
     entry: o.entry,
     exit: params.exit,
     exitReason: params.exitReason,
-    grossPnlEur: gross,
+    grossPnlEur: exchangeNet != null ? exchangeNet + fees : gross,
     feesEur: fees,
     netPnlEur: net,
     netPct: notional > 0 ? (net / notional) * 100 : null,
@@ -412,7 +415,9 @@ export function closeCryptoJournalOpen(params: {
     fundingPaidEur: fundingPaid,
     pfSymbol: o.pfSymbol ?? null,
     rMultiple:
-      stopDist != null && stopDist > 0
+      exchangeNet != null && stopDist != null && stopDist > 0 && qty > 0
+        ? exchangeNet / (stopDist * qty)
+        : stopDist != null && stopDist > 0
         ? (side === "short"
             ? (o.entry - params.exit) / stopDist
             : (params.exit - o.entry) / stopDist)

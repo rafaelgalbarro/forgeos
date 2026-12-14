@@ -52,3 +52,12 @@ export function forwardGate(trades: readonly FxTrade[], strategy: string, instru
   if (sumR <= 0) return { ok: false, reason: `${sumR.toFixed(1)} R en sus últimas ${last.length}`, n: recs.length, sumR };
   return { ok: true, reason: null, n: recs.length, sumR };
 }
+
+/** Real money only on timeframes ≥ FX_REAL_MIN_TF (default H1). Owner decision 14/12. */
+export function fxTfAllowedReal(tf: string): boolean {
+  const order = ["M5", "M15", "M30", "H1", "H4", "D1"];
+  const min = (process.env.FX_REAL_MIN_TF ?? "H1").trim().toUpperCase();
+  const i = order.indexOf(String(tf).toUpperCase());
+  const m = order.indexOf(min);
+  return i < 0 || m < 0 ? true : i >= m;
+}

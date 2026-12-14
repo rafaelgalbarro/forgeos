@@ -3,12 +3,12 @@
 proceso: online reinicios: 77
 modo: live (vacío = shadow) · OANDA: no configurado · entorno: 
 --- últimos ciclos
-2026-12-14 15:54:45 +00:00: 2026-12-14T15:54:37.040Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=500.00 EUR abiertas=0 simuladas=19 entradas=0 pnlHoy=-0.85 | EUR_USD MT5: fetch failed | GBP_USD MT5: fetch failed | USD_JPY MT5: fetch failed | AUD_USD MT5: fetch failed | USD_CAD MT5: fetch failed | USD_CHF MT5: fetch failed
 2026-12-14 15:55:37 +00:00: 2026-12-14T15:55:37.161Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=500.00 EUR abiertas=0 simuladas=19 entradas=0 pnlHoy=-0.85 | EUR_USD MT5: fetch failed | GBP_USD MT5: fetch failed | USD_JPY MT5: fetch failed | AUD_USD MT5: fetch failed | USD_CAD MT5: fetch failed | USD_CHF MT5: fetch failed
 2026-12-14 15:56:37 +00:00: 2026-12-14T15:56:37.180Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=500.00 EUR abiertas=0 simuladas=19 entradas=0 pnlHoy=-0.85 | EUR_USD MT5: fetch failed | GBP_USD MT5: fetch failed | USD_JPY MT5: fetch failed | AUD_USD MT5: fetch failed | USD_CAD MT5: fetch failed | USD_CHF MT5: fetch failed
 2026-12-14 15:57:40 +00:00: 2026-12-14T15:57:37.186Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=61.77 EUR abiertas=0 simuladas=19 entradas=0 pnlHoy=-0.85 | F25_THREE_RSI_DE30_H4: señal long contra la tendencia — descartada
 2026-12-14 15:58:37 +00:00: 2026-12-14T15:58:37.189Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=61.77 EUR abiertas=0 simuladas=19 entradas=0 pnlHoy=-0.85
 2026-12-14 15:59:37 +00:00: 2026-12-14T15:59:37.201Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=61.77 EUR abiertas=0 simuladas=19 entradas=0 pnlHoy=-0.85
+2026-12-14 16:00:39 +00:00: 2026-12-14T16:00:37.201Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=19 entradas=0 pnlHoy=-0.85 | USD_CAD: en simulación (rodaje 1/5 ops) | GBP_CHF: en simulación (rodaje 0/5 ops) | AUD_JPY: en simulación (rodaje 2/5 ops) | AUD_CAD: en simulación por 4 pérdidas reales seguidas
 --- resumen diario
 2026-12-14 08:15:50 +00:00: [Telegram] sendMessage HTTP 400: {"ok":false,"error_code":400,"description":"Bad Request: can't parse entities: Unsupported start tag \"\" at byte offset 173"}
 2026-12-14 08:15:50 +00:00: [Telegram] sendMessage falló — sin message_id en respuesta

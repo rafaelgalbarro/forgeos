@@ -171,6 +171,28 @@ function r2Exit(bars: readonly FxCandle[]): boolean {
   return v != null && v > 75;
 }
 
+/**
+ * Trend filter (study 14/12, backtest since 23/10: −8.8R → +45.5R): 40-list entries only in the
+ * direction of the EMA50 of a higher timeframe — H1 → daily, H4/M30/M15 → H4. The last bar of that
+ * timeframe is still forming, so the previous one is used. FX_TREND_FILTER=false turns it off.
+ */
+async function f40TrendOk(instrument: string, tf: string, side: "long" | "short"): Promise<boolean> {
+  if ((process.env.FX_TREND_FILTER ?? "true").toLowerCase() === "false" || tf === "D1") return true;
+  const htf = tf === "H1" ? "D1" : "H4";
+  try {
+    const bars = (await closedBars(instrument, htf)).slice(0, -1);
+    const c = bars.map((b) => b.close);
+    if (c.length < 60) return true;
+    const k = 2 / 51;
+    let e = c.slice(0, 50).reduce((s, x) => s + x, 0) / 50;
+    for (let i = 50; i < c.length; i += 1) e = c[i]! * k + e * (1 - k);
+    const last = c[c.length - 1]!;
+    return side === "long" ? last > e : last < e;
+  } catch {
+    return true;
+  }
+}
+
 export async function runExtraStrategies(ctx: ExtraCtx): Promise<number> {
   const active = activeExtraStrategies(ctx.liveMode);
   if (!active.length) return 0;
@@ -265,7 +287,11 @@ export async function runExtraStrategies(ctx: ExtraCtx): Promise<number> {
           sigBars = off ? bars.map((b) => ({ ...b, time: b.time - off })) : bars;
         }
         const liquid = (a.tf !== "M15" && a.tf !== "M30") || inLiquidHours(sigBars[sigBars.length - 1]!.time + TF_SEC[a.tf]);
-        const sig = liquid ? f40SignalOnLast(a.rule, sigBars) : null;
+        let sig = liquid ? f40SignalOnLast(a.rule, sigBars) : null;
+        if (sig && !(await f40TrendOk(a.instrument, a.tf, sig.side))) {
+          ctx.notes.push(`${a.id}: señal ${sig.side} contra la tendencia — descartada`);
+          sig = null;
+        }
         if (sig) {
           const dir = sig.side === "long" ? 1 : -1;
           const rr = f40Rule(a.rule)?.rr;

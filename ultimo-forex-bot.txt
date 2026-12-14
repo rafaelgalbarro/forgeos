@@ -1,14 +1,14 @@
 
 === BOT FOREX ===
-proceso: online reinicios: 75
+proceso: online reinicios: 77
 modo: live (vacío = shadow) · OANDA: no configurado · entorno: 
 --- últimos ciclos
-2026-12-14 15:28:16 +00:00: 2026-12-14T15:28:08.645Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=500.00 EUR abiertas=0 simuladas=20 entradas=0 pnlHoy=-0.85 | EUR_USD MT5: fetch failed | GBP_USD MT5: fetch failed | USD_JPY MT5: fetch failed | AUD_USD MT5: fetch failed | USD_CAD MT5: fetch failed | USD_CHF MT5: fetch failed
-2026-12-14 15:29:09 +00:00: 2026-12-14T15:29:08.751Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=500.00 EUR abiertas=0 simuladas=20 entradas=0 pnlHoy=-0.85 | EUR_USD MT5: fetch failed | GBP_USD MT5: fetch failed | USD_JPY MT5: fetch failed | AUD_USD MT5: fetch failed | USD_CAD MT5: fetch failed | USD_CHF MT5: fetch failed
-2026-12-14 15:30:18 +00:00: 2026-12-14T15:30:08.752Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=20 entradas=1 pnlHoy=-0.85 | GBP_CHF: en simulación (rodaje 0/5 ops) | AUD_JPY: en simulación (rodaje 2/5 ops) | AUD_CAD: en simulación por 4 pérdidas reales seguidas | F31_3EMA_STOCH_US500_M30: en simulación (rodaje 1/5 ops)
-2026-12-14 15:31:09 +00:00: 2026-12-14T15:31:08.757Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=20 entradas=0 pnlHoy=-0.85
-2026-12-14 15:32:09 +00:00: 2026-12-14T15:32:08.785Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=20 entradas=0 pnlHoy=-0.85
-2026-12-14 15:33:09 +00:00: 2026-12-14T15:33:08.808Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=20 entradas=0 pnlHoy=-0.85
+2026-12-14 15:54:45 +00:00: 2026-12-14T15:54:37.040Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=500.00 EUR abiertas=0 simuladas=19 entradas=0 pnlHoy=-0.85 | EUR_USD MT5: fetch failed | GBP_USD MT5: fetch failed | USD_JPY MT5: fetch failed | AUD_USD MT5: fetch failed | USD_CAD MT5: fetch failed | USD_CHF MT5: fetch failed
+2026-12-14 15:55:37 +00:00: 2026-12-14T15:55:37.161Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=500.00 EUR abiertas=0 simuladas=19 entradas=0 pnlHoy=-0.85 | EUR_USD MT5: fetch failed | GBP_USD MT5: fetch failed | USD_JPY MT5: fetch failed | AUD_USD MT5: fetch failed | USD_CAD MT5: fetch failed | USD_CHF MT5: fetch failed
+2026-12-14 15:56:37 +00:00: 2026-12-14T15:56:37.180Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=500.00 EUR abiertas=0 simuladas=19 entradas=0 pnlHoy=-0.85 | EUR_USD MT5: fetch failed | GBP_USD MT5: fetch failed | USD_JPY MT5: fetch failed | AUD_USD MT5: fetch failed | USD_CAD MT5: fetch failed | USD_CHF MT5: fetch failed
+2026-12-14 15:57:40 +00:00: 2026-12-14T15:57:37.186Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=61.77 EUR abiertas=0 simuladas=19 entradas=0 pnlHoy=-0.85 | F25_THREE_RSI_DE30_H4: señal long contra la tendencia — descartada
+2026-12-14 15:58:37 +00:00: 2026-12-14T15:58:37.189Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=61.77 EUR abiertas=0 simuladas=19 entradas=0 pnlHoy=-0.85
+2026-12-14 15:59:37 +00:00: 2026-12-14T15:59:37.201Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=61.77 EUR abiertas=0 simuladas=19 entradas=0 pnlHoy=-0.85
 --- resumen diario
 2026-12-14 08:15:50 +00:00: [Telegram] sendMessage HTTP 400: {"ok":false,"error_code":400,"description":"Bad Request: can't parse entities: Unsupported start tag \"\" at byte offset 173"}
 2026-12-14 08:15:50 +00:00: [Telegram] sendMessage falló — sin message_id en respuesta
@@ -29,9 +29,9 @@ live F10_BB_RSI_ADX_CADJPY_H4 CAD_JPY short 0.01 abierta 2026-12-02T03:00 entrad
 live F04_KUMO_US100_M30 US100 short 0.001 abierta 2026-12-02T07:30 entrada 27255.1 SL 27392.1 TP 26844.2 | cierre 2026-12-02T12:18 SL P&L -2.56 R -1.0
 live F10_BB_RSI_ADX_AUDUSD_M15 AUD_USD long 0.01 abierta 2026-12-10T08:30 entrada 0.65712 SL 0.65597 TP 0.66056 | cierre 2026-12-10T10:15 RULE P&L 1.3 R 1.23
 live F10_BB_RSI_ADX_AUDUSD_M15 AUD_USD long 0.01 abierta 2026-12-14T08:15 entrada 0.65038 SL 0.64946 TP 0.65313 | cierre 2026-12-14T09:23 SL P&L -0.85 R -1
+shadow F37_UMI_USDJPY_H1 USD_JPY long 0 abierta 2026-12-14T06:00 entrada 161.578 SL 161.316 TP 162.363 | cierre abierta None P&L None R None
 shadow F27_4UJ_USDJPY_M30 USD_JPY long 0.01 abierta 2026-12-14T09:30 entrada 161.874 SL 161.709 TP 162.536 | cierre abierta None P&L None R None
 shadow F24_YEN_USDJPY_H4 USD_JPY long 0 abierta 2026-12-14T11:00 entrada 161.977 SL 161.385 TP 163.753 | cierre abierta None P&L None R None
-shadow F12_PSAR_MACD_USDCHF_H4 USD_CHF long 0 abierta 2026-12-14T11:00 entrada 0.86456 SL 0.85872 TP 0.88208 | cierre abierta None P&L None R None
 shadow F26_BULLDOZER_GOLD_H4 GOLD short 0 abierta 2026-12-14T11:00 entrada 3679.81 SL 3764.84 TP 3424.71 | cierre abierta None P&L None R None
 shadow F12_PSAR_MACD_US500_D1 US500 short 0 abierta 2026-12-14T15:15 entrada 7105.5 SL 7397.8 TP 6228.5 | cierre abierta None P&L None R None
 shadow F31_3EMA_STOCH_US500_M30 US500 long 0 abierta 2026-12-14T15:30 entrada 7118.1 SL 7085.2 TP 7216.7 | cierre abierta None P&L None R None

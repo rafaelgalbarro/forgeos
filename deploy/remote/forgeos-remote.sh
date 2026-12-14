@@ -1140,6 +1140,11 @@ except Exception as e:
     print("KRAKEN error", e)
 PY
     ;;
+  kraken-ledger)
+    # Read-only: Kraken Futures account log (realized P&L, fees, funding) since ARG (YYYY-MM-DD)
+    sec "KRAKEN: registro de la cuenta"
+    timeout 600 node scripts/forex-bot.cjs kledger "${ARG:-2026-10-01}" 2>&1 | grep -vE "ExperimentalWarning|trace-warnings"
+    ;;
   trade-study)
     # Read-only (owner 14/12): OANDA configuration + every trade with MFE/MAE, Kraken futures trades.
     sec "OANDA (estudio)"

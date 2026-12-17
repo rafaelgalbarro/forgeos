@@ -1,7 +1,7 @@
 
 === ÓRDENES ABIERTAS EN IBKR ===
-id=2406 padre=0 SELL BAC STP USD qty=2.0 lmt=None aux=49.03 estado=PreSubmitted cuenta=U24225949 tif=GTC
-id=2405 padre=0 SELL BAC LMT USD qty=2.0 lmt=53.03 aux=None estado=PreSubmitted cuenta=U24225949 tif=GTC
+id=2583 padre=0 SELL AENA LMT EUR qty=4.0 lmt=29.1 aux=None estado=Submitted cuenta=U15513057 tif=GTC
+id=2584 padre=0 SELL AENA STP EUR qty=4.0 lmt=None aux=27.2 estado=PreSubmitted cuenta=U15513057 tif=GTC
 total: 2
 --- preparación ---
 líneas clave: 7

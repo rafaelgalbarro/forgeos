@@ -39,7 +39,7 @@ KRAKEN_FUTURES_API_KEY=(definida)
 KRAKEN_FUTURES_API_SECRET=(definida)
 STOCKS_EXECUTION_PREMARKET=true
 CRYPTO_VENUE=futures
-FUTURES_SHADOW_MODE=false
+FUTURES_SHADOW_MODE=true
 FUTURES_MAX_LEVERAGE=2
 FUTURES_LIVE_STRATEGIES=TREND_PULLBACK_1H_SHORT
 US_PRICE_SOURCE=auto
@@ -96,7 +96,7 @@ IBKR_CONNECT_TIMEOUT_SECONDS=30
 }
 --- ibkr-non-tradable.json
 {
-  "updatedAt": "2026-12-02T15:58:31.537Z",
+  "updatedAt": "2026-12-03T16:01:40.642Z",
   "entries": {
     "HYDC": {
       "symbol": "HYDC",
@@ -105,52 +105,14 @@ IBKR_CONNECT_TIMEOUT_SECONDS=30
       "ibkrStatus": "ManualBlock",
       "addedAt": "2026-10-12T20:29:25.018746Z",
       "telegramSent": true
-    },
-    "WFC": {
-      "symbol": "WFC",
-      "code": null,
-      "message": "IBKR status=Inactive (not Submitted/PreSubmitted/Filled)",
-      "ibkrStatus": "Inactive",
-      "addedAt": "2026-12-02T15:40:01.763Z",
-      "telegramSent": true,
-      "expiresAt": "2026-12-03T15:40:01.763Z"
-    },
-    "SCHW": {
-      "symbol": "SCHW",
-      "code": 202,
-      "message": "Order Canceled - reason: [BRACKET_TP id=2617]",
-      "ibkrStatus": "Inactive",
-      "addedAt": "2026-12-02T15:40:03.867Z",
-      "telegramSent": true,
-      "expiresAt": "2026-12-03T15:40:03.867Z"
-    },
-    "C": {
-      "symbol": "C",
-      "code": null,
-      "message": "IBKR status=Inactive (not Submitted/PreSubmitted/Filled)",
-      "ibkrStatus": "Inactive",
-      "addedAt": "2026-12-02T15:40:05.240Z",
-      "telegramSent": true,
-      "expiresAt": "2026-12-03T15:40:05.241Z"
-    },
-    "PYPL": {
-      "symbol": "PYPL",
-      "code": 202,
-      "message": "Order Canceled - reason: [BRACKET_TP id=2623]",
-      "ibkrStatus": "Inactive",
-      "addedAt": "2026-12-02T15:40:07.664Z",
-      "telegramSent": true,
-      "expiresAt": "2026-12-03T15:40:07.664Z"
-    },
-    "HOOD": {
-      "symbol": "HOOD",
-      "code": null,
-      
+    }
+  }
+}
 --- kraken-futures-daily-risk.json
 {
-  "dayKey": "2026-12-02",
-  "dayStartCapital": 74.3928,
-  "dayPnl": 0.006700000000009254,
+  "dayKey": "2026-12-17",
+  "dayStartCapital": 72.3931,
+  "dayPnl": 0.2886000000000024,
   "exitsOnly": false,
   "dailyLimitHit": false
 }
@@ -159,113 +121,105 @@ IBKR_CONNECT_TIMEOUT_SECONDS=30
 señales registradas=92 cerradas=92 mejoraron=72 → listo=True (requiere ≥20 cerradas y mayoría mejorando)
 
 === CUENTAS IBKR (efectivo y posiciones) ===
-U15513057 base= EUR NAV= 363.15 Disponible= 152.17 USD= 31.47 EUR= 123.15
-U24225949 base= EUR NAV= 129.30 Disponible= 20.96 USD= 22.7285 EUR= 0.00
-   U24225949 HYDC 2.0 USD coste= 2.0243
-   U15513057 GNLN 0.25 USD coste= 42.696
-   U24225949 BAC 1.0 USD coste= 49.545553
-   U15513057 AMS 1.0 EUR coste= 64.62
-   U24225949 RECX 2500.0 USD coste= 0.00808
-   U24225949 APLT.CVR 300.0 USD coste= 0.0137
-   U15513057 BBVA 1.0 EUR coste= 25.1
-   U15513057 CGBSF 2000.0 USD coste= 0.079049
-   U24225949 NKE 1.0 USD coste= 35.945903
-   U15513057 IAG 2.0 EUR coste= 6.8
-   U24225949 FLYX 2.3786 USD coste= 5.73063985
-   U24225949 INND 30000.0 USD coste= 0.000707
-   U15513057 AENA 4.0 EUR coste= 28.89
-   U15513057 REP 0.0 EUR coste= 0.0
-   U15513057 APTX.OLD 100.0 USD coste= 0.027348
+detail base= None NAV= None Disponible= None USD= None EUR= None
+Traceback (most recent call last):
+  File "<string>", line 6, in <module>
+    print("  ", r.get("account"), r.get("symbol"), r.get("position"), r.get("currency"), "coste=", r.get("avgCost"))
+                ^^^^^
+AttributeError: 'str' object has no attribute 'get'
+Error in sys.excepthook:
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 238, in partial_apport_excepthook
+    return apport_excepthook(binary, exc_type, exc_obj, exc_tb)
+  File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 122, in apport_excepthook
+    report["ExecutableTimestamp"] = str(int(os.stat(binary).st_mtime))
+                                            ~~~~~~~^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/var/www/forgeos/-c'
+
+Original exception was:
+Traceback (most recent call last):
+  File "<string>", line 6, in <module>
+    print("  ", r.get("account"), r.get("symbol"), r.get("position"), r.get("currency"), "coste=", r.get("avgCost"))
+                ^^^^^
+AttributeError: 'str' object has no attribute 'get'
 
 === BROKER: último error de Python (Traceback) ===
+2739:18|ibkr-br | Traceback (most recent call last):
+2823:18|ibkr-br | Traceback (most recent call last):
+2915:18|ibkr-br | Traceback (most recent call last):
+18|ibkr-br | Traceback (most recent call last):
+18|ibkr-br |   File "/usr/lib/python3/dist-packages/uvicorn/protocols/http/h11_impl.py", line 403, in run_asgi
+18|ibkr-br |     result = await app(  # type: ignore[func-returns-value]
+18|ibkr-br |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+18|ibkr-br |         self.scope, self.receive, self.send
+18|ibkr-br |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+18|ibkr-br |     )
+18|ibkr-br |     ^
+18|ibkr-br |   File "/usr/lib/python3/dist-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+18|ibkr-br |     return await self.app(scope, receive, send)
+18|ibkr-br |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+18|ibkr-br |   File "/usr/lib/python3/dist-packages/fastapi/applications.py", line 1133, in __call__
+18|ibkr-br |     await super().__call__(scope, receive, send)
+18|ibkr-br |   File "/usr/lib/python3/dist-packages/starlette/applications.py", line 107, in __call__
+18|ibkr-br |     await self.middleware_stack(scope, receive, send)
+18|ibkr-br |   File "/usr/lib/python3/dist-packages/starlette/middleware/errors.py", line 186, in __call__
+18|ibkr-br |     raise exc
+18|ibkr-br |   File "/usr/lib/python3/dist-packages/starlette/middleware/errors.py", line 164, in __call__
+18|ibkr-br |     await self.app(scope, receive, _send)
+18|ibkr-br |   File "/usr/lib/python3/dist-packages/starlette/middleware/exceptions.py", line 63, in __call__
+18|ibkr-br |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+18|ibkr-br |   File "/usr/lib/python3/dist-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+18|ibkr-br |     raise exc
+18|ibkr-br |   File "/usr/lib/python3/dist-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+18|ibkr-br |     await app(scope, receive, sender)
 
 === ACCIONES: decisiones recientes del ciclo ===
-11|forgeos |   ✅ APROBADO para ejecución
-11|forgeos | [AutoExecute] IBE → skip (coste): comisiones ida+vuelta 12.67% > 2.00% del importe (orden 47.34 EUR; haría falta ≥ 300 EUR)
-11|forgeos | [AutoExecute] SAN → skip (coste): comisiones ida+vuelta 13.54% > 2.00% del importe (orden 44.30 EUR; haría falta ≥ 300 EUR)
-11|forgeos |   ✅ APROBADO para ejecución
-11|forgeos | [AutoExecute] INGA → skip (coste): comisiones ida+vuelta 21.31% > 2.00% del importe (orden 28.16 EUR; haría falta ≥ 300 EUR)
-11|forgeos | [AutoExecute] BAS → skip (coste): comisiones ida+vuelta 11.63% > 2.00% del importe (orden 51.60 EUR; haría falta ≥ 300 EUR)
-11|forgeos |   ✅ APROBADO para ejecución
-11|forgeos | [AutoExecute] PHIA → skip (coste): comisiones ida+vuelta 21.96% > 2.00% del importe (orden 27.32 EUR; haría falta ≥ 300 EUR)
-11|forgeos | [ProStrategy] AIR: skip (ya subió 5.9% > 5%)
-11|forgeos |   ✅ APROBADO para ejecución
-11|forgeos | [AutoExecute] BNP → skip (coste): comisiones ida+vuelta 6.34% > 2.00% del importe (orden 94.57 EUR; haría falta ≥ 300 EUR)
-11|forgeos | [ProStrategy] AMD: skip (ya subió 7.4% > 5%)
-11|forgeos | [ProStrategy] MRNA: skip (ya subió 7.5% > 5%)
-11|forgeos |   ❌ RECHAZADO: capital insuficiente — precio $128.14 > presupuesto $121.71 (utilizable≈$152.14)
-11|forgeos |   ❌ RECHAZADO: capital insuficiente — precio $142.57 > presupuesto $121.73 (utilizable≈$152.16)
-11|forgeos | [Cycle/stocks] STOCKS_EXECUTION_PREMARKET=true — live-ready: 72/92 premarket improved vs open entry
-11|forgeos |   ❌ RECHAZADO: posición duplicada en AMS
-11|forgeos |   ❌ RECHAZADO: posición duplicada en BBVA
-11|forgeos |   ✅ APROBADO para ejecución
-11|forgeos | [AutoExecute] IBE → skip (coste): comisiones ida+vuelta 12.68% > 2.00% del importe (orden 47.32 EUR; haría falta ≥ 300 EUR)
-11|forgeos |   ✅ APROBADO para ejecución
-11|forgeos | [AutoExecute] SAN → skip (coste): comisiones ida+vuelta 13.55% > 2.00% del importe (orden 44.28 EUR; haría falta ≥ 300 EUR)
-11|forgeos |   ❌ RECHAZADO: posición duplicada en IAG
-11|forgeos |   ✅ APROBADO para ejecución
-11|forgeos | [AutoExecute] INGA → skip (coste): comisiones ida+vuelta 21.34% > 2.00% del importe (orden 28.12 EUR; haría falta ≥ 300 EUR)
-11|forgeos |   ✅ APROBADO para ejecución
-11|forgeos | [AutoExecute] BAS → skip (coste): comisiones ida+vuelta 11.63% > 2.00% del importe (orden 51.60 EUR; haría falta ≥ 300 EUR)
-11|forgeos | [ProStrategy] AIR: skip (ya subió 5.9% > 5%)
-11|forgeos |   ✅ APROBADO para ejecución
-11|forgeos | [AutoExecute] PHIA → skip (coste): comisiones ida+vuelta 21.95% > 2.00% del importe (orden 27.33 EUR; haría falta ≥ 300 EUR)
-11|forgeos |   ✅ APROBADO para ejecución
-11|forgeos | [AutoExecute] BNP → skip (coste): comisiones ida+vuelta 6.35% > 2.00% del importe (orden 94.56 EUR; haría falta ≥ 300 EUR)
-11|forgeos | [ProStrategy] AMD: skip (ya subió 7.4% > 5%)
-11|forgeos | [ProStrategy] MRNA: skip (ya subió 7.6% > 5%)
-11|forgeos |   ❌ RECHAZADO: capital insuficiente — precio $128.19 > presupuesto $121.73 (utilizable≈$152.16)
-11|forgeos |   ❌ RECHAZADO: capital insuficiente — precio $142.45 > presupuesto $121.73 (utilizable≈$152.16)
-11|forgeos | [Cycle/stocks] STOCKS_EXECUTION_PREMARKET=true — live-ready: 72/92 premarket improved vs open entry
-11|forgeos | [Cycle/stocks] STOCKS_EXECUTION_PREMARKET=true — live-ready: 72/92 premarket improved vs open entry
-11|forgeos | [AutoExecute] MSFT → skip (timeout IBKR)
-11|forgeos | [Cycle/stocks] STOCKS_EXECUTION_PREMARKET=true — live-ready: 72/92 premarket improved vs open entry
 
 === ACCIONES: resumen de ciclos ===
-11|forgeos | [ProStrategy] V: US_LISTED 11:20 America/New_York usPhase=REGULAR strategyPhase=USA_REGULAR forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERS
-11|forgeos | [ProStrategy] AXP: US_LISTED 11:20 America/New_York usPhase=REGULAR strategyPhase=USA_REGULAR forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVE
-11|forgeos | [ProStrategy] MA: US_LISTED 11:20 America/New_York usPhase=REGULAR strategyPhase=USA_REGULAR forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVER
-11|forgeos | [ProStrategy] XYZ: US_LISTED 11:20 America/New_York usPhase=REGULAR strategyPhase=USA_REGULAR forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVE
-11|forgeos | [ProStrategy] LLY: US_LISTED 11:20 America/New_York usPhase=REGULAR strategyPhase=USA_REGULAR forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVE
-11|forgeos | [ProStrategy] UNH: US_LISTED 11:20 America/New_York usPhase=REGULAR strategyPhase=USA_REGULAR forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVE
-11|forgeos | [ProStrategy] JNJ: US_LISTED 11:20 America/New_York usPhase=REGULAR strategyPhase=USA_REGULAR forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVE
-11|forgeos | [ProStrategy] ABBV: US_LISTED 11:20 America/New_York usPhase=REGULAR strategyPhase=USA_REGULAR forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REV
-11|forgeos | [ProStrategy] MRK: US_LISTED 11:20 America/New_York usPhase=REGULAR strategyPhase=USA_REGULAR forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVE
-11|forgeos | [Cycle/stocks] ✅ 91 results, pending=0 phase=USA_REGULAR
+11|forgeos | [ProStrategy] Ciclo forex_1797503679709: kind=forex session=forex evaluando 6/6 tickers (max=100, concurrency=8, timeout=120s)
+11|forgeos | [Cycle/forex] ✅ 6 results, pending=0 phase=PRE_MARKET
+11|forgeos | [StocksUniverse] plan=EU(alt-EU) phase=PRE_MARKET cycle#=29238 overlapFocus=EU
+11|forgeos | [StocksUniverse] phase=PRE_MARKET source=opp-scan+eu-eur+alt-EU → 30 equities (EU EUR + US; ETFs/crypto/forex excluded)
+11|forgeos | [ProStrategy] Ciclo forex_1797503866097: kind=forex session=forex evaluando 6/6 tickers (max=100, concurrency=8, timeout=120s)
+11|forgeos | [Cycle/forex] ✅ 6 results, pending=0 phase=PRE_MARKET
+11|forgeos | [StocksUniverse] plan=US_PREMARKET(alt-US_PREMARKET) phase=PRE_MARKET cycle#=29239 overlapFocus=US_PREMARKET
+11|forgeos | [ProStrategy] Ciclo forex_1797504051249: kind=forex session=forex evaluando 6/6 tickers (max=100, concurrency=8, timeout=120s)
+11|forgeos | [Cycle/forex] ✅ 6 results, pending=0 phase=PRE_MARKET
+11|forgeos | [StocksUniverse] phase=PRE_MARKET source=opp-scan+us-premarket+alt-US_PREMARKET → 68 equities (EU EUR + US; ETFs/crypto/forex excluded)
 
 === SCHEDULER ===
+17|forgeos | [Scheduler] Ciclos typed completados: 2026-12-17T10:22:19.608Z ok=3 skipped=0 stocks, crypto, forex
 17|forgeos | [Scheduler] Próximo ciclo typed (stocks+crypto+forex) en 180s…
-17|forgeos | [Scheduler] Ciclos typed completados: 2026-12-02T15:58:40.719Z ok=3 skipped=0 stocks, crypto, forex
+17|forgeos | [Scheduler] Ciclos typed completados: 2026-12-17T10:25:25.477Z ok=3 skipped=0 stocks, crypto, forex
 17|forgeos | [Scheduler] Próximo ciclo typed (stocks+crypto+forex) en 180s…
-17|forgeos | [Scheduler] Ciclos typed completados: 2026-12-02T16:02:25.750Z ok=3 skipped=0 stocks, crypto, forex
+17|forgeos | [Scheduler] Ciclos typed completados: 2026-12-17T10:28:31.897Z ok=3 skipped=0 stocks, crypto, forex
 17|forgeos | [Scheduler] Próximo ciclo typed (stocks+crypto+forex) en 180s…
-17|forgeos | [Scheduler] Ciclos typed completados: 2026-12-02T16:06:10.201Z ok=3 skipped=0 stocks, crypto, forex
+17|forgeos | [Scheduler] Ciclos typed completados: 2026-12-17T10:31:37.813Z ok=3 skipped=0 stocks, crypto, forex
 17|forgeos | [Scheduler] Próximo ciclo typed (stocks+crypto+forex) en 180s…
-17|forgeos | [Scheduler] stocks/scan HTTP 200: {"ok":true,"at":"2026-12-02T16:09:12.789Z","screened":0,"prefiltered":0,"analyzed":0,"selectedCount":0,"top":[]}
-17|forgeos | [Scheduler] Ciclos typed completados: 2026-12-02T16:09:59.684Z ok=3 skipped=0 stocks, crypto, forex
+17|forgeos | [Scheduler] stocks/in-play HTTP 200: {"ok":true,"at":"2026-12-17T10:34:38.938Z","count":0,"symbols":[]}
+17|forgeos | [Scheduler] Ciclos typed completados: 2026-12-17T10:34:44.727Z ok=3 skipped=0 stocks, crypto, forex
 17|forgeos | [Scheduler] Próximo ciclo typed (stocks+crypto+forex) en 180s…
-17|forgeos | [Scheduler] Ciclos typed completados: 2026-12-02T16:13:33.785Z ok=3 skipped=0 stocks, crypto, forex
+17|forgeos | [Scheduler] stocks/scan HTTP 200: {"ok":true,"at":"2026-12-17T10:37:45.329Z","screened":0,"prefiltered":0,"analyzed":0,"selectedCount":0,"top":[]}
+17|forgeos | [Scheduler] Ciclos typed completados: 2026-12-17T10:37:50.454Z ok=3 skipped=0 stocks, crypto, forex
 17|forgeos | [Scheduler] Próximo ciclo typed (stocks+crypto+forex) en 180s…
-17|forgeos | [Scheduler] Ciclos typed completados: 2026-12-02T16:17:02.479Z ok=3 skipped=0 stocks, crypto, forex
-17|forgeos | [Scheduler] Próximo ciclo typed (stocks+crypto+forex) en 180s…
-17|forgeos | [Scheduler] Ciclos typed completados: 2026-12-02T16:20:31.478Z ok=3 skipped=0 stocks, crypto, forex
+17|forgeos | [Scheduler] Ciclos typed completados: 2026-12-17T10:40:56.934Z ok=3 skipped=0 stocks, crypto, forex
 
 === CRIPTO: motor ===
-2026-12-02 16:17:27 +00:00: [Kraken/Futures] cycle margin=52.7834 symbols=14 dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=4 orders=0 shadow=3 held=[PF_AVAXUSD:TREND_PULLBACK_1H_SHORT:fwd_-5.81EUR | PF_AVAXUSD:TREND_PULLBACK_1H_SH
-2026-12-02 16:17:27 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=4 orders=0 held=3 6940ms
-2026-12-02 16:18:26 +00:00: [Kraken/Futures] cycle margin=52.7848 symbols=14 dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=4 orders=0 shadow=3 held=[PF_AVAXUSD:TREND_PULLBACK_1H_SHORT:fwd_-5.81EUR | PF_AVAXUSD:TREND_PULLBACK_1H_SH
-2026-12-02 16:18:26 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=4 orders=0 held=3 5708ms
-2026-12-02 16:19:26 +00:00: [Kraken/Futures] cycle margin=52.7910 symbols=14 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=4 orders=0 shadow=3 held=[PF_AVAXUSD:TREND_PULLBACK_1H_SHORT:fwd_-5.81EUR | PF_AVAXUSD:TREND_PULLBACK_1H_SH
-2026-12-02 16:19:26 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=4 orders=0 held=3 5933ms
-2026-12-02 16:20:26 +00:00: [Kraken/Futures] cycle margin=52.7896 symbols=14 dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=4 orders=0 shadow=3 held=[PF_AVAXUSD:TREND_PULLBACK_1H_SHORT:fwd_-5.81EUR | PF_AVAXUSD:TREND_PULLBACK_1H_SH
-2026-12-02 16:20:26 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=4 orders=0 held=3 5950ms
-2026-12-02 16:21:27 +00:00: [Kraken/Futures] cycle margin=52.7827 symbols=14 dataAge 5m=2s px=2s btc60=2s btcPx=2s signals=5 orders=0 shadow=4 held=[PF_ETHUSD:TREND_PULLBACK_1H_SHORT:fwd_-5.81EUR | PF_ETHUSD:TREND_PULLBACK_1H_SHOR
-2026-12-02 16:21:27 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=2s px=2s btc60=2s btcPx=2s signals=5 orders=0 held=5 6254ms
-2026-12-02 15:35:20 +00:00: [Kraken/Futures] ⚠ PF_AAVEUSD sin stop reduce-only en el exchange
-2026-12-02 15:44:36 +00:00: (node:2449505) ExperimentalWarning: SQLite is an experimental feature and might change at any time
-2026-12-02 15:44:36 +00:00: (Use `node --trace-warnings ...` to show where the warning was created)
-2026-12-02 15:51:05 +00:00: (node:2451286) ExperimentalWarning: SQLite is an experimental feature and might change at any time
-2026-12-02 15:51:05 +00:00: (Use `node --trace-warnings ...` to show where the warning was created)
+2026-12-17 10:35:04 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=5 orders=0 held=0 9738ms
+2026-12-17 10:36:04 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=5 orders=0 held=0 9102ms
+2026-12-17 10:37:04 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=5 orders=0 held=0 9104ms
+2026-12-17 10:38:04 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=5 orders=0 held=0 9731ms
+2026-12-17 10:39:03 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=5 orders=0 held=0 8977ms
+2026-12-17 10:40:05 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=5 orders=0 held=0 10108ms
+2026-12-17 10:41:03 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=5 orders=0 held=0 8693ms
+2026-12-17 10:42:04 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=5 orders=0 held=0 9669ms
+2026-12-17 10:43:04 +00:00: [Kraken/Futures] cycle margin=72.6817 symbols=16 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=6 orders=0 shadow=5 held=[PF_HYPEUSD:LIQUIDITY_SWEEP_15M_SHORT:stop_0.36%<0.6%]
+2026-12-17 10:43:04 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=6 orders=0 held=1 9331ms
+2026-12-17 08:18:51 +00:00: [Kraken/Futures] openpositions falló — salidas aplazadas: Kraken Futures private HTTP 503: invalid JSON
+2026-12-17 08:19:02 +00:00: [Kraken/Futures] openpositions falló — salidas aplazadas: Kraken Futures private HTTP 503: invalid JSON
+2026-12-17 08:19:02 +00:00: [Kraken/Futures] openpositions falló — salidas aplazadas: Kraken Futures private HTTP 503: invalid JSON
+2026-12-17 08:19:06 +00:00: [Kraken/Futures] openpositions falló — salidas aplazadas: Kraken Futures private HTTP 503: invalid JSON
+2026-12-17 08:19:11 +00:00: [Kraken/Futures] openpositions falló — salidas aplazadas: Kraken Futures private HTTP 503: invalid JSON
 --- preparación ---
 líneas clave: 7
 256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)

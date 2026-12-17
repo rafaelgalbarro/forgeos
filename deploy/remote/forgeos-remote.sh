@@ -1218,6 +1218,7 @@ PY
     sec "WALK-FORWARD $m"
     f="/var/www/forgeos/.forgeos/walkforward-$m.log"
     pgrep -f "forex-bot.cjs walkforward $m" >/dev/null && echo "EN CURSO ($(grep -c '^#' "$f" 2>/dev/null) bloques)" || echo "TERMINADO"
+    grep '^#' "$f" 2>/dev/null | tail -4; ls -la --time-style=+%H:%M "$f" | awk '{print "log modificado", $6}'; date -u +"ahora %H:%M UTC"
     grep -E "^(S|P)\||error" "$f" 2>/dev/null
     [ -f "/var/www/forgeos/.forgeos/walkforward-$m.json" ] && M="$m" python3 - <<'PY'
 import json, os, collections

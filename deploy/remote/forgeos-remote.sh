@@ -1296,6 +1296,14 @@ for r in cands:
     if len(sel) >= cap: break
 for r in sel:
     print("SEL|%s|%s|%s|dentro %dop %.3fR|fuera %dop %.3fR PF %.2f estrés %.3f" % (r["rule"], r["instrument"], r["tf"], r["is"]["trades"], r["is"]["meanR"], r["oos"]["trades"], r["oos"]["meanR"], r["oos"]["pf"], r["oos"]["stress"]))
+if m == "fx":
+    try:
+        lk = {(r["rule"], r["instrument"], r["tf"]) for r in json.load(open(f"{R}/forex-bot/forum40-latest.json"))["results"] if r.get("locked")}
+        for r in j["rows"]:
+            if (r["rule"], r["instrument"], r["tf"]) in lk and r["variant"] == variant:
+                print("LOCK|%s %s %s|dentro %dop %.3fR|fuera %dop %.3fR estrés %.3f" % (r["rule"], r["instrument"], r["tf"], r["is"]["trades"], r["is"]["meanR"], r["oos"]["trades"], r["oos"]["meanR"], r["oos"]["stress"]))
+    except Exception as e:
+        print("LOCK|error", e)
 if not apply:
     raise SystemExit(0)
 if m == "fx":

@@ -1219,6 +1219,29 @@ PY
     f="/var/www/forgeos/.forgeos/walkforward-$m.log"
     pgrep -f "forex-bot.cjs walkforward $m" >/dev/null && echo "EN CURSO ($(grep -c '^#' "$f" 2>/dev/null) bloques)" || echo "TERMINADO"
     grep -E "^(S|P)\||error" "$f" 2>/dev/null
+    [ -f "/var/www/forgeos/.forgeos/walkforward-$m.json" ] && M="$m" python3 - <<'PY'
+import json, os, collections
+j = json.load(open("/var/www/forgeos/.forgeos/walkforward-%s.json" % os.environ["M"]))
+fam = collections.defaultdict(list)
+for r in j["rows"]:
+    fam[(r["rule"], r["tf"], r["variant"])].append(r)
+out = []
+for k, rs in fam.items():
+    o = [r for r in rs if r["oos"]["trades"] >= 8]
+    if len(o) < 3: continue
+    n = sum(r["oos"]["trades"] for r in o); tot = sum(r["oos"]["totalR"] for r in o)
+    ni = sum(r["is"]["trades"] for r in o); toti = sum(r["is"]["totalR"] for r in o)
+    st = sum(r["oos"]["stress"] * r["oos"]["trades"] for r in o)
+    pos = sum(1 for r in o if r["oos"]["meanR"] > 0)
+    out.append((tot / n if n else 0, k, len(o), pos, n, toti / ni if ni else 0, st / n if n else 0))
+out.sort(reverse=True)
+print("F|familia (regla, marco, variante)|instrumentos|positivos fuera|ops fuera|R medio fuera|R medio dentro|R medio fuera con costes x1.5")
+for m_, k, ni, pos, n, mi, st in out[:30]:
+    print("F|%s %s %s|%d|%d|%d|%.3f|%.3f|%.3f" % (k[0], k[1], k[2], ni, pos, n, m_, mi, st))
+print("F|... peores")
+for m_, k, ni, pos, n, mi, st in out[-8:]:
+    print("F|%s %s %s|%d|%d|%d|%.3f|%.3f|%.3f" % (k[0], k[1], k[2], ni, pos, n, m_, mi, st))
+PY
     ;;
   kraken-ledger)
     # Read-only: Kraken Futures account log (realized P&L, fees, funding) since ARG (YYYY-MM-DD)

@@ -1,5 +1,5 @@
 
-=== SELECCIÓN walk-forward crypto (solo propuesta) ===
+=== SELECCIÓN walk-forward crypto (APLICADA) ===
 FAM|F01_WILLIAMS H1|instr 24|positivos fuera 46%|R dentro -0.058|R fuera -0.013|estrés -0.054|-
 FAM|F02_SIDUS H1|instr 24|positivos fuera 4%|R dentro -0.057|R fuera -0.109|estrés -0.152|-
 FAM|F03_PURIA H1|instr 24|positivos fuera 29%|R dentro -0.060|R fuera -0.060|estrés -0.101|-
@@ -59,6 +59,7 @@ SEL|F07_MACD_AO|PF_ARBUSD|H4|dentro 80op 0.108R|fuera 37op 0.363R PF 2.16 estré
 SEL|F07_MACD_AO|PF_XRPUSD|H4|dentro 88op 0.099R|fuera 39op 0.167R PF 1.48 estrés 0.096
 SEL|F07_MACD_AO|PF_UNIUSD|H4|dentro 78op 0.099R|fuera 40op 0.273R PF 1.59 estrés 0.260
 SEL|F07_MACD_AO|PF_XBTUSD|H4|dentro 89op 0.043R|fuera 41op 0.233R PF 1.57 estrés 0.203
+APLICADO en Kraken (simulación mientras FUTURES_SHADOW_MODE=true): 5
 --- preparación ---
 líneas clave: 7
 256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)

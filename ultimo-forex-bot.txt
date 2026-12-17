@@ -1,14 +1,14 @@
 
 === BOT FOREX ===
-proceso: online reinicios: 78
+proceso: online reinicios: 79
 modo: live (vacío = shadow) · OANDA: no configurado · entorno: 
 --- últimos ciclos
-2026-12-17 11:05:58 +00:00: 2026-12-17T11:05:58.183Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=21 entradas=0 pnlHoy=0.00
-2026-12-17 11:06:58 +00:00: 2026-12-17T11:06:58.200Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=21 entradas=0 pnlHoy=0.00
-2026-12-17 11:07:58 +00:00: 2026-12-17T11:07:58.229Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=21 entradas=0 pnlHoy=0.00
-2026-12-17 11:08:58 +00:00: 2026-12-17T11:08:58.236Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=21 entradas=0 pnlHoy=0.00
-2026-12-17 11:09:58 +00:00: 2026-12-17T11:09:58.243Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=21 entradas=0 pnlHoy=0.00
-2026-12-17 11:10:58 +00:00: 2026-12-17T11:10:58.272Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=21 entradas=0 pnlHoy=0.00
+2026-12-17 11:56:39 +00:00: [ForexBot] arranque intervalo=60000ms
+2026-12-17 11:57:02 +00:00: 2026-12-17T11:56:39.615Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=500.00 EUR abiertas=0 simuladas=21 entradas=0 pnlHoy=0.00 | EUR_USD MT5: fetch failed | GBP_USD MT5: fetch failed | USD_JPY MT5: fetch failed | AUD_USD MT5: fetch failed | USD_CAD MT5: fetch failed | USD_CHF MT5: fetch failed
+2026-12-17 11:57:39 +00:00: 2026-12-17T11:57:39.711Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=500.00 EUR abiertas=0 simuladas=21 entradas=0 pnlHoy=0.00 | EUR_USD MT5: fetch failed | GBP_USD MT5: fetch failed | USD_JPY MT5: fetch failed | AUD_USD MT5: fetch failed | USD_CAD MT5: fetch failed | USD_CHF MT5: fetch failed
+2026-12-17 11:58:40 +00:00: 2026-12-17T11:58:39.741Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=500.00 EUR abiertas=0 simuladas=21 entradas=0 pnlHoy=0.00 | EUR_USD MT5: fetch failed | GBP_USD MT5: fetch failed | USD_JPY MT5: fetch failed | AUD_USD MT5: fetch failed | USD_CAD MT5: fetch failed | USD_CHF MT5: fetch failed
+2026-12-17 12:00:30 +00:00: 2026-12-17T11:59:39.748Z [ForexBot] modo=live broker=mt5 datos=EODHD pares=21 nav=61.77 EUR abiertas=0 simuladas=21 entradas=0 pnlHoy=0.00 | noticias: GBP_USD noticia GBP «Monetary Policy Summary» | F33_DOUBLE_MACD_GOLD_M30: señal long contra la tendencia — descartada
+2026-12-17 12:01:14 +00:00: 2026-12-17T12:00:39.756Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=21 entradas=0 pnlHoy=0.00 | noticias: GBP_USD noticia GBP «Monetary Policy Summary» | USD_CAD: en simulación (rodaje 1/30 ops) | AUD_JPY: en simulación (rodaje 2/30 ops) | AUD_CAD: en simulación por 4 pérdidas reales seguidas
 --- resumen diario
 --- operaciones
 reales: 66 · simuladas: 660

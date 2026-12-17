@@ -63,6 +63,18 @@ FAM|F27_4UJ D1|instr 33|positivos fuera 42%|R dentro -0.041|R fuera -0.046|estr�
 FAM|F33_DOUBLE_MACD D1|instr 30|positivos fuera 37%|R dentro -0.052|R fuera -0.070|estrés -0.083|-
 FAM|F35_SARDAR D1|instr 9|positivos fuera 56%|R dentro -0.010|R fuera 0.170|estrés 0.162|-
 FAM|F37_UMI D1|instr 33|positivos fuera 33%|R dentro -0.020|R fuera -0.068|estrés -0.078|-
+LOCK|F04_KUMO USD_JPY H1|dentro 306op 0.267R|fuera 98op 0.078R estrés 0.063
+LOCK|F35_SARDAR EUR_JPY H4|dentro 88op 0.295R|fuera 26op -0.146R estrés -0.156
+LOCK|F04_KUMO AUD_NZD H4|dentro 136op 0.212R|fuera 42op 0.038R estrés 0.012
+LOCK|F10_BB_RSI_ADX AUD_CAD H4|dentro 2op 0.784R|fuera 0op 0.000R estrés 0.000
+LOCK|F10_BB_RSI_ADX CAD_JPY H4|dentro 2op 0.447R|fuera 0op 0.000R estrés 0.000
+LOCK|F26_BULLDOZER GOLD H4|dentro 155op 0.124R|fuera 38op 0.106R estrés 0.101
+LOCK|F07_MACD_AO US100 H1|dentro 367op 0.077R|fuera 115op -0.041R estrés -0.045
+LOCK|F24_YEN US100 H4|dentro 153op 0.191R|fuera 39op 0.029R estrés 0.026
+LOCK|F04_KUMO DE30 H1|dentro 398op 0.084R|fuera 86op -0.094R estrés -0.104
+LOCK|F22_SMA_GROUPS DE30 H1|dentro 298op 0.161R|fuera 69op -0.053R estrés -0.065
+LOCK|F35_SARDAR DE30 H1|dentro 289op 0.147R|fuera 78op 0.211R estrés 0.203
+LOCK|F07_MACD_AO DE30 H4|dentro 151op 0.084R|fuera 49op 0.141R estrés 0.135
 --- preparación ---
 líneas clave: 7
 256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)

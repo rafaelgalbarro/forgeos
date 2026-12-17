@@ -1,5 +1,5 @@
 
-=== SELECCIÓN walk-forward fx (solo propuesta) ===
+=== SELECCIÓN walk-forward fx (APLICADA) ===
 FAM|F01_WILLIAMS H1|instr 27|positivos fuera 19%|R dentro -0.049|R fuera -0.179|estrés -0.223|-
 FAM|F02_SIDUS H1|instr 29|positivos fuera 21%|R dentro -0.084|R fuera -0.064|estrés -0.106|-
 FAM|F03_PURIA H1|instr 29|positivos fuera 38%|R dentro -0.086|R fuera -0.069|estrés -0.113|-
@@ -75,6 +75,11 @@ LOCK|F04_KUMO DE30 H1|dentro 398op 0.084R|fuera 86op -0.094R estrés -0.104
 LOCK|F22_SMA_GROUPS DE30 H1|dentro 298op 0.161R|fuera 69op -0.053R estrés -0.065
 LOCK|F35_SARDAR DE30 H1|dentro 289op 0.147R|fuera 78op 0.211R estrés 0.203
 LOCK|F07_MACD_AO DE30 H4|dentro 151op 0.084R|fuera 49op 0.141R estrés 0.135
+SEL|F04_KUMO|USD_JPY|H1|(ya en real) fuera 98op 0.078R estrés 0.063
+SEL|F26_BULLDOZER|GOLD|H4|(ya en real) fuera 38op 0.106R estrés 0.101
+SEL|F35_SARDAR|DE30|H1|(ya en real) fuera 78op 0.211R estrés 0.203
+SEL|F07_MACD_AO|DE30|H4|(ya en real) fuera 49op 0.141R estrés 0.135
+APLICADO: 4 estrategias con permiso de real (el resto en simulación): F04_KUMO_USDJPY_H1, F26_BULLDOZER_GOLD_H4, F35_SARDAR_DE30_H1, F07_MACD_AO_DE30_H4
 --- preparación ---
 líneas clave: 7
 256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)

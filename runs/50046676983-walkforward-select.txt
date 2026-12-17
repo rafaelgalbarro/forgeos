@@ -1,0 +1,86 @@
+
+=== SELECCIÓN walk-forward fx (APLICADA) ===
+FAM|F01_WILLIAMS H1|instr 27|positivos fuera 19%|R dentro -0.049|R fuera -0.179|estrés -0.223|-
+FAM|F02_SIDUS H1|instr 29|positivos fuera 21%|R dentro -0.084|R fuera -0.064|estrés -0.106|-
+FAM|F03_PURIA H1|instr 29|positivos fuera 38%|R dentro -0.086|R fuera -0.069|estrés -0.113|-
+FAM|F04_KUMO H1|instr 29|positivos fuera 45%|R dentro -0.059|R fuera -0.028|estrés -0.067|-
+FAM|F05_ELDER_MOM H1|instr 29|positivos fuera 28%|R dentro -0.077|R fuera -0.060|estrés -0.103|-
+FAM|F07_MACD_AO H1|instr 29|positivos fuera 28%|R dentro -0.056|R fuera -0.077|estrés -0.120|-
+FAM|F09_BB_STOCH H1|instr 29|positivos fuera 17%|R dentro -0.078|R fuera -0.090|estrés -0.124|-
+FAM|F10_BB_RSI_ADX H1|instr 29|positivos fuera 31%|R dentro -0.055|R fuera -0.070|estrés -0.109|-
+FAM|F12_PSAR_MACD H1|instr 29|positivos fuera 31%|R dentro -0.069|R fuera -0.042|estrés -0.084|-
+FAM|F17_TWO_STOCH H1|instr 29|positivos fuera 28%|R dentro -0.061|R fuera -0.039|estrés -0.078|-
+FAM|F20_EMA_RVI H1|instr 29|positivos fuera 48%|R dentro -0.068|R fuera -0.040|estrés -0.082|-
+FAM|F22_SMA_GROUPS H1|instr 29|positivos fuera 31%|R dentro -0.052|R fuera -0.054|estrés -0.098|-
+FAM|F24_YEN H1|instr 29|positivos fuera 38%|R dentro -0.057|R fuera -0.033|estrés -0.079|-
+FAM|F25_THREE_RSI H1|instr 29|positivos fuera 21%|R dentro -0.081|R fuera -0.088|estrés -0.132|-
+FAM|F26_BULLDOZER H1|instr 29|positivos fuera 55%|R dentro -0.052|R fuera -0.044|estrés -0.084|-
+FAM|F27_4UJ H1|instr 29|positivos fuera 34%|R dentro -0.065|R fuera -0.053|estrés -0.100|-
+FAM|F31_3EMA_STOCH H1|instr 29|positivos fuera 34%|R dentro -0.109|R fuera -0.084|estrés -0.123|-
+FAM|F33_DOUBLE_MACD H1|instr 29|positivos fuera 28%|R dentro -0.082|R fuera -0.049|estrés -0.092|-
+FAM|F35_SARDAR H1|instr 29|positivos fuera 28%|R dentro -0.088|R fuera -0.050|estrés -0.094|-
+FAM|F37_UMI H1|instr 29|positivos fuera 38%|R dentro -0.068|R fuera -0.055|estrés -0.097|-
+FAM|F39_ENV_MACD H1|instr 27|positivos fuera 59%|R dentro -0.104|R fuera 0.024|estrés -0.014|-
+FAM|V01_ENGULF_EMA_VOL H1|instr 29|positivos fuera 38%|R dentro -0.069|R fuera -0.064|estrés -0.104|-
+FAM|V02_PINBAR_BB_VOL H1|instr 29|positivos fuera 17%|R dentro -0.091|R fuera -0.076|estrés -0.115|-
+FAM|V03_INSIDE_BREAK_VOL H1|instr 29|positivos fuera 28%|R dentro -0.041|R fuera -0.099|estrés -0.148|-
+FAM|V05_MOMENTUM_BAR H1|instr 29|positivos fuera 38%|R dentro -0.030|R fuera -0.054|estrés -0.089|-
+FAM|V06_STOCH_ENGULF_VOL H1|instr 29|positivos fuera 28%|R dentro -0.086|R fuera -0.108|estrés -0.136|-
+FAM|F01_WILLIAMS H4|instr 4|positivos fuera 25%|R dentro -0.004|R fuera -0.108|estrés -0.132|-
+FAM|F02_SIDUS H4|instr 33|positivos fuera 42%|R dentro -0.044|R fuera -0.037|estrés -0.059|-
+FAM|F03_PURIA H4|instr 33|positivos fuera 30%|R dentro -0.064|R fuera -0.059|estrés -0.080|-
+FAM|F04_KUMO H4|instr 33|positivos fuera 48%|R dentro -0.064|R fuera -0.044|estrés -0.067|-
+FAM|F05_ELDER_MOM H4|instr 33|positivos fuera 27%|R dentro -0.049|R fuera -0.059|estrés -0.080|-
+FAM|F07_MACD_AO H4|instr 33|positivos fuera 33%|R dentro -0.004|R fuera -0.085|estrés -0.106|-
+FAM|F09_BB_STOCH H4|instr 6|positivos fuera 50%|R dentro 0.104|R fuera 0.034|estrés 0.014|-
+FAM|F12_PSAR_MACD H4|instr 33|positivos fuera 30%|R dentro -0.011|R fuera -0.040|estrés -0.061|-
+FAM|F20_EMA_RVI H4|instr 33|positivos fuera 42%|R dentro -0.051|R fuera -0.037|estrés -0.062|-
+FAM|F22_SMA_GROUPS H4|instr 33|positivos fuera 9%|R dentro -0.009|R fuera -0.149|estrés -0.170|-
+FAM|F24_YEN H4|instr 33|positivos fuera 18%|R dentro -0.045|R fuera -0.095|estrés -0.117|-
+FAM|F25_THREE_RSI H4|instr 33|positivos fuera 21%|R dentro -0.028|R fuera -0.053|estrés -0.074|-
+FAM|F26_BULLDOZER H4|instr 33|positivos fuera 45%|R dentro -0.081|R fuera -0.038|estrés -0.065|-
+FAM|F27_4UJ H4|instr 33|positivos fuera 24%|R dentro -0.030|R fuera -0.051|estrés -0.071|-
+FAM|F31_3EMA_STOCH H4|instr 20|positivos fuera 45%|R dentro -0.012|R fuera 0.003|estrés -0.025|-
+FAM|F33_DOUBLE_MACD H4|instr 33|positivos fuera 33%|R dentro 0.010|R fuera -0.066|estrés -0.088|-
+FAM|F35_SARDAR H4|instr 33|positivos fuera 33%|R dentro -0.037|R fuera -0.093|estrés -0.114|-
+FAM|F37_UMI H4|instr 33|positivos fuera 27%|R dentro -0.038|R fuera -0.063|estrés -0.085|-
+FAM|F39_ENV_MACD H4|instr 8|positivos fuera 38%|R dentro 0.028|R fuera -0.077|estrés -0.093|-
+FAM|V01_ENGULF_EMA_VOL H4|instr 23|positivos fuera 39%|R dentro -0.087|R fuera -0.070|estrés -0.084|-
+FAM|V03_INSIDE_BREAK_VOL H4|instr 10|positivos fuera 40%|R dentro -0.049|R fuera -0.187|estrés -0.200|-
+FAM|V05_MOMENTUM_BAR H4|instr 12|positivos fuera 25%|R dentro -0.047|R fuera -0.136|estrés -0.150|-
+FAM|F02_SIDUS D1|instr 33|positivos fuera 30%|R dentro 0.002|R fuera -0.096|estrés -0.106|-
+FAM|F03_PURIA D1|instr 18|positivos fuera 44%|R dentro -0.018|R fuera -0.083|estrés -0.093|-
+FAM|F04_KUMO D1|instr 23|positivos fuera 26%|R dentro -0.034|R fuera -0.139|estrés -0.147|-
+FAM|F05_ELDER_MOM D1|instr 33|positivos fuera 45%|R dentro -0.009|R fuera -0.031|estrés -0.041|-
+FAM|F07_MACD_AO D1|instr 27|positivos fuera 30%|R dentro -0.039|R fuera -0.087|estrés -0.097|-
+FAM|F12_PSAR_MACD D1|instr 29|positivos fuera 28%|R dentro 0.027|R fuera -0.131|estrés -0.145|-
+FAM|F20_EMA_RVI D1|instr 20|positivos fuera 25%|R dentro -0.006|R fuera -0.203|estrés -0.225|-
+FAM|F22_SMA_GROUPS D1|instr 14|positivos fuera 29%|R dentro -0.053|R fuera -0.068|estrés -0.077|-
+FAM|F24_YEN D1|instr 22|positivos fuera 32%|R dentro 0.013|R fuera -0.124|estrés -0.132|-
+FAM|F25_THREE_RSI D1|instr 33|positivos fuera 27%|R dentro -0.026|R fuera -0.121|estrés -0.130|-
+FAM|F26_BULLDOZER D1|instr 22|positivos fuera 45%|R dentro 0.023|R fuera -0.104|estrés -0.113|-
+FAM|F27_4UJ D1|instr 33|positivos fuera 42%|R dentro -0.041|R fuera -0.046|estrés -0.054|-
+FAM|F33_DOUBLE_MACD D1|instr 30|positivos fuera 37%|R dentro -0.052|R fuera -0.070|estrés -0.083|-
+FAM|F35_SARDAR D1|instr 9|positivos fuera 56%|R dentro -0.010|R fuera 0.170|estrés 0.162|-
+FAM|F37_UMI D1|instr 33|positivos fuera 33%|R dentro -0.020|R fuera -0.068|estrés -0.078|-
+LOCK|F04_KUMO USD_JPY H1|dentro 306op 0.267R|fuera 98op 0.078R estrés 0.063
+LOCK|F35_SARDAR EUR_JPY H4|dentro 88op 0.295R|fuera 26op -0.146R estrés -0.156
+LOCK|F04_KUMO AUD_NZD H4|dentro 136op 0.212R|fuera 42op 0.038R estrés 0.012
+LOCK|F10_BB_RSI_ADX AUD_CAD H4|dentro 2op 0.784R|fuera 0op 0.000R estrés 0.000
+LOCK|F10_BB_RSI_ADX CAD_JPY H4|dentro 2op 0.447R|fuera 0op 0.000R estrés 0.000
+LOCK|F26_BULLDOZER GOLD H4|dentro 155op 0.124R|fuera 38op 0.106R estrés 0.101
+LOCK|F07_MACD_AO US100 H1|dentro 367op 0.077R|fuera 115op -0.041R estrés -0.045
+LOCK|F24_YEN US100 H4|dentro 153op 0.191R|fuera 39op 0.029R estrés 0.026
+LOCK|F04_KUMO DE30 H1|dentro 398op 0.084R|fuera 86op -0.094R estrés -0.104
+LOCK|F22_SMA_GROUPS DE30 H1|dentro 298op 0.161R|fuera 69op -0.053R estrés -0.065
+LOCK|F35_SARDAR DE30 H1|dentro 289op 0.147R|fuera 78op 0.211R estrés 0.203
+LOCK|F07_MACD_AO DE30 H4|dentro 151op 0.084R|fuera 49op 0.141R estrés 0.135
+SEL|F04_KUMO|USD_JPY|H1|(ya en real) fuera 98op 0.078R estrés 0.063
+SEL|F26_BULLDOZER|GOLD|H4|(ya en real) fuera 38op 0.106R estrés 0.101
+SEL|F35_SARDAR|DE30|H1|(ya en real) fuera 78op 0.211R estrés 0.203
+SEL|F07_MACD_AO|DE30|H4|(ya en real) fuera 49op 0.141R estrés 0.135
+APLICADO: 4 estrategias con permiso de real (el resto en simulación): F04_KUMO_USDJPY_H1, F26_BULLDOZER_GOLD_H4, F35_SARDAR_DE30_H1, F07_MACD_AO_DE30_H4
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

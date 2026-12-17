@@ -1,0 +1,89 @@
+
+=== WALK-FORWARD crypto ===
+TERMINADO
+S|base|pruebas 1344|elegidas en muestra 201|de ellas positivas fuera 90 (45%)|R medio fuera elegidas -0.034|no elegidas positivas fuera 32%|R medio fuera no elegidas -0.061|pasan ambas 55
+S|tendencia|pruebas 1344|elegidas en muestra 164|de ellas positivas fuera 78 (48%)|R medio fuera elegidas -0.023|no elegidas positivas fuera 39%|R medio fuera no elegidas -0.045|pasan ambas 57
+P|F20_EMA_RVI_PFARBUSD_H4|base|dentro 69op 0.332R PF1.72|fuera 43op 0.570R PF2.05 estrés 0.558 mitades 0.34/0.75
+P|F26_BULLDOZER_PFETCUSD_H1|tendencia|dentro 122op 0.282R PF1.41|fuera 66op 0.449R PF1.71 estrés 0.401 mitades 0.80/0.14
+P|F20_EMA_RVI_PFARBUSD_H4|tendencia|dentro 68op 0.326R PF1.69|fuera 43op 0.553R PF1.99 estrés 0.541 mitades 0.30/0.75
+P|F24_YEN_PFETHUSD_H1|base|dentro 295op 0.113R PF1.18|fuera 150op 0.278R PF1.44 estrés 0.235 mitades 0.27/0.29
+P|F04_KUMO_PFSUIUSD_H4|base|dentro 80op 0.166R PF1.36|fuera 43op 0.492R PF1.92 estrés 0.480 mitades 0.48/0.50
+P|F04_KUMO_PFXLMUSD_H4|base|dentro 81op 0.406R PF1.83|fuera 39op 0.504R PF1.95 estrés 0.491 mitades 0.45/0.62
+P|F04_KUMO_PFXLMUSD_H4|tendencia|dentro 77op 0.215R PF1.43|fuera 39op 0.455R PF1.80 estrés 0.441 mitades 0.37/0.62
+P|F03_PURIA_PFXRPUSD_H4|tendencia|dentro 66op 0.176R PF1.60|fuera 44op 0.412R PF2.16 estrés 0.390 mitades -0.11/1.04
+P|F03_PURIA_PFXRPUSD_H4|base|dentro 68op 0.165R PF1.56|fuera 45op 0.396R PF2.12 estrés 0.374 mitades -0.12/1.04
+P|F33_DOUBLE_MACD_PFETHUSD_H1|tendencia|dentro 198op 0.125R PF1.23|fuera 114op 0.243R PF1.44 estrés 0.186 mitades 0.01/0.44
+P|F04_KUMO_PFNEARUSD_H4|tendencia|dentro 85op 0.278R PF1.57|fuera 50op 0.358R PF1.72 estrés 0.347 mitades 0.45/0.27
+P|F20_EMA_RVI_PFATOMUSD_H4|base|dentro 86op 0.233R PF1.47|fuera 37op 0.400R PF1.86 estrés 0.384 mitades 0.64/0.15
+P|F07_MACD_AO_PFETHUSD_H4|base|dentro 68op 0.194R PF1.45|fuera 37op 0.399R PF1.83 estrés 0.379 mitades 0.13/0.65
+P|F07_MACD_AO_PFETHUSD_H4|tendencia|dentro 68op 0.194R PF1.45|fuera 37op 0.399R PF1.83 estrés 0.379 mitades 0.13/0.65
+P|F22_SMA_GROUPS_PFAAVEUSD_H1|tendencia|dentro 134op 0.094R PF1.20|fuera 76op 0.270R PF1.55 estrés 0.216 mitades 0.33/0.20
+P|F04_KUMO_PFNEARUSD_H4|base|dentro 88op 0.285R PF1.57|fuera 51op 0.318R PF1.61 estrés 0.307 mitades 0.42/0.22
+P|F07_MACD_AO_PFARBUSD_H4|base|dentro 80op 0.108R PF1.26|fuera 37op 0.363R PF2.16 estrés 0.350 mitades 0.14/0.66
+P|F07_MACD_AO_PFARBUSD_H4|tendencia|dentro 80op 0.108R PF1.26|fuera 37op 0.363R PF2.16 estrés 0.350 mitades 0.14/0.66
+P|F04_KUMO_PFSUIUSD_H4|tendencia|dentro 78op 0.187R PF1.41|fuera 37op 0.361R PF1.70 estrés 0.349 mitades -0.07/0.86
+P|F20_EMA_RVI_PFATOMUSD_H4|tendencia|dentro 83op 0.205R PF1.41|fuera 36op 0.364R PF1.76 estrés 0.349 mitades 0.58/0.15
+P|F35_SARDAR_PFNEARUSD_H4|base|dentro 71op 0.411R PF1.89|fuera 44op 0.290R PF1.60 estrés 0.282 mitades 0.53/0.09
+P|F26_BULLDOZER_PFXRPUSD_H4|base|dentro 78op 0.257R PF1.59|fuera 41op 0.297R PF1.49 estrés 0.279 mitades 0.07/0.51
+P|F26_BULLDOZER_PFXRPUSD_H4|tendencia|dentro 78op 0.257R PF1.59|fuera 41op 0.297R PF1.49 estrés 0.279 mitades 0.07/0.51
+P|F26_BULLDOZER_PFXLMUSD_H4|base|dentro 79op 0.246R PF1.44|fuera 39op 0.303R PF1.52 estrés 0.257 mitades 0.20/0.45
+P|F24_YEN_PFLINKUSD_H4|base|dentro 75op 0.421R PF1.86|fuera 52op 0.241R PF1.45 estrés 0.227 mitades 0.02/0.46
+P|F24_YEN_PFLINKUSD_H4|tendencia|dentro 74op 0.451R PF1.95|fuera 52op 0.241R PF1.45 estrés 0.227 mitades 0.02/0.46
+P|F04_KUMO_PFLTCUSD_H4|base|dentro 91op 0.177R PF1.35|fuera 48op 0.250R PF1.47 estrés 0.190 mitades -0.12/0.69
+P|F07_MACD_AO_PFUNIUSD_H4|base|dentro 78op 0.099R PF1.20|fuera 40op 0.273R PF1.59 estrés 0.260 mitades 0.05/0.64
+P|F07_MACD_AO_PFUNIUSD_H4|tendencia|dentro 77op 0.098R PF1.20|fuera 40op 0.273R PF1.59 estrés 0.260 mitades 0.05/0.64
+P|F26_BULLDOZER_PFXLMUSD_H4|tendencia|dentro 78op 0.262R PF1.47|fuera 40op 0.270R PF1.45 estrés 0.257 mitades 0.15/0.45
+P|F12_PSAR_MACD_PFETHUSD_H4|tendencia|dentro 74op 0.225R PF1.47|fuera 42op 0.262R PF1.59 estrés 0.224 mitades 0.28/0.24
+P|F27_4UJ_PFNEARUSD_H4|tendencia|dentro 106op 0.127R PF1.23|fuera 57op 0.223R PF1.47 estrés 0.212 mitades 0.46/-0.01
+P|F27_4UJ_PFATOMUSD_H4|base|dentro 115op 0.119R PF1.23|fuera 66op 0.201R PF1.40 estrés 0.180 mitades -0.00/0.38
+P|F10_BB_RSI_ADX_PFETCUSD_H1|tendencia|dentro 95op 0.196R PF1.41|fuera 35op 0.273R PF1.81 estrés 0.196 mitades 0.29/0.26
+P|F27_4UJ_PFATOMUSD_H4|tendencia|dentro 107op 0.139R PF1.26|fuera 62op 0.196R PF1.38 estrés 0.175 mitades 0.04/0.33
+P|F35_SARDAR_PFSUIUSD_H4|base|dentro 79op 0.232R PF1.49|fuera 44op 0.230R PF1.47 estrés 0.220 mitades 0.44/0.03
+P|F27_4UJ_PFNEARUSD_H4|base|dentro 113op 0.177R PF1.34|fuera 61op 0.190R PF1.41 estrés 0.179 mitades 0.43/-0.04
+P|F37_UMI_PFSOLUSD_H4|base|dentro 179op 0.088R PF1.23|fuera 105op 0.143R PF1.32 estrés 0.124 mitades 0.09/0.20
+P|F37_UMI_PFSOLUSD_H4|tendencia|dentro 179op 0.088R PF1.23|fuera 105op 0.143R PF1.32 estrés 0.124 mitades 0.09/0.20
+P|F04_KUMO_PFDOGEUSD_H1|tendencia|dentro 185op 0.345R PF1.58|fuera 129op 0.126R PF1.24 estrés 0.062 mitades 0.22/0.05
+F|familia (regla, marco, variante)|instrumentos|positivos fuera|ops fuera|R medio fuera|R medio dentro|R medio fuera con costes x1.5
+F|F22_SMA_GROUPS H4 tendencia|24|16|798|0.099|-0.107|0.077
+F|F22_SMA_GROUPS H4 base|24|16|798|0.099|-0.107|0.077
+F|F07_MACD_AO H4 tendencia|24|16|1025|0.083|0.052|0.062
+F|F07_MACD_AO H4 base|24|15|1028|0.082|0.052|0.060
+F|V03_INSIDE_BREAK_VOL H1 tendencia|24|16|1094|0.043|-0.097|0.006
+F|F17_TWO_STOCH H4 base|23|11|340|0.040|0.050|0.022
+F|F12_PSAR_MACD H4 tendencia|24|14|1080|0.040|0.017|0.017
+F|F26_BULLDOZER H1 tendencia|24|15|1769|0.031|0.004|-0.007
+F|F35_SARDAR H4 base|24|13|982|0.028|0.125|0.009
+F|F20_EMA_RVI H1 tendencia|24|13|2228|0.027|0.018|-0.015
+F|F26_BULLDOZER H4 base|24|14|1024|0.023|0.107|0.001
+F|F26_BULLDOZER H4 tendencia|24|14|1024|0.022|0.107|0.001
+F|F24_YEN H4 tendencia|24|14|1087|0.019|0.174|0.002
+F|F37_UMI H4 tendencia|24|14|2605|0.019|0.097|-0.001
+F|F37_UMI H4 base|24|14|2605|0.019|0.097|-0.001
+F|F24_YEN H4 base|24|13|1098|0.014|0.172|-0.003
+F|F25_THREE_RSI H4 tendencia|24|13|1771|0.013|-0.047|-0.008
+F|F04_KUMO H1 tendencia|24|14|2759|0.007|0.013|-0.039
+F|F12_PSAR_MACD H4 base|24|10|1583|0.005|0.036|-0.015
+F|F35_SARDAR H4 tendencia|24|12|747|0.003|0.087|-0.012
+F|V06_STOCH_ENGULF_VOL H1 tendencia|24|13|631|0.003|-0.086|-0.039
+F|F35_SARDAR H1 tendencia|24|13|2290|-0.005|-0.085|-0.065
+F|F26_BULLDOZER H1 base|24|10|3990|-0.006|0.053|-0.040
+F|F20_EMA_RVI H4 base|24|10|1074|-0.007|0.172|-0.052
+F|F20_EMA_RVI H4 tendencia|24|11|1059|-0.008|0.173|-0.053
+F|F04_KUMO H1 base|24|14|4576|-0.008|0.034|-0.052
+F|F02_SIDUS H4 tendencia|24|11|2160|-0.009|0.033|-0.032
+F|F25_THREE_RSI H4 base|24|12|2142|-0.010|-0.034|-0.030
+F|F24_YEN H1 tendencia|24|10|2155|-0.010|-0.024|-0.050
+F|F10_BB_RSI_ADX H4 base|24|12|834|-0.011|-0.140|-0.033
+F|... peores
+F|V02_PINBAR_BB_VOL H1 tendencia|23|8|811|-0.113|-0.130|-0.148
+F|F33_DOUBLE_MACD H1 base|24|4|4393|-0.115|0.029|-0.162
+F|V01_ENGULF_EMA_VOL H1 base|24|5|1581|-0.116|-0.061|-0.160
+F|F02_SIDUS H1 tendencia|24|0|5026|-0.116|-0.059|-0.158
+F|F39_ENV_MACD H1 tendencia|22|7|357|-0.123|-0.002|-0.163
+F|V02_PINBAR_BB_VOL H1 base|24|2|1706|-0.126|-0.109|-0.161
+F|F31_3EMA_STOCH H1 base|23|5|852|-0.129|-0.012|-0.178
+F|F39_ENV_MACD H4 base|22|6|263|-0.177|0.104|-0.190
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

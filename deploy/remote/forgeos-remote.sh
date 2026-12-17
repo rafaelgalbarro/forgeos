@@ -1243,6 +1243,7 @@ print("F|... peores")
 for m_, k, ni, pos, n, mi, st in out[-8:]:
     print("F|%s %s %s|%d|%d|%d|%.3f|%.3f|%.3f" % (k[0], k[1], k[2], ni, pos, n, m_, mi, st))
 PY
+    true
     ;;
   walkforward-select)
     # Owner 17/12: pick the strategies that survived out of sample. ARG = fx|crypto, or FX:APPLY / CRYPTO:APPLY to apply.

@@ -1,7 +1,7 @@
 
-=== AJUSTE FX_FWD_MIN_TRADES ===
+=== AJUSTE FX_FWD_WINDOW ===
 antes: 
-FX_FWD_MIN_TRADES=30
+FX_FWD_WINDOW=30
 forgeos y scheduler reiniciados
 --- preparación ---
 líneas clave: 7

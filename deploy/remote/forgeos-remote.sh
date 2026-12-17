@@ -1304,6 +1304,12 @@ if m == "fx":
                 print("LOCK|%s %s %s|dentro %dop %.3fR|fuera %dop %.3fR estrés %.3f" % (r["rule"], r["instrument"], r["tf"], r["is"]["trades"], r["is"]["meanR"], r["oos"]["trades"], r["oos"]["meanR"], r["oos"]["stress"]))
     except Exception as e:
         print("LOCK|error", e)
+if m == "fx" and not sel:
+    # no family has an out-of-sample edge: keep only the combinations already in real that held up
+    # after the cut (≥35 trades, ≥0.07 R and ≥0.05 R with costs ×1.5)
+    lk = {(r["rule"], r["instrument"], r["tf"]) for r in json.load(open(f"{R}/forex-bot/forum40-latest.json"))["results"] if r.get("locked")}
+    sel = [r for r in j["rows"] if r["variant"] == variant and (r["rule"], r["instrument"], r["tf"]) in lk and r["oos"]["trades"] >= 35 and r["oos"]["meanR"] >= 0.07 and r["oos"]["stress"] >= 0.05]
+    for r in sel: print("SEL|%s|%s|%s|(ya en real) fuera %dop %.3fR estrés %.3f" % (r["rule"], r["instrument"], r["tf"], r["oos"]["trades"], r["oos"]["meanR"], r["oos"]["stress"]))
 if not apply:
     raise SystemExit(0)
 if m == "fx":

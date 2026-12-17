@@ -1243,6 +1243,74 @@ for m_, k, ni, pos, n, mi, st in out[-8:]:
     print("F|%s %s %s|%d|%d|%d|%.3f|%.3f|%.3f" % (k[0], k[1], k[2], ni, pos, n, m_, mi, st))
 PY
     ;;
+  walkforward-select)
+    # Owner 17/12: pick the strategies that survived out of sample. ARG = fx|crypto, or FX:APPLY / CRYPTO:APPLY to apply.
+    A="${ARG:-fx}"; m=$(echo "${A%%:*}" | tr 'A-Z' 'a-z'); apply=""; [ "${A#*:}" = "APPLY" ] && apply=1
+    sec "SELECCIÓN walk-forward $m $( [ -n "$apply" ] && echo '(APLICADA)' || echo '(solo propuesta)')"
+    M="$m" APPLY="$apply" python3 - <<'PY'
+import json, os, collections, shutil
+m = os.environ["M"]; apply = bool(os.environ.get("APPLY"))
+R = "/var/www/forgeos/.forgeos"
+j = json.load(open(f"{R}/walkforward-{m}.json"))
+variant = "tendencia" if m == "fx" else "base"
+fam = collections.defaultdict(list)
+for r in j["rows"]:
+    if r["variant"] == variant and r["tf"] in ("H1", "H4", "D1"):
+        fam[(r["rule"], r["tf"])].append(r)
+good = []
+for k, rs in fam.items():
+    o = [r for r in rs if r["oos"]["trades"] >= 8]
+    if len(o) < 3: continue
+    n = sum(r["oos"]["trades"] for r in o); ni = sum(r["is"]["trades"] for r in o)
+    oos = sum(r["oos"]["totalR"] for r in o) / n; ins = sum(r["is"]["totalR"] for r in o) / ni if ni else 0
+    st = sum(r["oos"]["stress"] * r["oos"]["trades"] for r in o) / n
+    share = sum(1 for r in o if r["oos"]["meanR"] > 0) / len(o)
+    ok = ins > 0 and oos >= 0.05 and st > 0.02 and share >= 0.6
+    print("FAM|%s %s|instr %d|positivos fuera %.0f%%|R dentro %.3f|R fuera %.3f|estrés %.3f|%s" % (k[0], k[1], len(o), share * 100, ins, oos, st, "ELEGIDA" if ok else "-"))
+    if ok: good.append(k)
+cands = []
+for k in good:
+    for r in fam[k]:
+        # instrument chosen with in-sample data only; out-of-sample must not be negative
+        if r["is"]["trades"] >= (20 if r["tf"] == "D1" else 30) and r["is"]["meanR"] > 0.03 and r["oos"]["trades"] >= 8 and r["oos"]["meanR"] > 0 and r["oos"]["stress"] > 0:
+            cands.append(r)
+cands.sort(key=lambda r: -(r["is"]["meanR"] * r["is"]["trades"] ** 0.5))
+cap = 10
+sel, per = [], collections.Counter()
+for r in cands:
+    if per[r["instrument"]] >= 1: continue
+    sel.append(r); per[r["instrument"]] += 1
+    if len(sel) >= cap: break
+for r in sel:
+    print("SEL|%s|%s|%s|dentro %dop %.3fR|fuera %dop %.3fR PF %.2f estrés %.3f" % (r["rule"], r["instrument"], r["tf"], r["is"]["trades"], r["is"]["meanR"], r["oos"]["trades"], r["oos"]["meanR"], r["oos"]["pf"], r["oos"]["stress"]))
+if not apply:
+    raise SystemExit(0)
+if m == "fx":
+    p = f"{R}/forex-bot/forum40-latest.json"; shutil.copy(p, p + ".bak-wf")
+    f40 = json.load(open(p)); ids = []
+    want = {(r["rule"], r["instrument"], r["tf"]) for r in sel}
+    for r in f40["results"]:
+        if (r["rule"], r["instrument"], r["tf"]) in want:
+            r["liveEligible"] = True; r["locked"] = True; ids.append(r["id"])
+    json.dump(f40, open(p, "w"), indent=2)
+    json.dump({"generatedAt": j["generatedAt"], "cut": j["cut"], "ids": ids}, open(f"{R}/forex-bot/wf-selected.json", "w"), indent=2)
+    print("APLICADO: %d estrategias con permiso de real (el resto en simulación): %s" % (len(ids), ", ".join(ids)))
+else:
+    p = f"{R}/crypto-forum40-latest.json"; shutil.copy(p, p + ".bak-wf")
+    c = json.load(open(p)); have = set()
+    for r in c["results"]:
+        key = (r["rule"], r["instrument"].upper(), r["tf"])
+        r["locked"] = False
+        if key in {(x["rule"], x["instrument"].upper(), x["tf"]) for x in sel}:
+            r["locked"] = True; r["liveEligible"] = True; have.add(key)
+    for x in sel:
+        key = (x["rule"], x["instrument"].upper(), x["tf"])
+        if key not in have:
+            c["results"].append({"id": "%s_%s_%s" % key, "rule": x["rule"], "name": x["rule"], "instrument": x["instrument"], "tf": x["tf"], "liveEligible": True, "locked": True, "all": {"trades": x["oos"]["trades"], "meanR": x["oos"]["meanR"], "pf": x["oos"]["pf"], "winRate": 0, "totalR": x["oos"]["totalR"]}, "firstHalf": {"meanR": x["oos"]["h1"]}, "secondHalf": {"meanR": x["oos"]["h2"]}, "stressed": {"meanR": x["oos"]["stress"]}})
+    json.dump(c, open(p, "w"), indent=2)
+    print("APLICADO en Kraken (simulación mientras FUTURES_SHADOW_MODE=true): %d" % len(sel))
+PY
+    ;;
   kraken-ledger)
     # Read-only: Kraken Futures account log (realized P&L, fees, funding) since ARG (YYYY-MM-DD)
     sec "KRAKEN: registro de la cuenta"

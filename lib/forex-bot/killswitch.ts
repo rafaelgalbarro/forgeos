@@ -7,6 +7,9 @@
  * (it keeps trading in simulation meanwhile). Pure: works on the trade journal.
  */
 
+import fs from "node:fs";
+import path from "node:path";
+import { fxBotDir } from "./journal";
 import type { FxTrade } from "./types";
 
 // 02/12: faster demotion (3 losses / −3 R) — revival is now also subject to forwardGate()
@@ -60,4 +63,26 @@ export function fxTfAllowedReal(tf: string): boolean {
   const i = order.indexOf(String(tf).toUpperCase());
   const m = order.indexOf(min);
   return i < 0 || m < 0 ? true : i >= m;
+}
+
+/**
+ * Walk-forward selection (owner 17/12): when .forgeos/forex-bot/wf-selected.json exists, real money
+ * only for the strategy ids it lists (chosen with data up to the cut, confirmed on the months after).
+ * Every other strategy keeps running in simulation. FX_WF_GATE=false turns the gate off.
+ */
+let wfCache: { at: number; ids: Set<string> | null } | null = null;
+export function wfAllowedReal(id: string): boolean {
+  if ((process.env.FX_WF_GATE ?? "true").toLowerCase() === "false") return true;
+  if (!wfCache || Date.now() - wfCache.at > 60_000) {
+    let ids: Set<string> | null = null;
+    try {
+      const p = path.join(fxBotDir(), "wf-selected.json");
+      const j = JSON.parse(fs.readFileSync(p, "utf8")) as { ids?: string[] };
+      ids = new Set((j.ids ?? []).map((x) => x.toUpperCase()));
+    } catch {
+      ids = null;
+    }
+    wfCache = { at: Date.now(), ids };
+  }
+  return wfCache.ids == null ? true : wfCache.ids.has(id.toUpperCase());
 }

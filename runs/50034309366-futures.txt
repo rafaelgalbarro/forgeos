@@ -1,0 +1,88 @@
+
+=== KRAKEN FUTURES: diagnóstico de estrategias ===
+venue= futures shadow= True apalancamiento= 2 estrategias live= ['TREND_PULLBACK_1H_SHORT']
+margen= 72.6831 último ciclo= 2026-12-17T10:43:03.999Z lastCycle= None
+riesgo diario= {'dayKey': '2026-12-17', 'dayStartCapital': 72.3931, 'dayPnl': 0.2886000000000024, 'exitsOnly': False, 'dailyLimitHit': False}
+diagnóstico actualizado= 2026-12-17T10:43:04.000Z último ciclo= 2026-12-17T10:43:04.000Z
+  BTC_SEASONAL_22UTC           long  intentos=4500   señales=4290 casi=210 | 210×stop_distance_cap
+  C40_F01_WILLIAMS_M30         long  intentos=180    señales=180  casi=0   | 
+  C40_F01_WILLIAMS_M30         short intentos=90     señales=90   casi=0   | 
+  C40_F02_SIDUS_H4             long  intentos=1200   señales=960  casi=240 | 240×stop_distance_cap
+  C40_F02_SIDUS_H4             short intentos=1440   señales=1440 casi=0   | 
+  C40_F09_BB_STOCH_H4          long  intentos=1681   señales=1441 casi=240 | 240×stop_distance_cap
+  C40_F09_BB_STOCH_H4          short intentos=714    señales=479  casi=235 | 235×coste_futures_3x
+  C40_F17_TWO_STOCH_M30        long  intentos=360    señales=360  casi=0   | 
+  C40_F17_TWO_STOCH_M30        short intentos=149    señales=149  casi=0   | 
+  C40_F24_YEN_H1               long  intentos=958    señales=958  casi=0   | 
+  C40_F24_YEN_H1               short intentos=2384   señales=2324 casi=60  | 60×coste_futures_3x
+  C40_F26_BULLDOZER_H1         long  intentos=838    señales=838  casi=0   | 
+  C40_F26_BULLDOZER_H1         short intentos=779    señales=659  casi=120 | 120×coste_futures_3x
+  C40_F27_4UJ_H4               long  intentos=480    señales=480  casi=0   | 
+  C40_F27_4UJ_H4               short intentos=2638   señales=2398 casi=240 | 240×coste_futures_3x
+  C40_F31_3EMA_STOCH_M30       long  intentos=452    señales=452  casi=0   | 
+  C40_F31_3EMA_STOCH_M30       short intentos=545    señales=545  casi=0   | 
+  C40_F39_ENV_MACD_M30         long  intentos=240    señales=240  casi=0   | 
+  C40_F39_ENV_MACD_M30         short intentos=210    señales=210  casi=0   | 
+  EMA_CROSS_15M                long  intentos=120    señales=120  casi=0   | 
+  FUNDING_REVERSAL_1H          long  intentos=7064   señales=2836 casi=4228 | 4228×stop_distance_cap
+  FUNDING_REVERSAL_1H          short intentos=1896   señales=0    casi=1896 | 1896×coste_futures_3x
+  LIQUIDITY_SWEEP_15M          long  intentos=178    señales=178  casi=0   | 
+  LIQUIDITY_SWEEP_15M_SHORT    short intentos=1301511 señales=2886 casi=1298625 | 1233461×sin sweep de liquidez arriba; 38392×insuficientes barras; 11277×vol 0.00<1.5x
+  RSI2_TREND_15M               long  intentos=43529  señales=31834 casi=11695 | 11212×coste_futures_3x; 483×stop_distance_cap
+  RSI2_TREND_15M               short intentos=93884  señales=0    casi=93884 | 93884×coste_futures_3x
+  RSI2_TREND_1H                long  intentos=15959  señales=11871 casi=4088 | 3290×stop_distance_cap; 798×coste_futures_3x
+  RSI2_TREND_1H                short intentos=126117 señales=0    casi=126117 | 126117×coste_futures_3x
+  RSI_MEAN_REVERSION_15M       long  intentos=2046   señales=2046 casi=0   | 
+  RS_VS_BTC_1H_SHORT           short intentos=1301511 señales=111552 casi=1189959 | 1048851×no bottom-3 RS vs BTC; 93245×RS no negativo 1h+4h; 44739×sin pullback EMA20 15m
+  SESSION_OPEN_BREAKOUT        long  intentos=54     señales=54   casi=0   | 
+  TREND_PULLBACK_1H_SHORT      short intentos=1301511 señales=272664 casi=1028847 | 367472×no en EMA20; 351343×EMA20>=EMA50 1h; 51747×insuficientes barras 1h
+  VWAP_BOUNCE_5M               long  intentos=2603   señales=2603 casi=0   | 
+  VWAP_BOUNCE_5M_SHORT         short intentos=1301511 señales=9803 casi=1291708 | 815319×sin touch+reject VWAP arriba; 359310×1h no bajista; 55224×sin VWAP
+  VWAP_RECLAIM_15M             long  intentos=119    señales=119  casi=0   | 
+puerta backtest: {"generatedAt": "2026-10-19T14:28:48.195Z", "isDays": 50, "oosDays": 25, "pairs": ["PF_XBTUSD", "PF_ETHUSD"], "fees": {"makerPct": 0.0002, "takerPct": 0.0005}, "rows": [{"strategyId": "TREND_PULLBACK_1H", "direction": "long", "pair": "PF_XBTUSD", "oosTrades": 0, "meanNetPct": 0, "profitFactor": 0, "zeroReason": "no_trades_oos", "liveEligible": false, "ineligibleReason": "oos_trades=0<20"}, {"strategyId": "RSI_MEAN_REVERSION_15M", "direction": "long", "pair": "PF_XBTUSD", "oosTrades": 0, "meanNetPct": 0, "profitFactor": 0, "zeroReason": "no_trades_oos", "liveEligible": false, "ineligibleReason"
+
+=== KRAKEN FUTURES: /instruments (público) ===
+result= success filas= 213 claves= ['result', 'instruments', 'serverTime']
+PF_* = 195 ejemplos de símbolo: ['PF_XBTUSD', 'PF_ETHUSD', 'PF_ADAUSD', 'PF_XRPUSD', 'PF_SOLUSD']
+PF_ETHUSD {'symbol': 'PF_ETHUSD', 'tradeable': True, 'tickSize': 0.1, 'contractSize': 1, 'contractValueTradePrecision': 3, 'type': 'flexible_futures', 'postOnly': False, 'minimumOrderSize': None}
+PF_LTCUSD {'symbol': 'PF_LTCUSD', 'tradeable': True, 'tickSize': 0.01, 'contractSize': 1, 'contractValueTradePrecision': 2, 'type': 'flexible_futures', 'postOnly': False, 'minimumOrderSize': None}
+PF_XBTUSD {'symbol': 'PF_XBTUSD', 'tradeable': True, 'tickSize': 1, 'contractSize': 1, 'contractValueTradePrecision': 4, 'type': 'flexible_futures', 'postOnly': False, 'minimumOrderSize': None}
+
+=== KRAKEN FUTURES: cuenta, posiciones y órdenes (API privada) ===
+margen disponible: 72.6844 | valor cartera: 72.6844 | PnL: 0
+posiciones: ninguna
+órdenes abiertas: 0
+
+=== KRAKEN FUTURES: últimas líneas del motor ===
+2026-12-17 10:41:03 +00:00: [Kraken/Futures] cycle margin=72.6743 symbols=16 dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=5 orders=0 shadow=5
+2026-12-17 10:42:04 +00:00: [Kraken/Futures] cycle margin=72.6763 symbols=16 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=5 orders=0 shadow=5
+2026-12-17 10:43:04 +00:00: [Kraken/Futures] cycle margin=72.6817 symbols=16 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=6 orders=0 shadow=5 held=[PF_HYPEUSD:LIQUIDITY_SWEEP_15M_SHORT:stop_0.36%<0.6%]
+--- errores de órdenes
+2026-12-17 08:18:36 +00:00: [Kraken/Futures] openpositions falló — salidas aplazadas: Kraken Futures private HTTP 503: invalid JSON
+2026-12-17 08:18:41 +00:00: [Kraken/Futures] openpositions falló — salidas aplazadas: Kraken Futures private HTTP 503: invalid JSON
+2026-12-17 08:18:46 +00:00: [Kraken/Futures] openpositions falló — salidas aplazadas: Kraken Futures private HTTP 503: invalid JSON
+2026-12-17 08:18:51 +00:00: [Kraken/Futures] openpositions falló — salidas aplazadas: Kraken Futures private HTTP 503: invalid JSON
+2026-12-17 08:19:02 +00:00: [Kraken/Futures] openpositions falló — salidas aplazadas: Kraken Futures private HTTP 503: invalid JSON
+2026-12-17 08:19:02 +00:00: [Kraken/Futures] openpositions falló — salidas aplazadas: Kraken Futures private HTTP 503: invalid JSON
+2026-12-17 08:19:06 +00:00: [Kraken/Futures] openpositions falló — salidas aplazadas: Kraken Futures private HTTP 503: invalid JSON
+2026-12-17 08:19:11 +00:00: [Kraken/Futures] openpositions falló — salidas aplazadas: Kraken Futures private HTTP 503: invalid JSON
+--- últimas 15 líneas del motor (sin ciclos)
+2026-12-17 10:36:55 +00:00: [Kraken/Futures/REST] backfill 5/15/1h universe: ok=0 total=1 minBars 5m=0 15m=0 1h=0
+2026-12-17 10:37:03 +00:00: [CryptoJournal] skip duplicate signalKey=RSI2_TREND_15M|UNIEUR|1797263100
+2026-12-17 10:37:55 +00:00: [Kraken/Futures/REST] backfill 5/15/1h universe: ok=0 total=1 minBars 5m=0 15m=0 1h=0
+2026-12-17 10:38:04 +00:00: [CryptoJournal] skip duplicate signalKey=RSI2_TREND_15M|UNIEUR|1797263100
+2026-12-17 10:38:55 +00:00: [Kraken/Futures/REST] backfill 5/15/1h universe: ok=0 total=1 minBars 5m=0 15m=0 1h=0
+2026-12-17 10:39:03 +00:00: [CryptoJournal] skip duplicate signalKey=RSI2_TREND_15M|UNIEUR|1797263100
+2026-12-17 10:39:55 +00:00: [Kraken/Futures/REST] backfill 5/15/1h universe: ok=0 total=1 minBars 5m=0 15m=0 1h=0
+2026-12-17 10:40:04 +00:00: [CryptoJournal] skip duplicate signalKey=RSI2_TREND_15M|UNIEUR|1797263100
+2026-12-17 10:40:55 +00:00: [Kraken/Futures/REST] backfill 5/15/1h universe: ok=0 total=1 minBars 5m=0 15m=0 1h=0
+2026-12-17 10:41:03 +00:00: [CryptoJournal] skip duplicate signalKey=RSI2_TREND_15M|UNIEUR|1797263100
+2026-12-17 10:41:55 +00:00: [Kraken/Futures/REST] backfill 5/15/1h universe: ok=0 total=1 minBars 5m=0 15m=0 1h=0
+2026-12-17 10:42:04 +00:00: [CryptoJournal] skip duplicate signalKey=RSI2_TREND_15M|UNIEUR|1797263100
+2026-12-17 10:42:12 +00:00: [Kraken/Futures/REST] backfill 5/15/1h universe: ok=9 total=10 minBars 5m=0 15m=0 1h=0
+2026-12-17 10:42:55 +00:00: [Kraken/Futures/REST] backfill 5/15/1h universe: ok=0 total=1 minBars 5m=0 15m=0 1h=0
+2026-12-17 10:43:03 +00:00: [CryptoJournal] skip duplicate signalKey=RSI2_TREND_15M|UNIEUR|1797263100
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

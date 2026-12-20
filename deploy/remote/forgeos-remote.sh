@@ -999,6 +999,39 @@ case "$ACTION" in
   gateway-check) do_gateway_check ;;
   gateway-upgrade) do_gateway_upgrade "$ARG" ;;
   gateway-rollback) do_gateway_rollback ;;
+  gateway-persist)
+    # 20/12: keep the gateway settings (and IBC's autorestart file) on a host volume, so the daily
+    # 04:30 restart does not ask for the phone approval again. Same image; the previous container
+    # stays stopped as ib-gateway-old for rollback.
+    sec "IB GATEWAY: guardar sesión entre reinicios"
+    img="$(docker inspect ib-gateway --format '{{.Config.Image}}')"
+    envf="$(mktemp)"; chmod 600 "$envf"
+    docker inspect ib-gateway --format '{{range .Config.Env}}{{println .}}{{end}}' \
+      | grep -E '^(TWS_USERID|TWS_PASSWORD|TRADING_MODE|CUSTOM_CONFIG|READ_ONLY_API|TWOFA_|EXISTING_SESSION|AUTO_RESTART|RELOGIN|TIME_ZONE|TZ=|VNC_|JAVA_HEAP|TWS_ACCEPT_INCOMING|BYPASS_WARNING|ALLOW_BLIND|SAVE_TWS|TWS_COLD_RESTART)' > "$envf"
+    echo "TWS_SETTINGS_PATH=/home/ibgateway/tws_settings" >> "$envf"
+    mkdir -p /root/ib-tws-settings && chown 1000:1000 /root/ib-tws-settings 2>/dev/null
+    ports="$(docker inspect ib-gateway --format '{{range $p, $b := .HostConfig.PortBindings}}{{range $b}}-p {{.HostIp}}{{if .HostIp}}:{{end}}{{.HostPort}}:{{$p}} {{end}}{{end}}' | sed 's#/tcp##g')"
+    mounts="$(docker inspect ib-gateway --format '{{range .Mounts}}-v {{.Source}}:{{.Destination}} {{end}}')"
+    echo "imagen: $img"; echo "puertos: $ports"; echo "volúmenes: $mounts -v /root/ib-tws-settings:/home/ibgateway/tws_settings"
+    docker rm -f ib-gateway-old >/dev/null 2>&1
+    docker stop ib-gateway >/dev/null && docker rename ib-gateway ib-gateway-old
+    # shellcheck disable=SC2086
+    if ! docker run -d --name ib-gateway --restart always --env-file "$envf" $ports $mounts -v /root/ib-tws-settings:/home/ibgateway/tws_settings "$img" >/dev/null; then
+      rm -f "$envf"; echo "docker run falló → vuelvo al anterior"
+      docker rm -f ib-gateway >/dev/null 2>&1; docker rename ib-gateway-old ib-gateway && docker start ib-gateway >/dev/null; exit 8
+    fi
+    rm -f "$envf"
+    echo "contenedor nuevo arrancado — APRUEBA el aviso de IBKR en el móvil"
+    ok=1
+    for i in $(seq 1 30); do
+      sleep 10
+      if curl -s --max-time 5 http://localhost:8002/api/ibkr/status -H "X-Internal-API-Key: $API_KEY" | grep -q '"connected":true'; then echo "conectado tras $((i*10)) s"; ok=0; break; fi
+      curl -s --max-time 8 -X POST http://localhost:8002/api/ibkr/reconnect -H "X-Internal-API-Key: $API_KEY" >/dev/null 2>&1
+    done
+    [ $ok -ne 0 ] && { echo "sin conexión en 5 min (el contenedor nuevo sigue esperando la aprobación; ib-gateway-old queda para volver atrás)"; docker logs --tail 15 ib-gateway 2>&1 | grep -viE 'password|userid' | grep IBC | cut -c1-200; }
+    ls -la /root/ib-tws-settings | head
+    true
+    ;;
   gateway-diag)
     # Read-only: why the IB Gateway does not finish logging in (no credentials printed)
     sec "CONTENEDOR"

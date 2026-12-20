@@ -3006,6 +3006,26 @@ def reconnect():
 
 
 @app.post("/api/ibkr/auto-reconnect", dependencies=auth)
+def _gateway_login_in_progress(container: str) -> tuple[bool, str]:
+    """True while the gateway container is young or waiting for the phone approval (2FA)."""
+    min_up = float(os.getenv("IB_GATEWAY_MIN_UPTIME_S") or 600)
+    try:
+        started = subprocess.run(["docker", "inspect", container, "--format", "{{.State.StartedAt}}"], capture_output=True, text=True, timeout=15).stdout.strip()
+        if started:
+            t = datetime.fromisoformat(started[:26].rstrip("Z") + "+00:00") if "." in started else datetime.fromisoformat(started.replace("Z", "+00:00"))
+            age = (datetime.now(timezone.utc) - t).total_seconds()
+            if age < min_up:
+                return True, f"arrancado hace {int(age)} s"
+        logs = subprocess.run(["docker", "logs", "--tail", "80", container], capture_output=True, text=True, timeout=15)
+        tail = (logs.stdout or "") + (logs.stderr or "")
+        i2fa = tail.rfind("Second Factor Authentication initiated")
+        if i2fa >= 0 and tail.rfind("Login has completed") < i2fa and tail.rfind("IBC closing") < i2fa:
+            return True, "esperando aprobación 2FA en el móvil"
+    except Exception as exc:  # noqa: BLE001
+        return False, f"no se pudo comprobar: {exc}"
+    return False, ""
+
+
 def auto_reconnect():
     """
     Autonomous reconnect: soft reconnect → docker restart ib-gateway → wait 45s → retry (max 3).
@@ -3040,7 +3060,14 @@ def auto_reconnect():
                 **ibkr.status(),
             }
 
-        # Hard path: restart gateway container then wait
+        # Hard path: restart gateway container then wait.
+        # 20/12: never restart a gateway that is still logging in — each restart killed the pending
+        # 2FA approval and sent a new phone notification (owner approved several and none took).
+        waiting, why = _gateway_login_in_progress(container)
+        if waiting:
+            log.warning("[AutoReconnect] gateway %s en inicio de sesión (%s) — no se reinicia", container, why)
+            audit("IBKR_AUTO_RECONNECT_WAIT_LOGIN", None, {"attempt": attempt, "reason": why})
+            return {"ok": False, "waitingForLogin": True, "reason": why, "attempts": attempts, **ibkr.status()}
         restart_info: dict[str, Any] = {"container": container}
         try:
             proc = subprocess.run(

@@ -1,0 +1,82 @@
+
+=== CONTENEDOR ===
+estado=running reinicios=0 inicio=2026-12-20T17:15:52.477921321Z salud= politica=always
+TRADING_MODE=live
+
+=== EVENTOS IBC (últimas 3000 líneas) ===
+autorestart file not found: full authentication will be required
+.>		on2fatimeout: 
+Java VM Options=-Xmx768m -XX:+UseG1GC -XX:MaxGCPauseMillis=200 -XX:ParallelGCThreads=20 -XX:ConcGCThreads=5 -XX:InitiatingHeapOccupancyPercent=70 -Dtwslaunch.autoupdate.serviceImpl=com.ib.tws.twslaunc
+Finding autorestart file
+autorestart file not found: full authentication will be required
+Renaming IB's TWS or Gateway start script to prevent restart without IBC
+"/home/ibgateway/Jts/ibgateway/10.50.1k/jre/bin/java" --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-exports=java.base/sun.util=ALL-UNNAMED --
+    AutoRestartTime=04:30 AM
+    ExistingSessionDetectedAction=primary
+    ExitAfterSecondFactorAuthenticationTimeout=no
+    IbLoginId=***
+    ReloginAfterSecondFactorAuthenticationTimeout=yes
+    SecondFactorAuthenticationTimeout=180
+ibcsessionid = 7A8Ll5Sj
+2026-12-20 17:14:08:021 IBC: using default config dialog manager
+2026-12-20 17:14:08:166 IBC: Starting session: will exit if login dialog is not displayed within 60 seconds
+2026-12-20 17:14:10:148 IBC: Getting config dialog
+2026-12-20 17:14:10:148 IBC: Creating config dialog future
+2026-12-20 17:14:10:149 IBC: Getting config dialog
+2026-12-20 17:14:10:150 IBC: Waiting for config dialog future to complete
+2026-12-20 17:14:10:158 IBC: Getting config dialog
+2026-12-20 17:14:10:158 IBC: Waiting for config dialog future to complete
+2026-12-20 17:14:11:236 IBC: detected frame entitled: IBKR Gateway; event=Opened
+2026-12-20 17:14:11:238 IBC: Login dialog WINDOW_OPENED: LoginState is LOGGED_OUT
+2026-12-20 17:14:11:346 IBC: Login attempt: 1
+2026-12-20 17:14:11:934 IBC: detected frame entitled: IBKR Gateway; event=Opened
+2026-12-20 17:14:11:937 IBC: Invoking config dialog menu
+2026-12-20 17:14:12:058 IBC: detected frame entitled: Authenticating...; event=Opened
+2026-12-20 17:14:15:272 IBC: detected dialog entitled: Second Factor Authentication; event=Opened
+2026-12-20 17:14:15:272 IBC: Second Factor Authentication initiated
+IBC returned exit status 1
+Finding autorestart file
+autorestart file not found: full authentication will be required
+.>		on2fatimeout: 
+Java VM Options=-Xmx768m -XX:+UseG1GC -XX:MaxGCPauseMillis=200 -XX:ParallelGCThreads=20 -XX:ConcGCThreads=5 -XX:InitiatingHeapOccupancyPercent=70 -Dtwslaunch.autoupdate.serviceImpl=com.ib.tws.twslaunc
+Finding autorestart file
+autorestart file not found: full authentication will be required
+Renaming IB's TWS or Gateway start script to prevent restart without IBC
+"/home/ibgateway/Jts/ibgateway/10.50.1k/jre/bin/java" --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-exports=java.base/sun.util=ALL-UNNAMED --
+    AutoRestartTime=04:30 AM
+    ExistingSessionDetectedAction=primary
+    ExitAfterSecondFactorAuthenticationTimeout=no
+    IbLoginId=***
+    ReloginAfterSecondFactorAuthenticationTimeout=yes
+    SecondFactorAuthenticationTimeout=180
+ibcsessionid = 2y6B7OYx
+2026-12-20 17:15:53:604 IBC: using default config dialog manager
+2026-12-20 17:15:53:769 IBC: Starting session: will exit if login dialog is not displayed within 60 seconds
+2026-12-20 17:15:55:766 IBC: Getting config dialog
+2026-12-20 17:15:55:767 IBC: Creating config dialog future
+2026-12-20 17:15:55:770 IBC: Getting config dialog
+2026-12-20 17:15:55:771 IBC: Waiting for config dialog future to complete
+2026-12-20 17:15:55:772 IBC: Getting config dialog
+2026-12-20 17:15:55:773 IBC: Waiting for config dialog future to complete
+2026-12-20 17:15:56:744 IBC: detected frame entitled: IBKR Gateway; event=Opened
+2026-12-20 17:15:56:745 IBC: Login dialog WINDOW_OPENED: LoginState is LOGGED_OUT
+2026-12-20 17:15:56:882 IBC: Login attempt: 1
+2026-12-20 17:15:57:471 IBC: detected frame entitled: IBKR Gateway; event=Opened
+2026-12-20 17:15:57:473 IBC: Invoking config dialog menu
+2026-12-20 17:15:57:636 IBC: detected frame entitled: Authenticating...; event=Opened
+
+=== ARRANQUES DEL CONTENEDOR ===
+.> Starting IBC/IB gateway
+.> Starting IBC in live mode, with params:
+Starting IBC version  on 2026-12-20 at 17:14:07
+Starting Gateway with this command:
+2026-12-20 17:14:08:178 IBC: Starting Gateway
+.> Starting IBC/IB gateway
+.> Starting IBC in live mode, with params:
+Starting IBC version  on 2026-12-20 at 17:15:52
+Starting Gateway with this command:
+2026-12-20 17:15:53:786 IBC: Starting Gateway
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

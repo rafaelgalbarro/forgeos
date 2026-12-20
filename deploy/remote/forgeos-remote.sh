@@ -1008,6 +1008,10 @@ case "$ACTION" in
     docker logs --tail 3000 ib-gateway 2>&1 | grep -viE 'password|userid|socat' | grep -iE "second factor|2fa|authenticat|login|logged|session|existing|exit|restart|shutdown|error|failed|timeout|challenge|dialog|frame entitled: [A-Z]" | grep -vE "Lost focus|Deactivated|Activated|Focused" | cut -c1-200 | tail -60
     sec "ARRANQUES DEL CONTENEDOR"
     docker logs ib-gateway 2>&1 | grep -iE "Starting IBC|IBC version|ibcstart|Starting Gateway|Running GATEWAY" | cut -c1-160 | tail -10
+    sec "HISTORIAL DE CONEXIÓN DEL BROKER (pm2 ibkr-broker)"
+    pm2 logs ibkr-broker --lines 20000 --nostream 2>&1 | grep -iE "connected|disconnect|reconnect|login|2fa|1100|1101|1102|2110|logged" | grep -viE "password" | awk '{print substr($0,1,200)}' | tail -25
+    sec "VOLÚMENES DEL CONTENEDOR"
+    docker inspect ib-gateway --format '{{range .Mounts}}{{.Source}} -> {{.Destination}}{{println}}{{end}}'
     true
     ;;
   gateway-logs) do_gateway_logs ;;

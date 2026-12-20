@@ -33,6 +33,12 @@ ibcsessionid = 655HCUaB
 2026-12-20 17:27:23:318 IBC: detected frame entitled: Connecting to server...; event=Opened
 2026-12-20 17:29:27:676 IBC: detected dialog entitled: Second Factor Authentication; event=Opened
 2026-12-20 17:29:27:677 IBC: Second Factor Authentication initiated
+2026-12-20 17:41:50:728 IBC: detected dialog entitled: Second Factor Authentication; event=Closed
+2026-12-20 17:41:50:729 IBC: Duration since login: 868 seconds
+2026-12-20 17:41:50:729 IBC: Re-login after second factor authentication timeout in 5 second
+2026-12-20 17:41:55:815 IBC: Login attempt: 2
+2026-12-20 17:46:59:729 IBC: detected dialog entitled: Second Factor Authentication; event=Opened
+2026-12-20 17:46:59:729 IBC: Second Factor Authentication initiated
 
 === ARRANQUES DEL CONTENEDOR ===
 .> Starting IBC/IB gateway
@@ -42,31 +48,31 @@ Starting Gateway with this command:
 2026-12-20 17:27:18:179 IBC: Starting Gateway
 
 === HISTORIAL DE CONEXIÓN DEL BROKER (pm2 ibkr-broker) ===
-18|ibkr-br | 17:32:01 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 17:32:15 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 17:32:33 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 17:32:51 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 17:33:01 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 17:33:09 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 17:33:27 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 17:33:45 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 17:34:01 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 17:34:03 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 17:34:21 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 17:34:39 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 17:34:57 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 17:35:01 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 17:35:15 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 17:35:33 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 17:35:51 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 17:36:02 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 17:36:09 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | INFO:     127.0.0.1:41100 - "POST /api/ibkr/connect HTTP/1.1" 503 Service Unavailable
-18|ibkr-br | INFO:     127.0.0.1:52110 - "POST /api/ibkr/connect HTTP/1.1" 503 Service Unavailable
-18|ibkr-br | INFO:     127.0.0.1:41102 - "GET /api/ibkr/positions HTTP/1.1" 503 Service Unavailable
-18|ibkr-br | INFO:     127.0.0.1:41102 - "GET /api/ibkr/positions HTTP/1.1" 503 Service Unavailable
-18|ibkr-br | INFO:     127.0.0.1:52872 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
-18|ibkr-br | INFO:     127.0.0.1:48428 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | 17:37:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:38:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:39:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:40:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:41:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:42:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:43:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:44:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:45:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:46:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:47:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:48:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:49:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:50:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:51:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:52:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:53:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:54:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:55:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:56:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:57:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:58:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:59:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 18:00:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 18:01:01 [ibapi.client] WARNING Disconnected; resetting connection
 
 === VOLÚMENES DEL CONTENEDOR ===
 /root/ibc-full -> /home/ibgateway/ibc

@@ -1,0 +1,84 @@
+
+=== CONTENEDOR ===
+estado=running reinicios=0 inicio=2026-12-20T17:27:16.485760906Z salud= politica=always
+TRADING_MODE=live
+
+=== EVENTOS IBC (últimas 3000 líneas) ===
+.>		on2fatimeout: 
+Java VM Options=-Xmx768m -XX:+UseG1GC -XX:MaxGCPauseMillis=200 -XX:ParallelGCThreads=20 -XX:ConcGCThreads=5 -XX:InitiatingHeapOccupancyPercent=70 -Dtwslaunch.autoupdate.serviceImpl=com.ib.tws.twslaunc
+Finding autorestart file
+autorestart file not found: full authentication will be required
+Renaming IB's TWS or Gateway start script to prevent restart without IBC
+"/home/ibgateway/Jts/ibgateway/10.50.1k/jre/bin/java" --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-exports=java.base/sun.util=ALL-UNNAMED --
+    AutoRestartTime=04:30 AM
+    ExistingSessionDetectedAction=primary
+    ExitAfterSecondFactorAuthenticationTimeout=no
+    IbLoginId=***
+    ReloginAfterSecondFactorAuthenticationTimeout=yes
+    SecondFactorAuthenticationTimeout=180
+ibcsessionid = 655HCUaB
+2026-12-20 17:27:17:944 IBC: using default config dialog manager
+2026-12-20 17:27:18:169 IBC: Starting session: will exit if login dialog is not displayed within 60 seconds
+2026-12-20 17:27:20:532 IBC: Getting config dialog
+2026-12-20 17:27:20:533 IBC: Creating config dialog future
+2026-12-20 17:27:20:533 IBC: Getting config dialog
+2026-12-20 17:27:20:535 IBC: Getting config dialog
+2026-12-20 17:27:20:537 IBC: Waiting for config dialog future to complete
+2026-12-20 17:27:20:537 IBC: Waiting for config dialog future to complete
+2026-12-20 17:27:21:948 IBC: detected frame entitled: IBKR Gateway; event=Opened
+2026-12-20 17:27:21:950 IBC: Login dialog WINDOW_OPENED: LoginState is LOGGED_OUT
+2026-12-20 17:27:22:042 IBC: Login attempt: 1
+2026-12-20 17:27:22:731 IBC: detected frame entitled: IBKR Gateway; event=Opened
+2026-12-20 17:27:22:734 IBC: Invoking config dialog menu
+2026-12-20 17:27:23:318 IBC: detected frame entitled: Connecting to server...; event=Opened
+2026-12-20 17:29:27:676 IBC: detected dialog entitled: Second Factor Authentication; event=Opened
+2026-12-20 17:29:27:677 IBC: Second Factor Authentication initiated
+2026-12-20 17:41:50:728 IBC: detected dialog entitled: Second Factor Authentication; event=Closed
+2026-12-20 17:41:50:729 IBC: Duration since login: 868 seconds
+2026-12-20 17:41:50:729 IBC: Re-login after second factor authentication timeout in 5 second
+2026-12-20 17:41:55:815 IBC: Login attempt: 2
+2026-12-20 17:46:59:729 IBC: detected dialog entitled: Second Factor Authentication; event=Opened
+2026-12-20 17:46:59:729 IBC: Second Factor Authentication initiated
+
+=== ARRANQUES DEL CONTENEDOR ===
+.> Starting IBC/IB gateway
+.> Starting IBC in live mode, with params:
+Starting IBC version  on 2026-12-20 at 17:27:16
+Starting Gateway with this command:
+2026-12-20 17:27:18:179 IBC: Starting Gateway
+
+=== HISTORIAL DE CONEXIÓN DEL BROKER (pm2 ibkr-broker) ===
+18|ibkr-br | 17:37:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:38:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:39:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:40:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:41:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:42:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:43:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:44:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:45:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:46:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:47:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:48:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:49:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:50:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:51:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:52:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:53:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:54:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:55:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:56:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:57:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:58:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:59:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 18:00:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 18:01:01 [ibapi.client] WARNING Disconnected; resetting connection
+
+=== VOLÚMENES DEL CONTENEDOR ===
+/root/ibc-full -> /home/ibgateway/ibc
+/root/ib-tws-settings -> /home/ibgateway/tws_settings
+
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

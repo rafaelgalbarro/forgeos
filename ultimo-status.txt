@@ -1,34 +1,31 @@
 
 === GIT ===
-HEAD: a500779 OANDA: filtro de tendencia (EMA50 de marco superior) en las reglas de la lista de 40
-GitHub: a500779 OANDA: filtro de tendencia (EMA50 de marco superior) en las reglas de la lista de 40
+HEAD: 343129c walkforward-select fx: sin familias válidas, solo las ya en real que aguantan fuera de muestra
+GitHub: 343129c walkforward-select fx: sin familias válidas, solo las ya en real que aguantan fuera de muestra
 Commits del servidor que no están en GitHub:
 Commits de GitHub pendientes de desplegar:
 Cambios locales sin commit (sin .forgeos):
  M package-lock.json
 
 === PM2 ===
-forgeos-scanner              online   reinicios=63 uptime=4010m mem=90MB
-forgeos-alerts               online   reinicios=63 uptime=4010m mem=90MB
-forgeos-reports              online   reinicios=48 uptime=4010m mem=84MB
+forgeos-scanner              online   reinicios=65 uptime=4642m mem=89MB
+forgeos-alerts               online   reinicios=65 uptime=4642m mem=90MB
+forgeos-reports              online   reinicios=50 uptime=4642m mem=83MB
 forgeos-forex                stopped  reinicios=6 uptime=0m mem=0MB
-forgeos                      online   reinicios=637 uptime=4010m mem=79MB
-forgeos-watchdog             online   reinicios=1 uptime=161477m mem=1MB
-forgeos-scheduler            online   reinicios=131 uptime=4010m mem=103MB
-ibkr-broker                  online   reinicios=212 uptime=370m mem=119MB
-forgeos-crypto-engine        online   reinicios=223 uptime=4010m mem=84MB
+forgeos                      online   reinicios=641 uptime=4642m mem=78MB
+forgeos-watchdog             online   reinicios=1 uptime=166191m mem=1MB
+forgeos-scheduler            online   reinicios=135 uptime=4642m mem=108MB
+ibkr-broker                  online   reinicios=217 uptime=764m mem=102MB
+forgeos-crypto-engine        online   reinicios=226 uptime=4642m mem=83MB
 forgeos-crypto-backtest      stopped  reinicios=0 uptime=0m mem=0MB
-forgeos-eodhd-us-ws          online   reinicios=2473 uptime=4010m mem=83MB
-pm2-logrotate                online   reinicios=3 uptime=84876m mem=50MB
-forgeos-forex-bot            online   reinicios=77 uptime=4010m mem=83MB
-forgeos-mt5-bridge           online   reinicios=120 uptime=4010m mem=3MB
+forgeos-eodhd-us-ws          online   reinicios=2475 uptime=4642m mem=84MB
+pm2-logrotate                online   reinicios=3 uptime=89590m mem=49MB
+forgeos-forex-bot            online   reinicios=79 uptime=4642m mem=84MB
+forgeos-mt5-bridge           online   reinicios=120 uptime=4642m mem=3MB
 
 === BROKER IBKR ===
 conectado= False estado= DISCONNECTED cuentas= ['U24225949']
-tiempo de respuesta /status: 30 ms
-18|ibkr-br | Traceback (most recent call last):
-18|ibkr-br | Traceback (most recent call last):
-18|ibkr-br | Traceback (most recent call last):
+tiempo de respuesta /status: 34 ms
 
 === ÚLTIMAS PROPUESTAS IBKR ===
 2026-12-02T15:58:29 REJECTED  BUY  SOFI   qty=6.0 lmt=13.925 sl=13.6465 cuenta=U15513057 ibkr=Inactive motivo=202 Order Canceled - reason: [BRACKET_TP id=2635]
@@ -45,12 +42,12 @@ tiempo de respuesta /status: 30 ms
 2026-11-27T08:17:50 EXECUTED  BUY  SAN    qty=1.0 lmt=10.606 sl=10.39388 cuenta=U15513057 ibkr=Submitted motivo=
 
 === KRAKEN FUTURES ===
-2026-12-17 10:42:55 +00:00: [Kraken/Futures/REST] backfill 5/15/1h universe: ok=0 total=1 minBars 5m=0 15m=0 1h=0
-2026-12-17 10:43:04 +00:00: [Kraken/Futures] cycle margin=72.6817 symbols=16 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=6 orders=0 shadow=5 held=[PF_HYPEUSD:LIQUIDITY_SWEEP_15M_SHORT:stop_0.36%<0.6%]
-2026-12-17 10:43:04 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=6 orders=0 held=1 9331ms
-2026-12-17 10:43:55 +00:00: [Kraken/Futures/REST] backfill 5/15/1h universe: ok=0 total=1 minBars 5m=0 15m=0 1h=0
-2026-12-17 10:44:04 +00:00: [Kraken/Futures] cycle margin=72.6858 symbols=16 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=6 orders=0 shadow=5 held=[PF_HYPEUSD:LIQUIDITY_SWEEP_15M_SHORT:stop_0.36%<0.6%]
-2026-12-17 10:44:04 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=6 orders=0 held=1 9869ms
+2026-12-20 17:16:20 +00:00: [Kraken/Futures] cycle margin=72.3924 symbols=10 dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=1 orders=0 shadow=1
+2026-12-20 17:16:20 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=1 orders=0 held=0 4695ms
+2026-12-20 17:17:20 +00:00: [Kraken/Futures] cycle margin=72.3924 symbols=10 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 shadow=1
+2026-12-20 17:17:20 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 held=0 4781ms
+2026-12-20 17:18:21 +00:00: [Kraken/Futures] cycle margin=72.3924 symbols=10 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=2 orders=0 shadow=2
+2026-12-20 17:18:21 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=2 orders=0 held=0 5725ms
 
 === PANEL /investment ===
 web: live= True readOnly= False modo= LIVE

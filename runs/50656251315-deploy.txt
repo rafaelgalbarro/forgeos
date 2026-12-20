@@ -1,0 +1,47 @@
+
+=== COMPROBACIONES PREVIAS ===
+Desplegando 3f440d1 IB: no reiniciar el Gateway mientras espera la aprobación 2FA; acción gateway-persist para guardar la sesión entre reinicios
+
+=== COPIA DE ESTADO Y ACTUALIZACIÓN ===
+estado copiado en /root/forgeos-state-20261220-172331 (sin caché)
+Updating 343129c..3f440d1
+Fast-forward
+ deploy/remote/forgeos-remote.sh  | 37 +++++++++++++++++++++++++++++++++++++
+ services/ibkr-broker/app/main.py | 29 ++++++++++++++++++++++++++++-
+ 2 files changed, 65 insertions(+), 1 deletion(-)
+
+=== TESTS DEL BROKER ===
+...................                                                      [100%]
+19 passed in 0.47s
+
+=== BUILD ===
+procesos MT5 antes: terminal=2 puente=1 wine=5
+Mem:            7746        3006         926           5        4131        4739
+Swap:           4095         353        3742
+     0 MB COMMAND
+   791 MB node
+   395 MB java
+   392 MB next-server
+   199 MB node
+   193 MB node
+
+up to date in 1s
+   Generating static pages (153/204) 
+ ✓ Generating static pages (204/204)
+
+=== REINICIO ===
+reiniciados: forgeos forgeos-scheduler forgeos-crypto-engine ibkr-broker
+reiniciado: forgeos-forex-bot
+reiniciado: forgeos-eodhd-us-ws
+reiniciado: forgeos-alerts
+reiniciado: forgeos-scanner
+reiniciado: forgeos-reports
+reiniciado: forgeos-mt5-bridge
+forgeos online
+forgeos-scheduler online
+ibkr-broker online
+forgeos-crypto-engine online
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

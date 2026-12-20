@@ -1,0 +1,78 @@
+
+=== CONTENEDOR ===
+estado=running reinicios=0 inicio=2026-12-20T17:27:16.485760906Z salud= politica=always
+TRADING_MODE=live
+
+=== EVENTOS IBC (últimas 3000 líneas) ===
+.>		on2fatimeout: 
+Java VM Options=-Xmx768m -XX:+UseG1GC -XX:MaxGCPauseMillis=200 -XX:ParallelGCThreads=20 -XX:ConcGCThreads=5 -XX:InitiatingHeapOccupancyPercent=70 -Dtwslaunch.autoupdate.serviceImpl=com.ib.tws.twslaunc
+Finding autorestart file
+autorestart file not found: full authentication will be required
+Renaming IB's TWS or Gateway start script to prevent restart without IBC
+"/home/ibgateway/Jts/ibgateway/10.50.1k/jre/bin/java" --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-exports=java.base/sun.util=ALL-UNNAMED --
+    AutoRestartTime=04:30 AM
+    ExistingSessionDetectedAction=primary
+    ExitAfterSecondFactorAuthenticationTimeout=no
+    IbLoginId=***
+    ReloginAfterSecondFactorAuthenticationTimeout=yes
+    SecondFactorAuthenticationTimeout=180
+ibcsessionid = 655HCUaB
+2026-12-20 17:27:17:944 IBC: using default config dialog manager
+2026-12-20 17:27:18:169 IBC: Starting session: will exit if login dialog is not displayed within 60 seconds
+2026-12-20 17:27:20:532 IBC: Getting config dialog
+2026-12-20 17:27:20:533 IBC: Creating config dialog future
+2026-12-20 17:27:20:533 IBC: Getting config dialog
+2026-12-20 17:27:20:535 IBC: Getting config dialog
+2026-12-20 17:27:20:537 IBC: Waiting for config dialog future to complete
+2026-12-20 17:27:20:537 IBC: Waiting for config dialog future to complete
+2026-12-20 17:27:21:948 IBC: detected frame entitled: IBKR Gateway; event=Opened
+2026-12-20 17:27:21:950 IBC: Login dialog WINDOW_OPENED: LoginState is LOGGED_OUT
+2026-12-20 17:27:22:042 IBC: Login attempt: 1
+2026-12-20 17:27:22:731 IBC: detected frame entitled: IBKR Gateway; event=Opened
+2026-12-20 17:27:22:734 IBC: Invoking config dialog menu
+2026-12-20 17:27:23:318 IBC: detected frame entitled: Connecting to server...; event=Opened
+2026-12-20 17:29:27:676 IBC: detected dialog entitled: Second Factor Authentication; event=Opened
+2026-12-20 17:29:27:677 IBC: Second Factor Authentication initiated
+
+=== ARRANQUES DEL CONTENEDOR ===
+.> Starting IBC/IB gateway
+.> Starting IBC in live mode, with params:
+Starting IBC version  on 2026-12-20 at 17:27:16
+Starting Gateway with this command:
+2026-12-20 17:27:18:179 IBC: Starting Gateway
+
+=== HISTORIAL DE CONEXIÓN DEL BROKER (pm2 ibkr-broker) ===
+18|ibkr-br | 17:32:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:32:15 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:32:33 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:32:51 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:33:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:33:09 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:33:27 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:33:45 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:34:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:34:03 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:34:21 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:34:39 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:34:57 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:35:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:35:15 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:35:33 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:35:51 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:36:02 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 17:36:09 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | INFO:     127.0.0.1:41100 - "POST /api/ibkr/connect HTTP/1.1" 503 Service Unavailable
+18|ibkr-br | INFO:     127.0.0.1:52110 - "POST /api/ibkr/connect HTTP/1.1" 503 Service Unavailable
+18|ibkr-br | INFO:     127.0.0.1:41102 - "GET /api/ibkr/positions HTTP/1.1" 503 Service Unavailable
+18|ibkr-br | INFO:     127.0.0.1:41102 - "GET /api/ibkr/positions HTTP/1.1" 503 Service Unavailable
+18|ibkr-br | INFO:     127.0.0.1:52872 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:48428 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+
+=== VOLÚMENES DEL CONTENEDOR ===
+/root/ibc-full -> /home/ibgateway/ibc
+/root/ib-tws-settings -> /home/ibgateway/tws_settings
+
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

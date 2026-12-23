@@ -1,0 +1,13 @@
+
+=== IB: saldo antes (U15513057) ===
+{'AvailableFunds': '236.83', 'NetLiquidation': '351.00', 'TotalCashValue': '236.83'}
+
+=== IB: vender 200 EUR → USD (simulación=true) ===
+{"detail":"sin cotización EUR/USD válida: {'pairId': 'EURUSD', 'display': 'EUR/USD', 'symbol': 'EUR', 'currency': 'USD', 'secType': 'CASH', 'exchange': 'IDEALPRO', 'bid': None, 'ask': None, 'last': None, 'mid': None, 'spread': None, 'spreadPips': None, 'pipSize': 0.0001, 'recentErrors': [], 'mode': 'READ_ONLY'}"}
+
+=== IB: saldo después ===
+{'AvailableFunds': '236.83', 'NetLiquidation': '351.00', 'TotalCashValue': '236.83'}
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

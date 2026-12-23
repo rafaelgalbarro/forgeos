@@ -1,37 +1,36 @@
 
 === GIT ===
-HEAD: 41957e8 remote: gateway-restart y gateway-restart-log
-GitHub: b79110f gateway-restart: no repetir si acaba de arrancar
+HEAD: 38e953d OANDA: si el lote mínimo no cabe en el riesgo, la operación se anota en simulación
+GitHub: 38e953d OANDA: si el lote mínimo no cabe en el riesgo, la operación se anota en simulación
 Commits del servidor que no están en GitHub:
 Commits de GitHub pendientes de desplegar:
-b79110f gateway-restart: no repetir si acaba de arrancar
 Cambios locales sin commit (sin .forgeos):
  M package-lock.json
 
 === PM2 ===
-forgeos-scanner              online   reinicios=67 uptime=27m mem=78MB
-forgeos-alerts               online   reinicios=67 uptime=27m mem=78MB
-forgeos-reports              online   reinicios=52 uptime=27m mem=70MB
+forgeos-scanner              online   reinicios=68 uptime=7m mem=76MB
+forgeos-alerts               online   reinicios=68 uptime=7m mem=76MB
+forgeos-reports              online   reinicios=53 uptime=7m mem=69MB
 forgeos-forex                stopped  reinicios=6 uptime=0m mem=0MB
-forgeos                      online   reinicios=643 uptime=27m mem=78MB
-forgeos-watchdog             online   reinicios=1 uptime=170085m mem=1MB
-forgeos-scheduler            online   reinicios=137 uptime=27m mem=88MB
-ibkr-broker                  online   reinicios=222 uptime=27m mem=115MB
-forgeos-crypto-engine        online   reinicios=228 uptime=27m mem=74MB
+forgeos                      online   reinicios=645 uptime=6m mem=79MB
+forgeos-watchdog             online   reinicios=1 uptime=170152m mem=1MB
+forgeos-scheduler            online   reinicios=139 uptime=6m mem=91MB
+ibkr-broker                  online   reinicios=223 uptime=7m mem=86MB
+forgeos-crypto-engine        online   reinicios=232 uptime=4m mem=70MB
 forgeos-crypto-backtest      stopped  reinicios=0 uptime=0m mem=0MB
-forgeos-eodhd-us-ws          online   reinicios=2477 uptime=27m mem=73MB
-pm2-logrotate                online   reinicios=3 uptime=93485m mem=49MB
-forgeos-forex-bot            online   reinicios=81 uptime=27m mem=73MB
-forgeos-mt5-bridge           online   reinicios=121 uptime=22m mem=3MB
+forgeos-eodhd-us-ws          online   reinicios=2478 uptime=7m mem=71MB
+pm2-logrotate                online   reinicios=3 uptime=93551m mem=47MB
+forgeos-forex-bot            online   reinicios=82 uptime=7m mem=71MB
+forgeos-mt5-bridge           online   reinicios=121 uptime=7m mem=3MB
 
 === BROKER IBKR ===
 conectado= True estado= CONNECTED cuentas= ['U15513057', 'U24225949']
-  error 2100 API client has been unsubscribed from account data.
-  error 2100 API client has been unsubscribed from account data.
-  error 2100 API client has been unsubscribed from account data.
-  error 2100 API client has been unsubscribed from account data.
-  error 2100 API client has been unsubscribed from account data.
-tiempo de respuesta /status: 25 ms
+  error 2188 Up-to-the-second historical data requires additional subscription for the API.
+  error 2188 Up-to-the-second historical data requires additional subscription for the API.
+  error 2188 Up-to-the-second historical data requires additional subscription for the API.
+  error 2108 Market data farm connection is inactive but should be available upon demand.usfarm
+  error 2108 Market data farm connection is inactive but should be available upon demand.usfarm
+tiempo de respuesta /status: 42 ms
 
 === ÚLTIMAS PROPUESTAS IBKR ===
 2026-12-02T15:58:29 REJECTED  BUY  SOFI   qty=6.0 lmt=13.925 sl=13.6465 cuenta=U15513057 ibkr=Inactive motivo=202 Order Canceled - reason: [BRACKET_TP id=2635]
@@ -48,12 +47,12 @@ tiempo de respuesta /status: 25 ms
 2026-11-27T08:17:50 EXECUTED  BUY  SAN    qty=1.0 lmt=10.606 sl=10.39388 cuenta=U15513057 ibkr=Submitted motivo=
 
 === KRAKEN FUTURES ===
-2026-12-23 10:10:51 +00:00: [Kraken/Futures] cycle margin=72.5178 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=7 orders=0 shadow=6 held=[PF_NEARUSD:TREND_PULLBACK_1H_SHORT:rodaje_21_30 | PF_ADAUSD:TREND_PULLBACK_1H_SHORT:rodaje_21_30 | PF_UNIUSD:TREND_PULLBACK_1H_SHORT:rodaje_21_30 | PF_LINKUSD:TREND_PULLBACK_1H_SHORT:rodaje_21_30 | PF_ETHUSD:RS_VS_BTC_1H_SHORT:stop_0.59%<0.6%]
-2026-12-23 10:10:52 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=7 orders=0 held=5 9081ms
-2026-12-23 10:11:51 +00:00: [Kraken/Futures] cycle margin=72.5198 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=6 orders=0 shadow=5 held=[PF_NEARUSD:TREND_PULLBACK_1H_SHORT:rodaje_21_30 | PF_UNIUSD:TREND_PULLBACK_1H_SHORT:rodaje_21_30 | PF_LINKUSD:TREND_PULLBACK_1H_SHORT:rodaje_21_30 | PF_ETHUSD:RS_VS_BTC_1H_SHORT:stop_0.46%<0.6%]
-2026-12-23 10:11:52 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=6 orders=0 held=4 9161ms
-2026-12-23 10:12:51 +00:00: [Kraken/Futures] cycle margin=72.5205 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=6 orders=0 shadow=6 held=[PF_NEARUSD:TREND_PULLBACK_1H_SHORT:rodaje_21_30 | PF_UNIUSD:TREND_PULLBACK_1H_SHORT:rodaje_21_30 | PF_LTCUSD:TREND_PULLBACK_1H_SHORT:rodaje_21_30 | PF_LINKUSD:TREND_PULLBACK_1H_SHORT:rodaje_21_30]
-2026-12-23 10:12:52 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=6 orders=0 held=4 8896ms
+2026-12-23 11:17:11 +00:00: [Kraken/Futures] cycle margin=72.4954 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=3 orders=0 shadow=3
+2026-12-23 11:17:12 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=3 orders=0 held=0 8338ms
+2026-12-23 11:18:11 +00:00: [Kraken/Futures] cycle margin=72.4981 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=3 orders=0 shadow=3
+2026-12-23 11:18:12 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=3 orders=0 held=0 8341ms
+2026-12-23 11:19:10 +00:00: [Kraken/Futures] cycle margin=72.4954 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=3 orders=0 shadow=3
+2026-12-23 11:19:11 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=3 orders=0 held=0 7256ms
 
 === PANEL /investment ===
 web: live= True readOnly= False modo= LIVE
@@ -74,9 +73,9 @@ IBKR_READ_ONLY en .env.local: false
 11|forgeos | [Premarket] MPC price-source=discarded — MPC: sin cotización WS
 11|forgeos | [Premarket] PSX price-source=discarded — PSX: sin cotización WS
 11|forgeos | [Premarket] VLO price-source=discarded — VLO: sin cotización WS
-11|forgeos | [Premarket] HOOD price-source=EODHD-WS-realtime $76.60 bid=76.51 ask=76.69
-11|forgeos | [Premarket] MRK price-source=EODHD-WS-realtime $137.05 bid=136.10 ask=138.00
-11|forgeos | [Premarket] ABBV price-source=EODHD-WS-realtime $289.82 bid=288.50 ask=291.15
+11|forgeos | [Premarket] ABBV price-source=EODHD-WS-realtime $288.93 bid=288.50 ask=289.35
+11|forgeos | [Premarket] JNJ price-source=EODHD-WS-realtime $255.43 bid=255.25 ask=255.60
+11|forgeos | [Premarket] LLY price-source=EODHD-WS-realtime $1327.51 bid=1325.07 ask=1329.95
 --- preparación ---
 líneas clave: 7
 256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)

@@ -1036,13 +1036,16 @@ case "$ACTION" in
     # Read-only: launcher.log around a daily restart (ARG = YYYYMMDD), no credentials
     f="/root/ib-tws-settings/launcher.${ARG:-20261221}.log"; [ -f "$f" ] || f=/root/ib-tws-settings/launcher.log
     sec "LAUNCHER $f 04:29:55–04:32"
+    grep -a "DISCONNECT_AUTHORIZATION_FAILED" "$f" | grep -aoE "reason=[A-Z_]+|systemMessage=[^]]{0,300}|cause=[^,]{0,120}" | sort | uniq -c | head
     grep -aE "04:(29:5|3[01])" "$f" | grep -avE "GSTAT|Gstat" | grep -aviE "password|userid|username|user=|token" | grep -aE "WARN|ERROR|ialog|ogin|uth|onnect|essage|xpir|ompet|utorestart|oft" | cut -c1-230 | head -70
     true
     ;;
   gateway-restart)
     # Cold restart: IB sends ONE phone approval. Waits up to 8 min without restarting again.
     sec "IB GATEWAY: reinicio (aprobar el aviso en el móvil)"
-    docker restart ib-gateway >/dev/null && echo "reiniciado $(date -u +%H:%M:%S) UTC"
+    up=$(( $(date +%s) - $(date -d "$(docker inspect ib-gateway --format '{{.State.StartedAt}}')" +%s) ))
+    if [ "$up" -lt 600 ]; then echo "ya se reinició hace $up s: no se repite"
+    else docker restart ib-gateway >/dev/null && echo "reiniciado $(date -u +%H:%M:%S) UTC"; fi
     ok=""
     for i in $(seq 1 48); do
       sleep 10

@@ -1,0 +1,88 @@
+
+=== TRAZA MRK en forgeos (últimas 6000 líneas) ===
+11|forgeos | [Signal] MRK: EXECUTED conf=65%
+11|forgeos | [Telegram] sendMessage intento chatId=1156860156 chars=144 buttons=0 «[IB] ✅ [EJECUTADO] 🇺🇸 USA BUY MRK × 1 @ $137.96 📊 Confianza: 65% | »
+11|forgeos | [PositionMonitor] MRK qty=0 en IBKR — eliminada del registro
+11|forgeos | [AutoExecute] MRK → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] MRK price-source=ws $137.75 (EODHD-WS)
+11|forgeos | [AutoExecute] MRK → precio: $137.75 (EODHD-WS)
+11|forgeos | [ProStrategy] MRK: US_LISTED 09:51 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROSS
+11|forgeos | [History] MRK: EODHD directo (191 barras)
+11|forgeos | [Signal] MRK BUY agents=MOMENTUM conf=65%
+11|forgeos | [Capital] MRK USD → U15513057 cashUSD=$106.02
+11|forgeos | [Telegram] filtrado (solo operaciones): «💡 OPORTUNIDAD 🇺🇸 MRK BUY 65% @ $137.75 — sin capital (cuenta U15513057 cuenta»
+11|forgeos | [Signal] MRK: SIGNAL_NO_CAPITAL conf=65% price=$137.75 cuenta U15513057 cuenta U15513057 | USD $106.02 + 0% de EUR €5.49 @1.08 → utilizable $106.02
+11|forgeos | [AutoExecute] MRK → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] MRK price-source=ws $137.60 (EODHD-WS)
+11|forgeos | [AutoExecute] MRK → precio: $137.60 (EODHD-WS)
+11|forgeos | [ProStrategy] MRK: US_LISTED 09:55 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROSS
+11|forgeos | [History] MRK: EODHD directo (191 barras)
+11|forgeos | [Signal] MRK BUY agents=MOMENTUM conf=65%
+11|forgeos | [Capital] MRK USD → U15513057 cashUSD=$106.02
+11|forgeos | [Signal] MRK: SIGNAL_NO_CAPITAL conf=65% price=$137.60 cuenta U15513057 cuenta U15513057 | USD $106.02 + 0% de EUR €5.49 @1.08 → utilizable $106.02
+11|forgeos | [AutoExecute] MRK → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] MRK price-source=ws $137.67 (EODHD-WS)
+11|forgeos | [AutoExecute] MRK → precio: $137.67 (EODHD-WS)
+11|forgeos | [ProStrategy] MRK: US_LISTED 09:58 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROSS
+11|forgeos | [History] MRK: EODHD directo (191 barras)
+11|forgeos | [Signal] MRK BUY agents=MOMENTUM conf=65%
+11|forgeos | [Capital] MRK USD → U15513057 cashUSD=$106.02
+11|forgeos | [Signal] MRK: SIGNAL_NO_CAPITAL conf=65% price=$137.67 cuenta U15513057 cuenta U15513057 | USD $106.02 + 0% de EUR €5.49 @1.08 → utilizable $106.02
+11|forgeos | [AutoExecute] MRK → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] MRK price-source=ws $137.32 (EODHD-WS)
+11|forgeos | [AutoExecute] MRK → precio: $137.32 (EODHD-WS)
+11|forgeos | [ProStrategy] MRK: US_LISTED 10:02 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROSS
+11|forgeos | [History] MRK: EODHD directo (191 barras)
+11|forgeos | [Signal] MRK BUY agents=MOMENTUM conf=65%
+11|forgeos | [Capital] MRK USD → U15513057 cashUSD=$106.02
+11|forgeos | [Signal] MRK: SIGNAL_NO_CAPITAL conf=65% price=$137.32 cuenta U15513057 cuenta U15513057 | USD $106.02 + 0% de EUR €5.49 @1.08 → utilizable $106.02
+11|forgeos | [AutoExecute] MRK → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] MRK price-source=ws $137.33 (EODHD-WS)
+11|forgeos | [AutoExecute] MRK → precio: $137.33 (EODHD-WS)
+11|forgeos | [ProStrategy] MRK: US_LISTED 10:06 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROSS
+11|forgeos | [History] MRK: EODHD directo (191 barras)
+11|forgeos | [Signal] MRK BUY agents=MOMENTUM conf=65%
+11|forgeos | [Capital] MRK USD → U15513057 cashUSD=$106.02
+11|forgeos | [Signal] MRK: SIGNAL_NO_CAPITAL conf=65% price=$137.33 cuenta U15513057 cuenta U15513057 | USD $106.02 + 0% de EUR €5.49 @1.08 → utilizable $106.02
+11|forgeos | [AutoExecute] MRK → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] MRK price-source=ws $137.55 (EODHD-WS)
+11|forgeos | [AutoExecute] MRK → precio: $137.55 (EODHD-WS)
+11|forgeos | [ProStrategy] MRK: US_LISTED 10:10 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROSS
+11|forgeos | [History] MRK: EODHD directo (191 barras)
+11|forgeos | [Signal] MRK BUY agents=MOMENTUM conf=65%
+11|forgeos | [Capital] MRK USD → U15513057 cashUSD=$106.02
+11|forgeos | [Signal] MRK: SIGNAL_NO_CAPITAL conf=65% price=$137.55 cuenta U15513057 cuenta U15513057 | USD $106.02 + 0% de EUR €5.49 @1.08 → utilizable $106.02
+11|forgeos | [AutoExecute] MRK → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] MRK price-source=ws $137.45 (EODHD-WS)
+11|forgeos | [AutoExecute] MRK → precio: $137.45 (EODHD-WS)
+11|forgeos | [ProStrategy] MRK: US_LISTED 10:14 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROSS
+11|forgeos | [History] MRK: EODHD directo (191 barras)
+11|forgeos | [Signal] MRK BUY agents=MOMENTUM conf=65%
+11|forgeos | [Capital] MRK USD → U15513057 cashUSD=$106.02
+11|forgeos | [Signal] MRK: SIGNAL_NO_CAPITAL conf=65% price=$137.45 cuenta U15513057 cuenta U15513057 | USD $106.02 + 0% de EUR €5.49 @1.08 → utilizable $106.02
+
+=== TRAZA MRK en broker ===
+18|ibkr-br | INFO:     127.0.0.1:40342 - "GET /api/ibkr/market-data?symbol=MRK&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:40302 - "GET /api/ibkr/price/MRK?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:44510 - "GET /api/ibkr/market-data?symbol=MRK&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:44506 - "GET /api/ibkr/price/MRK?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:44546 - "GET /api/ibkr/historical?symbol=MRK&duration=5%20D&barSize=5%20mins&bar=5%20mins&exchange=SMART&currency=USD&secType=STK&useRTH=0 HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:44546 - "GET /api/ibkr/market-data?symbol=MRK&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:44560 - "GET /api/ibkr/price/MRK?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:42670 - "GET /api/ibkr/market-data?symbol=MRK&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:42692 - "GET /api/ibkr/price/MRK?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:60144 - "GET /api/ibkr/market-data?symbol=MRK&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:60186 - "GET /api/ibkr/price/MRK?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:45660 - "GET /api/ibkr/market-data?symbol=MRK&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:37006 - "GET /api/ibkr/price/MRK?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:45672 - "GET /api/ibkr/historical?symbol=MRK&duration=5%20D&barSize=5%20mins&bar=5%20mins&exchange=SMART&currency=USD&secType=STK&useRTH=0 HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:56842 - "GET /api/ibkr/market-data?symbol=MRK&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:56792 - "GET /api/ibkr/price/MRK?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:57956 - "GET /api/ibkr/market-data?symbol=MRK&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:57996 - "GET /api/ibkr/price/MRK?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:46670 - "GET /api/ibkr/market-data?symbol=MRK&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:46652 - "GET /api/ibkr/price/MRK?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

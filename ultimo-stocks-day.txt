@@ -7,40 +7,40 @@
 -rw-r--r-- 1 root root   992251 Dec 23 00:00 forgeos-out__2026-12-23_00-00-00.log
 desde: 2026-12-21T06:00:00  hasta: 
 --- ciclos de acciones con universo > 0:
-40
+45
 --- tickers evaluados (ProStrategy ... evaluadas):
-683
+753
 --- señales BUY/SELL:
-     21 COIN BUY 65%
-     20 SIE BUY 65%
-     20 SAN BUY 65%
-     20 MC BUY 65%
-     20 INGA BUY 65%
-     20 IAG BUY 65%
-     20 HOOD BUY 70%
-     20 FER BUY 65%
-     20 BNP BUY 65%
-     20 BBVA BUY 65%
-     20 BAS BUY 65%
-     20 AMS BUY 65%
-     20 AENA BUY 65%
-     19 SAP BUY 65%
-     17 GOOGL BUY 65%
-     13 ADBE BUY 65%
-     12 NOW BUY 65%
-     10 NVDA BUY 65%
-      9 ADYEN BUY 65%
+     23 SIE BUY 65%
+     23 SAN BUY 65%
+     23 MC BUY 65%
+     23 INGA BUY 65%
+     23 IAG BUY 65%
+     23 FER BUY 65%
+     23 COIN BUY 65%
+     23 BNP BUY 65%
+     23 BBVA BUY 65%
+     23 BAS BUY 65%
+     23 AMS BUY 65%
+     23 AENA BUY 65%
+     22 HOOD BUY 70%
+     20 SAP BUY 65%
+     19 GOOGL BUY 65%
+     15 ADBE BUY 65%
+     13 NOW BUY 65%
+     12 ADYEN BUY 65%
+     11 NVDA BUY 65%
+      7 PHIA BUY 65%
+      6 BAC BUY 70%
       6 ABBV BUY 65%
       5 SMCI BUY 65%
-      5 PHIA BUY 65%
+      5 IBE BUY 65%
       4 LLY BUY 65%
-      4 BAC BUY 70%
-      3 IBE BUY 65%
+      3 JNJ BUY 65%
       3 BLK BUY 70%
+      2 V BUY 70%
+      2 UNH BUY 65%
       2 MRK BUY 65%
-      2 JNJ BUY 65%
-      2 AIR BUY 65%
-      1 WFC BUY 70%
 --- qué pasó con ellas:
     669 [AutoExecute] USDJPY → skip: precio EODHD forex no disponible
     669 [AutoExecute] USDCHF → skip: precio EODHD forex no disponible
@@ -48,54 +48,55 @@ desde: 2026-12-21T06:00:00  hasta:
     669 [AutoExecute] GBPUSD → skip: precio EODHD forex no disponible
     669 [AutoExecute] EURUSD → skip: precio EODHD forex no disponible
     669 [AutoExecute] AUDUSD → skip: precio EODHD forex no disponible
+     22 [Signal] AENA: BUY status=REJECTED_RISK conf=65% reason=posición duplicada en AENA
+     22   ❌ RECHAZADO: posición duplicada en AENA
      21   ❌ RECHAZADO: capital insuficiente — cuenta U15513057 precio €X > presupuesto €X (utilizable≈€X)
-     20 [Signal] AENA: BUY status=REJECTED_RISK conf=65% reason=posición duplicada en AENA
-     20   ❌ RECHAZADO: posición duplicada en AENA
      13   ❌ RECHAZADO: capital insuficiente — precio $X > presupuesto $X (utilizable≈$X)
+      7 [AutoExecute] BBVA → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 87.12 EUR; haría falta ≥ 400 EUR)
       5 [AutoExecute] BBVA → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 87.16 EUR; haría falta ≥ 400 EUR)
-      5 [AutoExecute] BBVA → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 87.12 EUR; haría falta ≥ 400 EUR)
       4 [AutoExecute] SAN → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 85.57 EUR; haría falta ≥ 400 EUR)
       4 [AutoExecute] SAN → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 85.55 EUR; haría falta ≥ 400 EUR)
       4 [AutoExecute] PHIA → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 81.24 EUR; haría falta ≥ 580 EUR)
+      4 [AutoExecute] INGA → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 82.11 EUR; haría falta ≥ 400 EUR)
       4 [AutoExecute] IAG → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 94.15 EUR; haría falta ≥ 400 EUR)
       4 [AutoExecute] IAG → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 94.01 EUR; haría falta ≥ 400 EUR)
       4 [AutoExecute] FER → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 57.78 EUR; haría falta ≥ 400 EUR)
+      4 [AutoExecute] BNP → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 95.63 EUR; haría falta ≥ 400 EUR)
       4 [AutoExecute] BBVA → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 87.08 EUR; haría falta ≥ 400 EUR)
       4 [AutoExecute] BAS → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 50.55 EUR; haría falta ≥ 400 EUR)
       4 [AutoExecute] AMS → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 63.06 EUR; haría falta ≥ 400 EUR)
       3 [AutoExecute] SAN → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 85.60 EUR; haría falta ≥ 400 EUR)
       3 [AutoExecute] PHIA → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 81.27 EUR; haría falta ≥ 400 EUR)
+      3 [AutoExecute] PHIA → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 81.21 EUR; haría falta ≥ 573 EUR)
       3 [AutoExecute] PHIA → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 81.12 EUR; haría falta ≥ 553 EUR)
+      3 [AutoExecute] ITX → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 59.60 EUR; haría falta ≥ 1032 EUR)
+      3 [AutoExecute] ITX → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 59.58 EUR; haría falta ≥ 1012 EUR)
       3 [AutoExecute] INGA → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 82.16 EUR; haría falta ≥ 400 EUR)
-      3 [AutoExecute] INGA → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 82.11 EUR; haría falta ≥ 400 EUR)
       3 [AutoExecute] INGA → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 82.08 EUR; haría falta ≥ 400 EUR)
+      3 [AutoExecute] IBE → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 71.52 EUR; haría falta ≥ 400 EUR)
       3 [AutoExecute] IAG → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 93.98 EUR; haría falta ≥ 400 EUR)
       3 [AutoExecute] FER → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 57.88 EUR; haría falta ≥ 400 EUR)
       3 [AutoExecute] FER → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 57.80 EUR; haría falta ≥ 400 EUR)
-      3 [AutoExecute] BNP → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 95.63 EUR; haría falta ≥ 400 EUR)
       3 [AutoExecute] BNP → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 95.55 EUR; haría falta ≥ 400 EUR)
       3 [AutoExecute] BBVA → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 87.20 EUR; haría falta ≥ 400 EUR)
+      3 [AutoExecute] BAS → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 50.62 EUR; haría falta ≥ 400 EUR)
       3 [AutoExecute] AMS → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 63.16 EUR; haría falta ≥ 400 EUR)
       2 [AutoExecute] SAN → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 85.66 EUR; haría falta ≥ 400 EUR)
-      2 [AutoExecute] SAN → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 85.62 EUR; haría falta ≥ 400 EUR)
-      2 [AutoExecute] PHIA → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 81.21 EUR; haría falta ≥ 573 EUR)
-      2 [AutoExecute] PHIA → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 81.18 EUR; haría falta ≥ 566 EUR)
-      2 [AutoExecute] NVDA → skip (timeout IBKR)
-      2 [AutoExecute] ITX → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 59.60 EUR; haría falta ≥ 1032 EUR)
 --- estrategias que más rechazan (motivo HOLD):
-    476 ninguna señal (USA_PREMARKET)
-    207 ninguna señal (EUROPE)
-    185 skip (coste)
+    516 ninguna señal (USA_PREMARKET)
+    237 ninguna señal (EUROPE)
+    207 skip (coste)
      13 skip (timeout IBKR)
       4 skip (ya subió 6.9% > 5%)
       3 skip (ya subió 7.1% > 5%)
       3 skip (ya subió 7.0% > 5%)
       3 skip (ya subió 6.8% > 5%)
+      2 skip (ya subió 7.4% > 5%)
       2 skip (ya subió 7.3% > 5%)
       2 skip (ya subió 6.7% > 5%)
+      1 skip (ya subió 7.8% > 5%)
       1 skip (ya subió 7.6% > 5%)
       1 skip (ya subió 7.5% > 5%)
-      1 skip (ya subió 7.4% > 5%)
       1 skip (ya subió 7.2% > 5%)
 --- preparación ---
 líneas clave: 7

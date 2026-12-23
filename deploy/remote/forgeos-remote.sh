@@ -1043,6 +1043,11 @@ case "$ACTION" in
     docker logs ib-gateway 2>&1 | grep -iE "Starting IBC|IBC version|ibcstart|Starting Gateway|Running GATEWAY" | cut -c1-160 | tail -10
     sec "HISTORIAL DE CONEXIÓN DEL BROKER (pm2 ibkr-broker)"
     pm2 logs ibkr-broker --lines 20000 --nostream 2>&1 | grep -iE "connected|disconnect|reconnect|login|2fa|1100|1101|1102|2110|logged" | grep -viE "password" | awk '{print substr($0,1,200)}' | tail -25
+    sec "LAUNCHER.LOG tras el último reinicio diario (sin credenciales)"
+    ls -la --time-style=+%F_%H:%M /root/ib-tws-settings | cut -c1-150 | head -20
+    grep -aiE "error|fail|dialog|expired|autorestart|authenticat|login|disconnect|reject|soft token|message" /root/ib-tws-settings/launcher.log 2>/dev/null | grep -aviE "password|userid|username|token=" | tail -40 | cut -c1-230
+    sec "VENTANAS ABIERTAS AHORA"
+    docker exec ib-gateway sh -c 'for d in 1 0 99; do DISPLAY=:$d xwininfo -root -tree 2>/dev/null | grep -E "\"" | head -15; done' 2>&1 | cut -c1-160
     sec "VOLÚMENES DEL CONTENEDOR"
     docker inspect ib-gateway --format '{{range .Mounts}}{{.Source}} -> {{.Destination}}{{println}}{{end}}'
     true

@@ -1,36 +1,31 @@
 
 === COMPROBACIONES PREVIAS ===
-Desplegando 0939100 IB: leer el efectivo por divisa y comprar EEUU solo con dolares reales
+Desplegando a9b442b IB: diagnostico del efectivo por divisa
 
 === COPIA DE ESTADO Y ACTUALIZACIÓN ===
-estado copiado en /root/forgeos-state-20261223-122837 (sin caché)
-Updating fefdae7..0939100
+estado copiado en /root/forgeos-state-20261223-123532 (sin caché)
+Updating 0939100..a9b442b
 Fast-forward
- deploy/remote/forgeos-remote.sh                    |  2 +-
- lib/trading/__tests__/ibkr-stock-costs.test.ts     | 12 +++++++++++-
- .../__tests__/stock-account-capital.test.ts        | 14 ++++++++++++++
- lib/trading/agents.ts                              |  4 ++--
- lib/trading/costs/ibkr-stock-costs.ts              | 22 ++++++++++++++++++++++
- lib/trading/stock-account-capital.ts               | 16 +++++++++++++---
- services/ibkr-broker/app/main.py                   | 15 +++++++++++++++
- src/core/trading/trading-engine.ts                 | 17 ++++++++++++++++-
- 8 files changed, 94 insertions(+), 8 deletions(-)
+ deploy/remote/forgeos-remote.sh  |  1 +
+ lib/trading/ibkr-data.ts         |  3 ++-
+ services/ibkr-broker/app/main.py | 14 +++++++++++++-
+ 3 files changed, 16 insertions(+), 2 deletions(-)
 script remoto actualizado
 
 === TESTS DEL BROKER ===
 ......................                                                   [100%]
-22 passed in 0.62s
+22 passed in 0.56s
 
 === BUILD ===
 procesos MT5 antes: terminal=2 puente=1 wine=5
-Mem:            7746        2992         584          19        4497        4753
-Swap:           4095         751        3344
+Mem:            7746        2968         677          24        4433        4777
+Swap:           4095         747        3348
      0 MB COMMAND
-   702 MB java
-   636 MB node
-   367 MB next-server
-   153 MB chromium
-   143 MB chromium
+   703 MB java
+   642 MB node
+   329 MB next-server
+   154 MB chromium
+   140 MB chromium
 
 up to date in 1s
    Generating static pages (153/204) 

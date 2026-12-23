@@ -1,0 +1,88 @@
+
+=== TRAZA QCOM en forgeos (últimas 6000 líneas) ===
+11|forgeos | [AutoExecute] QCOM → precio obtenido: $163.5900
+11|forgeos | [AutoExecute] QCOM → creando propuesta ibkr-broker (BUY qty=1 LMT=$163.58999999999997 ccy=USD primary=— account=U15513057)…
+11|forgeos | [AutoExecute] QCOM → propuesta creada: id=610874d5-e00a-4420-8446-784c1e58909a
+11|forgeos | [AutoExecute] QCOM → aprobando propuesta…
+11|forgeos | [AutoExecute] QCOM → propuesta aprobada: token=7b2265787022…
+11|forgeos | [AutoExecute] QCOM → ejecutando orden IBKR…
+11|forgeos | [AutoExecute] QCOM → EJECUTADO ibkrId=2590 status=Submitted ✅
+11|forgeos | [AutoExecute] QCOM → orden enviada ibkrId=2590 proposal=610874d5-e00a-4420-8446-784c1e58909a
+11|forgeos |   ticker: 'QCOM',
+11|forgeos | [FillConfirm] QCOM BUY ibkrId=2590 — espera 30s…
+11|forgeos | [Signal] QCOM: BUY status=ERROR conf=65% reason=IBKR no Filled: rejected/ABSENT_NO_POSITION
+11|forgeos | [AutoExecute] QCOM → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] QCOM price-source=ws $163.92 (EODHD-WS)
+11|forgeos | [AutoExecute] QCOM → precio: $163.92 (EODHD-WS)
+11|forgeos | [ProStrategy] QCOM: US_LISTED 09:50 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROS
+11|forgeos | [History] QCOM: EODHD directo (191 barras)
+11|forgeos | [Signal] QCOM BUY agents=MOMENTUM+TECHNICAL conf=65%
+11|forgeos | [Capital] QCOM USD → U15513057 cashUSD=$106.02
+11|forgeos | [Telegram] filtrado (solo operaciones): «💡 OPORTUNIDAD 🇺🇸 QCOM BUY 65% @ $163.92 — sin capital (cuenta U15513057 cuent»
+11|forgeos | [Signal] QCOM: SIGNAL_NO_CAPITAL conf=65% price=$163.92 cuenta U15513057 cuenta U15513057 | USD $106.02 + 0% de EUR €5.49 @1.08 → utilizable $106.02
+11|forgeos | [AutoExecute] QCOM → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] QCOM price-source=ws $162.65 (EODHD-WS)
+11|forgeos | [AutoExecute] QCOM → precio: $162.65 (EODHD-WS)
+11|forgeos | [ProStrategy] QCOM: US_LISTED 09:54 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROS
+11|forgeos | [History] QCOM: EODHD directo (191 barras)
+11|forgeos | [Signal] QCOM BUY agents=MOMENTUM+TECHNICAL conf=65%
+11|forgeos | [Capital] QCOM USD → U15513057 cashUSD=$106.02
+11|forgeos | [Signal] QCOM: SIGNAL_NO_CAPITAL conf=65% price=$162.65 cuenta U15513057 cuenta U15513057 | USD $106.02 + 0% de EUR €5.49 @1.08 → utilizable $106.02
+11|forgeos | [AutoExecute] QCOM → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] QCOM price-source=ws $162.75 (EODHD-WS)
+11|forgeos | [AutoExecute] QCOM → precio: $162.75 (EODHD-WS)
+11|forgeos | [ProStrategy] QCOM: US_LISTED 09:58 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROS
+11|forgeos | [History] QCOM: EODHD directo (191 barras)
+11|forgeos | [Signal] QCOM BUY agents=MOMENTUM+TECHNICAL conf=65%
+11|forgeos | [Capital] QCOM USD → U15513057 cashUSD=$106.02
+11|forgeos | [Signal] QCOM: SIGNAL_NO_CAPITAL conf=65% price=$162.75 cuenta U15513057 cuenta U15513057 | USD $106.02 + 0% de EUR €5.49 @1.08 → utilizable $106.02
+11|forgeos | [AutoExecute] QCOM → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] QCOM price-source=ws $163.91 (EODHD-WS)
+11|forgeos | [AutoExecute] QCOM → precio: $163.91 (EODHD-WS)
+11|forgeos | [ProStrategy] QCOM: US_LISTED 10:02 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROS
+11|forgeos | [History] QCOM: EODHD directo (191 barras)
+11|forgeos | [Signal] QCOM BUY agents=MOMENTUM+TECHNICAL conf=65%
+11|forgeos | [Capital] QCOM USD → U15513057 cashUSD=$106.02
+11|forgeos | [Signal] QCOM: SIGNAL_NO_CAPITAL conf=65% price=$163.91 cuenta U15513057 cuenta U15513057 | USD $106.02 + 0% de EUR €5.49 @1.08 → utilizable $106.02
+11|forgeos | [AutoExecute] QCOM → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] QCOM price-source=ws $163.06 (EODHD-WS)
+11|forgeos | [AutoExecute] QCOM → precio: $163.06 (EODHD-WS)
+11|forgeos | [ProStrategy] QCOM: US_LISTED 10:06 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROS
+11|forgeos | [History] QCOM: EODHD directo (191 barras)
+11|forgeos | [Signal] QCOM BUY agents=MOMENTUM+TECHNICAL conf=65%
+11|forgeos | [Capital] QCOM USD → U15513057 cashUSD=$106.02
+11|forgeos | [Signal] QCOM: SIGNAL_NO_CAPITAL conf=65% price=$163.06 cuenta U15513057 cuenta U15513057 | USD $106.02 + 0% de EUR €5.49 @1.08 → utilizable $106.02
+11|forgeos | [AutoExecute] QCOM → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] QCOM price-source=ws $162.73 (EODHD-WS)
+11|forgeos | [AutoExecute] QCOM → precio: $162.73 (EODHD-WS)
+11|forgeos | [ProStrategy] QCOM: US_LISTED 10:10 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROS
+11|forgeos | [History] QCOM: EODHD directo (191 barras)
+11|forgeos | [Signal] QCOM BUY agents=MOMENTUM+TECHNICAL conf=65%
+11|forgeos | [Capital] QCOM USD → U15513057 cashUSD=$106.02
+11|forgeos | [Signal] QCOM: SIGNAL_NO_CAPITAL conf=65% price=$162.73 cuenta U15513057 cuenta U15513057 | USD $106.02 + 0% de EUR €5.49 @1.08 → utilizable $106.02
+
+=== TRAZA QCOM en broker ===
+18|ibkr-br | INFO:     127.0.0.1:40322 - "GET /api/ibkr/market-data?symbol=QCOM&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:40320 - "GET /api/ibkr/price/QCOM?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:44538 - "GET /api/ibkr/market-data?symbol=QCOM&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:44566 - "GET /api/ibkr/price/QCOM?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:44506 - "GET /api/ibkr/historical?symbol=QCOM&duration=5%20D&barSize=5%20mins&bar=5%20mins&exchange=SMART&currency=USD&secType=STK&useRTH=0 HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:44560 - "GET /api/ibkr/market-data?symbol=QCOM&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:44538 - "GET /api/ibkr/price/QCOM?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:42670 - "GET /api/ibkr/market-data?symbol=QCOM&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:42692 - "GET /api/ibkr/price/QCOM?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:60144 - "GET /api/ibkr/market-data?symbol=QCOM&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:60130 - "GET /api/ibkr/price/QCOM?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:36102 - "GET /api/ibkr/market-data?symbol=QCOM&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:36092 - "GET /api/ibkr/price/QCOM?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:36994 - "GET /api/ibkr/market-data?symbol=QCOM&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:37018 - "GET /api/ibkr/price/QCOM?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:37006 - "GET /api/ibkr/historical?symbol=QCOM&duration=5%20D&barSize=5%20mins&bar=5%20mins&exchange=SMART&currency=USD&secType=STK&useRTH=0 HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:56842 - "GET /api/ibkr/market-data?symbol=QCOM&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:56830 - "GET /api/ibkr/price/QCOM?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:57996 - "GET /api/ibkr/market-data?symbol=QCOM&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:57950 - "GET /api/ibkr/price/QCOM?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

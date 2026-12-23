@@ -1,29 +1,29 @@
 
 === COMPROBACIONES PREVIAS ===
-Desplegando 1d5a9bc IB: cambio EUR→USD (whatIf por defecto, límite acotado, un cambio real al día)
+Desplegando fefdae7 IB: precio de referencia MT5/Kraken para el cambio EUR→USD
 
 === COPIA DE ESTADO Y ACTUALIZACIÓN ===
-estado copiado en /root/forgeos-state-20261223-121236 (sin caché)
-Updating 38e953d..1d5a9bc
+estado copiado en /root/forgeos-state-20261223-121833 (sin caché)
+Updating 1d5a9bc..fefdae7
 Fast-forward
- deploy/remote/forgeos-remote.sh  | 18 +++++++++
- services/ibkr-broker/app/main.py | 79 ++++++++++++++++++++++++++++++++++++++++
- 2 files changed, 97 insertions(+)
+ deploy/remote/forgeos-remote.sh  | 10 +++++++++-
+ services/ibkr-broker/app/main.py |  8 +++++---
+ 2 files changed, 14 insertions(+), 4 deletions(-)
 
 === TESTS DEL BROKER ===
 ......................                                                   [100%]
-22 passed in 0.58s
+22 passed in 0.63s
 
 === BUILD ===
 procesos MT5 antes: terminal=2 puente=1 wine=5
-Mem:            7746        3664         604          26        3812        4082
-Swap:           4095         412        3683
+Mem:            7746        3063         771          19        4238        4682
+Swap:           4095         751        3344
      0 MB COMMAND
-   836 MB java
-   727 MB node
-   569 MB next-server
-   189 MB chromium
-   189 MB chromium
+   632 MB node
+   602 MB java
+   361 MB next-server
+   153 MB chromium
+   144 MB node
 
 up to date in 1s
    Generating static pages (153/204) 

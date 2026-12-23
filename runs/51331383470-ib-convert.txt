@@ -1,0 +1,14 @@
+
+=== IB: saldo antes (U15513057) ===
+{'AvailableFunds': '236.83', 'NetLiquidation': '351.01', 'TotalCashValue': '236.83'}
+EUR/USD MT5 1.06763 Kraken 1.0676
+
+=== IB: vender 200 EUR → USD (simulación=false) ===
+{"ok":true,"whatIf":false,"orderId":2586,"status":"Filled","eur":200.0,"bid":1.06763,"limit":1.0666,"commission":1.86896,"commissionCurrency":"EUR","errors":["399 Order Message:\nSELL 200 EUR.USD Forex\nWarning: Your order size is below the EUR 20000 IdealPro minimum and will be routed as an odd lot order."]}
+
+=== IB: saldo después ===
+{'AvailableFunds': '234.94', 'NetLiquidation': '349.11', 'TotalCashValue': '234.94'}
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

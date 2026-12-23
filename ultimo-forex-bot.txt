@@ -1,14 +1,14 @@
 
 === BOT FOREX ===
-proceso: online reinicios: 80
+proceso: online reinicios: 81
 modo: live (vacío = shadow) · OANDA: no configurado · entorno: 
 --- últimos ciclos
-2026-12-23 09:30:14 +00:00: 2026-12-23T09:30:13.602Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=18 entradas=0 pnlHoy=0.00 | USD_CAD: en simulación (rodaje 1/30 ops) | GBP_CHF: en simulación (rodaje 0/30 ops) | AUD_JPY: en simulación (rodaje 2/30 ops) | AUD_CAD: en simulación por 4 pérdidas reales seguidas
-2026-12-23 09:31:13 +00:00: 2026-12-23T09:31:13.610Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=18 entradas=0 pnlHoy=0.00
-2026-12-23 09:32:14 +00:00: 2026-12-23T09:32:13.611Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=18 entradas=0 pnlHoy=0.00
-2026-12-23 09:33:13 +00:00: 2026-12-23T09:33:13.615Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=18 entradas=0 pnlHoy=0.00
-2026-12-23 09:34:13 +00:00: 2026-12-23T09:34:13.617Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=18 entradas=0 pnlHoy=0.00
-2026-12-23 09:35:13 +00:00: 2026-12-23T09:35:13.620Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=18 entradas=0 pnlHoy=0.00
+2026-12-23 10:02:28 +00:00: 2026-12-23T10:02:27.950Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=18 entradas=0 pnlHoy=0.00
+2026-12-23 10:03:28 +00:00: 2026-12-23T10:03:27.976Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=18 entradas=0 pnlHoy=0.00
+2026-12-23 10:04:28 +00:00: 2026-12-23T10:04:28.005Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=18 entradas=0 pnlHoy=0.00
+2026-12-23 10:05:28 +00:00: 2026-12-23T10:05:28.019Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=18 entradas=0 pnlHoy=0.00
+2026-12-23 10:06:28 +00:00: 2026-12-23T10:06:28.034Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=18 entradas=0 pnlHoy=0.00
+2026-12-23 10:07:28 +00:00: 2026-12-23T10:07:28.046Z [ForexBot] modo=live broker=mt5 datos=MT5 pares=21 nav=61.77 EUR abiertas=0 simuladas=18 entradas=0 pnlHoy=0.00
 --- resumen diario
 --- operaciones
 reales: 66 · simuladas: 721

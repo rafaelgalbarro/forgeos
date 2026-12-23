@@ -1038,7 +1038,7 @@ case "$ACTION" in
     docker inspect ib-gateway --format 'estado={{.State.Status}} reinicios={{.RestartCount}} inicio={{.State.StartedAt}} salud={{if .State.Health}}{{.State.Health.Status}}{{end}} politica={{.HostConfig.RestartPolicy.Name}}' 2>&1
     docker inspect ib-gateway --format '{{range .Config.Env}}{{println .}}{{end}}' | grep -E '^(TWOFA|EXISTING_SESSION|RELOGIN|AUTO_RESTART|TRADING_MODE|READ_ONLY|TIME_ZONE|TWS_ACCEPT|BYPASS)' 
     sec "EVENTOS IBC (últimas 3000 líneas)"
-    docker logs --tail 3000 ib-gateway 2>&1 | grep -viE 'password|userid|socat' | grep -iE "second factor|2fa|authenticat|login|logged|session|existing|exit|restart|shutdown|error|failed|timeout|challenge|dialog|frame entitled: [A-Z]" | grep -vE "Lost focus|Deactivated|Activated|Focused" | cut -c1-200 | tail -60
+    docker logs ib-gateway 2>&1 | grep -viE 'password|userid|socat' | tail -400 | grep -iE "second factor|2fa|authenticat|login|logged|session|existing|exit|restart|shutdown|error|failed|timeout|challenge|dialog|frame entitled: [A-Z]" | grep -vE "Lost focus|Deactivated|Activated|Focused" | cut -c1-200 | tail -60
     sec "ARRANQUES DEL CONTENEDOR"
     docker logs ib-gateway 2>&1 | grep -iE "Starting IBC|IBC version|ibcstart|Starting Gateway|Running GATEWAY" | cut -c1-160 | tail -10
     sec "HISTORIAL DE CONEXIÓN DEL BROKER (pm2 ibkr-broker)"

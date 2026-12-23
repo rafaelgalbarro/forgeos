@@ -3005,24 +3005,48 @@ def reconnect():
         raise HTTPException(503, str(exc)) from exc
 
 
+def _login_state_from_logs(text: str, now: datetime, max_wait_s: float) -> tuple[bool, str]:
+    """
+    Is the phone approval (2FA) still pending, judging by IBC's own lines? socat writes two
+    "Connection refused" lines every few seconds, so everything that is not IBC is dropped first.
+    A request older than max_wait_s has expired: False lets the caller restart and send a new one.
+    """
+    lines = [ln for ln in text.splitlines() if " IBC: " in ln]
+    pending = -1
+    for i, ln in enumerate(lines):
+        if "Second Factor Authentication initiated" in ln:
+            pending = i
+        elif "Login has completed" in ln or "IBC closing" in ln:
+            pending = -1
+    if pending < 0:
+        return False, ""
+    try:
+        # "2026-12-20 17:29:27:677 IBC: ..." (container clock = UTC)
+        asked = datetime.strptime(lines[pending][:19], "%Y-%m-%d %H:%M:%S").replace(tzinfo=timezone.utc)
+        age = (now - asked).total_seconds()
+    except ValueError:
+        return True, "esperando aprobación 2FA en el móvil"
+    if age > max_wait_s:
+        return False, f"aprobación 2FA caducada ({int(age // 60)} min)"
+    return True, f"esperando aprobación 2FA en el móvil ({int(age // 60)} min)"
+
+
 def _gateway_login_in_progress(container: str) -> tuple[bool, str]:
     """True while the gateway container is young or waiting for the phone approval (2FA)."""
     min_up = float(os.getenv("IB_GATEWAY_MIN_UPTIME_S") or 600)
+    max_wait = float(os.getenv("IB_2FA_WAIT_MAX_S") or 6 * 3600)
+    now = datetime.now(timezone.utc)
     try:
         started = subprocess.run(["docker", "inspect", container, "--format", "{{.State.StartedAt}}"], capture_output=True, text=True, timeout=15).stdout.strip()
         if started:
-            t = datetime.fromisoformat(started[:26].rstrip("Z") + "+00:00") if "." in started else datetime.fromisoformat(started.replace("Z", "+00:00"))
-            age = (datetime.now(timezone.utc) - t).total_seconds()
+            t = datetime.strptime(started[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)
+            age = (now - t).total_seconds()
             if age < min_up:
                 return True, f"arrancado hace {int(age)} s"
-        logs = subprocess.run(["docker", "logs", "--tail", "80", container], capture_output=True, text=True, timeout=15)
-        tail = (logs.stdout or "") + (logs.stderr or "")
-        i2fa = tail.rfind("Second Factor Authentication initiated")
-        if i2fa >= 0 and tail.rfind("Login has completed") < i2fa and tail.rfind("IBC closing") < i2fa:
-            return True, "esperando aprobación 2FA en el móvil"
+        logs = subprocess.run(["docker", "logs", "--since", "48h", container], capture_output=True, text=True, errors="replace", timeout=60)
+        return _login_state_from_logs((logs.stdout or "") + "\n" + (logs.stderr or ""), now, max_wait)
     except Exception as exc:  # noqa: BLE001
         return False, f"no se pudo comprobar: {exc}"
-    return False, ""
 
 
 @app.post("/api/ibkr/auto-reconnect", dependencies=auth)

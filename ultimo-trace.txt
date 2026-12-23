@@ -1,47 +1,87 @@
 
-=== TRAZA AENA en forgeos (últimas 6000 líneas) ===
-11|forgeos | [EODHD] AENA ignorado tras 3 fallos consecutivos de precio
-11|forgeos | [AutoExecute] AENA → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
-11|forgeos | [Universe] AENA precio EODHD €28.70 Δ0.49% (EU — sin IBKR quotes)
-11|forgeos | [AutoExecute] AENA → precio: $28.70 (EODHD-REALTIME)
-11|forgeos | [ProStrategy] AENA: EU_LOCAL Madrid/BM 17:01 Europe/Madrid open=true usPhase=REGULAR forge=USA_REGULAR eligible=[EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION]
-11|forgeos | [ProStrategy] AENA: EU evaluadas [EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION] hits=0
-11|forgeos | [ProStrategy] AENA: ninguna señal (EUROPE) evaluadas=[EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION]
-11|forgeos | [AutoExecute] AENA → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
-11|forgeos | [Universe] AENA precio EODHD €28.72 Δ0.56% (EU — sin IBKR quotes)
-11|forgeos | [AutoExecute] AENA → precio: $28.72 (EODHD-REALTIME)
-11|forgeos | [ProStrategy] AENA: EU_LOCAL Madrid/BM 17:05 Europe/Madrid open=true usPhase=REGULAR forge=USA_REGULAR eligible=[EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION]
-11|forgeos | [ProStrategy] AENA: EU evaluadas [EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION] hits=0
-11|forgeos | [Signal] AENA BUY agents=MOMENTUM+TECHNICAL conf=65%
-11|forgeos | [Capital] AENA EUR → U15513057 utilizable €123.15 (cuenta U15513057 | EUR cash €123.15 (USD $31.47 no usado para compras EUR))
-11|forgeos | [PreOrder] AENA BUY
-11|forgeos |   ❌ RECHAZADO: posición duplicada en AENA
-11|forgeos | [Signal] AENA: BUY status=REJECTED_RISK conf=65% reason=posición duplicada en AENA
-11|forgeos | [AutoExecute] AENA → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
-11|forgeos | [Universe] AENA precio EODHD €28.70 Δ0.49% (EU — sin IBKR quotes)
-11|forgeos | [AutoExecute] AENA → precio: $28.70 (EODHD-REALTIME)
-11|forgeos | [ProStrategy] AENA: EU_LOCAL Madrid/BM 17:09 Europe/Madrid open=true usPhase=REGULAR forge=USA_REGULAR eligible=[EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION]
-11|forgeos | [ProStrategy] AENA: EU evaluadas [EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION] hits=0
-11|forgeos | [ProStrategy] AENA: ninguna señal (EUROPE) evaluadas=[EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION]
-11|forgeos | [AutoExecute] AENA → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
-11|forgeos | [Universe] AENA sin precio, skip
-11|forgeos | [AutoExecute] AENA → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
-11|forgeos | [Universe] AENA sin precio, skip
-11|forgeos | [AutoExecute] AENA → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
-11|forgeos | [Universe] AENA sin precio, skip
-11|forgeos | [AutoExecute] AENA → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
-11|forgeos | [Universe] AENA sin precio, skip
-11|forgeos | [AutoExecute] AENA → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
-11|forgeos | [Universe] AENA sin precio, skip
+=== TRAZA NVDA en forgeos (últimas 6000 líneas) ===
+11|forgeos | [AutoExecute] NVDA → ejecutando orden IBKR…
+11|forgeos | [AutoExecute] NVDA → EJECUTADO ibkrId=2587 status=Submitted ✅
+11|forgeos | [AutoExecute] NVDA → orden enviada ibkrId=2587 proposal=094ed642-6d3b-4405-97e1-a23a9a920c13
+11|forgeos |   ticker: 'NVDA',
+11|forgeos | [FillConfirm] NVDA BUY ibkrId=2587 — espera 30s…
+11|forgeos | [Signal] NVDA: BUY status=ERROR conf=65% reason=IBKR no Filled: rejected/ABSENT_NO_POSITION
+11|forgeos | [History] NVDA: EODHD directo (191 barras)
+11|forgeos | [AutoExecute] NVDA → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] NVDA price-source=ws $136.19 (EODHD-WS)
+11|forgeos | [AutoExecute] NVDA → precio: $136.19 (EODHD-WS)
+11|forgeos | [ProStrategy] NVDA: US_LISTED 09:50 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROS
+11|forgeos | [History] NVDA: EODHD directo (191 barras)
+11|forgeos | [Signal] NVDA BUY agents=MOMENTUM+TECHNICAL conf=65%
+11|forgeos | [Capital] NVDA USD → U15513057 cashUSD=$106.02
+11|forgeos | [Telegram] filtrado (solo operaciones): «💡 OPORTUNIDAD 🇺🇸 NVDA BUY 65% @ $136.19 — sin capital (cuenta U15513057 cuent»
+11|forgeos | [Signal] NVDA: SIGNAL_NO_CAPITAL conf=65% price=$136.19 cuenta U15513057 cuenta U15513057 | USD $106.02 + 0% de EUR €5.49 @1.08 → utilizable $106.02
+11|forgeos | [History] NVDA: EODHD directo (191 barras)
+11|forgeos | [NewsAggregator] NVDA → 5 items (Yahoo RSS)
+11|forgeos | [AutoExecute] NVDA → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] NVDA price-source=ws $135.51 (EODHD-WS)
+11|forgeos | [AutoExecute] NVDA → precio: $135.51 (EODHD-WS)
+11|forgeos | [ProStrategy] NVDA: US_LISTED 09:54 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROS
+11|forgeos | [History] NVDA: EODHD directo (191 barras)
+11|forgeos | [ProStrategy] NVDA: ninguna señal (USA_OPEN) evaluadas=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROSS,USA_TREND_FOLLOWING,USA_INVERSE_HS,USA_DOUBLE_BOTTOM,USA_EARNI
+11|forgeos | [AutoExecute] NVDA → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] NVDA price-source=ws $136.00 (EODHD-WS)
+11|forgeos | [AutoExecute] NVDA → precio: $136.00 (EODHD-WS)
+11|forgeos | [ProStrategy] NVDA: US_LISTED 09:58 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROS
+11|forgeos | [History] NVDA: EODHD directo (191 barras)
+11|forgeos | [Signal] NVDA BUY agents=MOMENTUM+TECHNICAL conf=65%
+11|forgeos | [Capital] NVDA USD → U15513057 cashUSD=$106.02
+11|forgeos | [Signal] NVDA: SIGNAL_NO_CAPITAL conf=65% price=$136.00 cuenta U15513057 cuenta U15513057 | USD $106.02 + 0% de EUR €5.49 @1.08 → utilizable $106.02
+11|forgeos | [History] NVDA: EODHD directo (191 barras)
+11|forgeos | [AutoExecute] NVDA → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] NVDA price-source=ws $136.42 (EODHD-WS)
+11|forgeos | [AutoExecute] NVDA → precio: $136.42 (EODHD-WS)
+11|forgeos | [ProStrategy] NVDA: US_LISTED 10:02 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROS
+11|forgeos | [History] NVDA: EODHD directo (191 barras)
+11|forgeos | [Signal] NVDA BUY agents=MOMENTUM+TECHNICAL conf=65%
+11|forgeos | [Capital] NVDA USD → U15513057 cashUSD=$106.02
+11|forgeos | [Signal] NVDA: SIGNAL_NO_CAPITAL conf=65% price=$136.42 cuenta U15513057 cuenta U15513057 | USD $106.02 + 0% de EUR €5.49 @1.08 → utilizable $106.02
+11|forgeos | [History] NVDA: EODHD directo (191 barras)
+11|forgeos | [AutoExecute] NVDA → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] NVDA price-source=ws $136.03 (EODHD-WS)
+11|forgeos | [AutoExecute] NVDA → precio: $136.03 (EODHD-WS)
+11|forgeos | [ProStrategy] NVDA: US_LISTED 10:06 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROS
+11|forgeos | [History] NVDA: EODHD directo (191 barras)
+11|forgeos | [Signal] NVDA BUY agents=MOMENTUM+TECHNICAL conf=65%
+11|forgeos | [Capital] NVDA USD → U15513057 cashUSD=$106.02
+11|forgeos | [Signal] NVDA: SIGNAL_NO_CAPITAL conf=65% price=$136.03 cuenta U15513057 cuenta U15513057 | USD $106.02 + 0% de EUR €5.49 @1.08 → utilizable $106.02
+11|forgeos | [AutoExecute] NVDA → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] NVDA price-source=ws $136.12 (EODHD-WS)
+11|forgeos | [AutoExecute] NVDA → precio: $136.12 (EODHD-WS)
+11|forgeos | [ProStrategy] NVDA: US_LISTED 10:10 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROS
+11|forgeos | [History] NVDA: EODHD directo (191 barras)
+11|forgeos | [Signal] NVDA BUY agents=MOMENTUM+TECHNICAL conf=65%
+11|forgeos | [Capital] NVDA USD → U15513057 cashUSD=$106.02
+11|forgeos | [Signal] NVDA: SIGNAL_NO_CAPITAL conf=65% price=$136.12 cuenta U15513057 cuenta U15513057 | USD $106.02 + 0% de EUR €5.49 @1.08 → utilizable $106.02
+11|forgeos | [History] NVDA: EODHD directo (191 barras)
+11|forgeos | [NewsAggregator] NVDA → 5 items (Yahoo RSS)
 
-=== TRAZA AENA en broker ===
-18|ibkr-br |   symbol: "AENA"
-18|ibkr-br |   localSymbol: "AENA"
-18|ibkr-br |   tradingClass: "AENA"
-18|ibkr-br |   symbol: "AENA"
-18|ibkr-br |   localSymbol: "AENA"
-18|ibkr-br |   tradingClass: "AENA"
-18|ibkr-br | 16:31:07 [ibapi.utils] INFO ANSWER updatePortfolio {'contract': 125391488039504: ConId: 793083522, Symbol: AENA, SecType: STK, LastTradeDateOrContractMonth: , Strike: 0, Right: , Multiplier: , Exchange: BM, PrimaryExchange: , Currency: EUR, LocalS
+=== TRAZA NVDA en broker ===
+18|ibkr-br | INFO:     127.0.0.1:40342 - "GET /api/ibkr/market-data?symbol=NVDA&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:40326 - "GET /api/ibkr/price/NVDA?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:44522 - "GET /api/ibkr/market-data?symbol=NVDA&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:44506 - "GET /api/ibkr/price/NVDA?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:44522 - "GET /api/ibkr/historical?symbol=NVDA&duration=5%20D&barSize=5%20mins&bar=5%20mins&exchange=SMART&currency=USD&secType=STK&useRTH=0 HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:44538 - "GET /api/ibkr/market-data?symbol=NVDA&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:44566 - "GET /api/ibkr/price/NVDA?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:42680 - "GET /api/ibkr/market-data?symbol=NVDA&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:42670 - "GET /api/ibkr/price/NVDA?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:60144 - "GET /api/ibkr/market-data?symbol=NVDA&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:60130 - "GET /api/ibkr/price/NVDA?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:36088 - "GET /api/ibkr/market-data?symbol=NVDA&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:36076 - "GET /api/ibkr/price/NVDA?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:45672 - "GET /api/ibkr/market-data?symbol=NVDA&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:45660 - "GET /api/ibkr/price/NVDA?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:45646 - "GET /api/ibkr/historical?symbol=NVDA&duration=5%20D&barSize=5%20mins&bar=5%20mins&exchange=SMART&currency=USD&secType=STK&useRTH=0 HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:56810 - "GET /api/ibkr/market-data?symbol=NVDA&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:56792 - "GET /api/ibkr/price/NVDA?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:57970 - "GET /api/ibkr/market-data?symbol=NVDA&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:57956 - "GET /api/ibkr/price/NVDA?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
 --- preparación ---
 líneas clave: 7
 256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)

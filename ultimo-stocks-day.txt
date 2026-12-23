@@ -7,40 +7,40 @@
 -rw-r--r-- 1 root root   992251 Dec 23 00:00 forgeos-out__2026-12-23_00-00-00.log
 desde: 2026-12-21T06:00:00  hasta: 
 --- ciclos de acciones con universo > 0:
-45
+85
 --- tickers evaluados (ProStrategy ... evaluadas):
-753
+1817
 --- señales BUY/SELL:
-     23 SIE BUY 65%
-     23 SAN BUY 65%
-     23 MC BUY 65%
-     23 INGA BUY 65%
-     23 IAG BUY 65%
-     23 FER BUY 65%
-     23 COIN BUY 65%
-     23 BNP BUY 65%
-     23 BBVA BUY 65%
-     23 BAS BUY 65%
-     23 AMS BUY 65%
-     23 AENA BUY 65%
-     22 HOOD BUY 70%
-     20 SAP BUY 65%
-     19 GOOGL BUY 65%
-     15 ADBE BUY 65%
-     13 NOW BUY 65%
-     12 ADYEN BUY 65%
-     11 NVDA BUY 65%
-      7 PHIA BUY 65%
-      6 BAC BUY 70%
-      6 ABBV BUY 65%
-      5 SMCI BUY 65%
-      5 IBE BUY 65%
-      4 LLY BUY 65%
-      3 JNJ BUY 65%
-      3 BLK BUY 70%
-      2 V BUY 70%
-      2 UNH BUY 65%
-      2 MRK BUY 65%
+     48 SIE BUY 65%
+     48 SAN BUY 65%
+     48 MC BUY 65%
+     48 INGA BUY 65%
+     48 FER BUY 65%
+     48 BBVA BUY 65%
+     48 BAS BUY 65%
+     48 AMS BUY 65%
+     48 AENA BUY 65%
+     44 SAP BUY 65%
+     44 IAG BUY 65%
+     34 HOOD BUY 70%
+     31 PHIA BUY 65%
+     30 COIN BUY 65%
+     26 BNP BUY 65%
+     24 GOOGL BUY 65%
+     22 NVDA BUY 65%
+     21 NOW BUY 65%
+     21 ADYEN BUY 65%
+     17 IBE BUY 65%
+     17 ADBE BUY 65%
+     15 ABBV BUY 65%
+     13 UNH BUY 65%
+     13 MRK BUY 65%
+     13 ITX BUY 65%
+     12 BAC BUY 70%
+     10 LLY BUY 65%
+      7 ULTA BUY 65%
+      7 QCOM BUY 65%
+      7 AMGN BUY 65%
 --- qué pasó con ellas:
     669 [AutoExecute] USDJPY → skip: precio EODHD forex no disponible
     669 [AutoExecute] USDCHF → skip: precio EODHD forex no disponible
@@ -51,7 +51,7 @@ desde: 2026-12-21T06:00:00  hasta:
      22 [Signal] AENA: BUY status=REJECTED_RISK conf=65% reason=posición duplicada en AENA
      22   ❌ RECHAZADO: posición duplicada en AENA
      21   ❌ RECHAZADO: capital insuficiente — cuenta U15513057 precio €X > presupuesto €X (utilizable≈€X)
-     13   ❌ RECHAZADO: capital insuficiente — precio $X > presupuesto $X (utilizable≈$X)
+     18   ❌ RECHAZADO: capital insuficiente — precio $X > presupuesto $X (utilizable≈$X)
       7 [AutoExecute] BBVA → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 87.12 EUR; haría falta ≥ 400 EUR)
       5 [AutoExecute] BBVA → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 87.16 EUR; haría falta ≥ 400 EUR)
       4 [AutoExecute] SAN → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 85.57 EUR; haría falta ≥ 400 EUR)
@@ -83,21 +83,21 @@ desde: 2026-12-21T06:00:00  hasta:
       3 [AutoExecute] AMS → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 63.16 EUR; haría falta ≥ 400 EUR)
       2 [AutoExecute] SAN → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 85.66 EUR; haría falta ≥ 400 EUR)
 --- estrategias que más rechazan (motivo HOLD):
-    516 ninguna señal (USA_PREMARKET)
-    237 ninguna señal (EUROPE)
-    207 skip (coste)
+    922 ninguna señal (USA_PREMARKET)
+    509 ninguna señal (EUROPE)
+    386 ninguna señal (USA_OPEN)
+    214 skip (coste)
      13 skip (timeout IBKR)
-      4 skip (ya subió 6.9% > 5%)
+      5 skip (ya subió 6.9% > 5%)
+      4 skip (ya subió 7.0% > 5%)
+      3 skip (ya subió 7.4% > 5%)
+      3 skip (ya subió 7.3% > 5%)
+      3 skip (ya subió 7.2% > 5%)
       3 skip (ya subió 7.1% > 5%)
-      3 skip (ya subió 7.0% > 5%)
       3 skip (ya subió 6.8% > 5%)
-      2 skip (ya subió 7.4% > 5%)
-      2 skip (ya subió 7.3% > 5%)
       2 skip (ya subió 6.7% > 5%)
+      2 skip (ya subió 5.0% > 5%)
       1 skip (ya subió 7.8% > 5%)
-      1 skip (ya subió 7.6% > 5%)
-      1 skip (ya subió 7.5% > 5%)
-      1 skip (ya subió 7.2% > 5%)
 --- preparación ---
 líneas clave: 7
 256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)

@@ -7,14 +7,27 @@
 -rw-r--r-- 1 root root   992251 Dec 23 00:00 forgeos-out__2026-12-23_00-00-00.log
 desde: 2026-12-21T06:00:00  hasta: 
 --- ciclos de acciones con universo > 0:
-1
+2
 --- tickers evaluados (ProStrategy ... evaluadas):
-23
+33
 --- señales BUY/SELL:
+      1 SIE BUY 65%
+      1 SAP BUY 65%
+      1 SAN BUY 65%
       1 MRK BUY 65%
+      1 MC BUY 65%
+      1 INGA BUY 65%
+      1 IAG BUY 65%
       1 HOOD BUY 70%
       1 GOOGL BUY 65%
+      1 FER BUY 65%
       1 COIN BUY 65%
+      1 BNP BUY 65%
+      1 BBVA BUY 65%
+      1 BAS BUY 65%
+      1 AMS BUY 65%
+      1 AENA BUY 65%
+      1 ADYEN BUY 65%
       1 ABBV BUY 65%
 --- qué pasó con ellas:
     669 [AutoExecute] USDJPY → skip: precio EODHD forex no disponible
@@ -23,13 +36,26 @@ desde: 2026-12-21T06:00:00  hasta:
     669 [AutoExecute] GBPUSD → skip: precio EODHD forex no disponible
     669 [AutoExecute] EURUSD → skip: precio EODHD forex no disponible
     669 [AutoExecute] AUDUSD → skip: precio EODHD forex no disponible
+      1 [Signal] AENA: BUY status=REJECTED_RISK conf=65% reason=posición duplicada en AENA
+      1 [AutoExecute] SAN → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 85.57 EUR; haría falta ≥ 400 EUR)
       1 [AutoExecute] MRVL → skip (timeout IBKR)
       1 [AutoExecute] LRCX → skip (timeout IBKR)
       1 [AutoExecute] KLAC → skip (timeout IBKR)
+      1 [AutoExecute] INGA → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 82.17 EUR; haría falta ≥ 400 EUR)
+      1 [AutoExecute] IAG → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 94.01 EUR; haría falta ≥ 400 EUR)
       1 [AutoExecute] GS → skip (timeout IBKR)
+      1 [AutoExecute] FER → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 57.76 EUR; haría falta ≥ 400 EUR)
+      1 [AutoExecute] BNP → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 95.54 EUR; haría falta ≥ 400 EUR)
+      1 [AutoExecute] BBVA → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 87.12 EUR; haría falta ≥ 400 EUR)
+      1 [AutoExecute] BAS → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 50.54 EUR; haría falta ≥ 400 EUR)
       1 [AutoExecute] ARM → skip (timeout IBKR)
+      1 [AutoExecute] AMS → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 62.86 EUR; haría falta ≥ 400 EUR)
+      1   ❌ RECHAZADO: posición duplicada en AENA
+      1   ❌ RECHAZADO: capital insuficiente — cuenta U15513057 precio €X > presupuesto €X (utilizable≈€X)
 --- estrategias que más rechazan (motivo HOLD):
      23 ninguna señal (USA_PREMARKET)
+     10 ninguna señal (EUROPE)
+      8 skip (coste)
       5 skip (timeout IBKR)
       1 skip (ya subió 6.9% > 5%)
 --- preparación ---

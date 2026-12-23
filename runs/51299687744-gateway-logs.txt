@@ -1,0 +1,55 @@
+
+=== CONTENEDORES ===
+ib-gateway ghcr.io/gnzsnz/ib-gateway:stable Up 2 days
+ib-gateway-old ghcr.io/gnzsnz/ib-gateway:stable Exited (1) 2 days ago
+ib-gateway-1050 1e2236804ac9 Exited (1) 2 months ago
+
+=== LOG ib-gateway (últimas líneas, sin credenciales) ===
+2026/12/23 09:36:12 socat[77029] W connect(5, AF=2 127.0.0.1:4001, 16): Connection refused
+2026/12/23 09:36:12 socat[77029] E TCP:127.0.0.1:4001: Connection refused
+2026/12/23 09:36:12 socat[77030] W connect(5, AF=2 127.0.0.1:4001, 16): Connection refused
+2026/12/23 09:36:12 socat[77030] E TCP:127.0.0.1:4001: Connection refused
+2026/12/23 09:36:15 socat[77031] W connect(5, AF=2 127.0.0.1:4001, 16): Connection refused
+2026/12/23 09:36:15 socat[77031] E TCP:127.0.0.1:4001: Connection refused
+2026/12/23 09:36:15 socat[77032] W connect(5, AF=2 127.0.0.1:4001, 16): Connection refused
+2026/12/23 09:36:15 socat[77032] E TCP:127.0.0.1:4001: Connection refused
+2026/12/23 09:36:25 socat[77036] W connect(5, AF=2 127.0.0.1:4001, 16): Connection refused
+2026/12/23 09:36:25 socat[77036] E TCP:127.0.0.1:4001: Connection refused
+2026/12/23 09:36:25 socat[77037] W connect(5, AF=2 127.0.0.1:4001, 16): Connection refused
+2026/12/23 09:36:25 socat[77037] E TCP:127.0.0.1:4001: Connection refused
+2026/12/23 09:36:35 socat[77038] W connect(5, AF=2 127.0.0.1:4001, 16): Connection refused
+2026/12/23 09:36:35 socat[77038] E TCP:127.0.0.1:4001: Connection refused
+2026/12/23 09:36:35 socat[77039] W connect(5, AF=2 127.0.0.1:4001, 16): Connection refused
+2026/12/23 09:36:35 socat[77039] E TCP:127.0.0.1:4001: Connection refused
+2026/12/23 09:36:35 socat[77040] W connect(5, AF=2 127.0.0.1:4001, 16): Connection refused
+2026/12/23 09:36:35 socat[77040] E TCP:127.0.0.1:4001: Connection refused
+2026/12/23 09:36:35 socat[77041] W connect(5, AF=2 127.0.0.1:4001, 16): Connection refused
+2026/12/23 09:36:35 socat[77041] E TCP:127.0.0.1:4001: Connection refused
+2026/12/23 09:36:45 socat[77043] W connect(5, AF=2 127.0.0.1:4001, 16): Connection refused
+2026/12/23 09:36:45 socat[77042] W connect(5, AF=2 127.0.0.1:4001, 16): Connection refused
+2026/12/23 09:36:45 socat[77042] E TCP:127.0.0.1:4001: Connection refused
+2026/12/23 09:36:45 socat[77043] E TCP:127.0.0.1:4001: Connection refused
+2026/12/23 09:36:55 socat[77044] W connect(5, AF=2 127.0.0.1:4001, 16): Connection refused
+2026/12/23 09:36:55 socat[77044] E TCP:127.0.0.1:4001: Connection refused
+2026/12/23 09:36:55 socat[77045] W connect(5, AF=2 127.0.0.1:4001, 16): Connection refused
+2026/12/23 09:36:55 socat[77045] E TCP:127.0.0.1:4001: Connection refused
+2026/12/23 09:37:01 socat[77046] W connect(5, AF=2 127.0.0.1:4001, 16): Connection refused
+2026/12/23 09:37:01 socat[77046] E TCP:127.0.0.1:4001: Connection refused
+2026/12/23 09:37:01 socat[77047] W connect(5, AF=2 127.0.0.1:4001, 16): Connection refused
+2026/12/23 09:37:01 socat[77047] E TCP:127.0.0.1:4001: Connection refused
+2026/12/23 09:37:05 socat[77048] W connect(5, AF=2 127.0.0.1:4001, 16): Connection refused
+2026/12/23 09:37:05 socat[77048] E TCP:127.0.0.1:4001: Connection refused
+2026/12/23 09:37:05 socat[77049] W connect(5, AF=2 127.0.0.1:4001, 16): Connection refused
+2026/12/23 09:37:05 socat[77049] E TCP:127.0.0.1:4001: Connection refused
+2026/12/23 09:37:05 socat[77050] W connect(5, AF=2 127.0.0.1:4001, 16): Connection refused
+2026/12/23 09:37:05 socat[77050] E TCP:127.0.0.1:4001: Connection refused
+2026/12/23 09:37:05 socat[77051] W connect(5, AF=2 127.0.0.1:4001, 16): Connection refused
+2026/12/23 09:37:05 socat[77051] E TCP:127.0.0.1:4001: Connection refused
+
+=== RECONEXIÓN DEL BROKER ===
+
+broker NO conectado tras 90 s
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

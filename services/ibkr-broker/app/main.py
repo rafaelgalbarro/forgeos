@@ -3005,7 +3005,6 @@ def reconnect():
         raise HTTPException(503, str(exc)) from exc
 
 
-@app.post("/api/ibkr/auto-reconnect", dependencies=auth)
 def _gateway_login_in_progress(container: str) -> tuple[bool, str]:
     """True while the gateway container is young or waiting for the phone approval (2FA)."""
     min_up = float(os.getenv("IB_GATEWAY_MIN_UPTIME_S") or 600)
@@ -3026,6 +3025,7 @@ def _gateway_login_in_progress(container: str) -> tuple[bool, str]:
     return False, ""
 
 
+@app.post("/api/ibkr/auto-reconnect", dependencies=auth)
 def auto_reconnect():
     """
     Autonomous reconnect: soft reconnect → docker restart ib-gateway → wait 45s → retry (max 3).

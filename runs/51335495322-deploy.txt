@@ -1,0 +1,47 @@
+
+=== COMPROBACIONES PREVIAS ===
+Desplegando 3e276d9 IB: efectivo por divisa y cuenta desde $LEDGER-CashBalance
+
+=== COPIA DE ESTADO Y ACTUALIZACIÓN ===
+estado copiado en /root/forgeos-state-20261223-124527 (sin caché)
+Updating 077b4fd..3e276d9
+Fast-forward
+ services/ibkr-broker/app/main.py               | 38 ++++++--------------------
+ services/ibkr-broker/tests/test_ledger_cash.py | 22 +++++++--------
+ 2 files changed, 20 insertions(+), 40 deletions(-)
+
+=== TESTS DEL BROKER ===
+.......................                                                  [100%]
+23 passed in 0.54s
+
+=== BUILD ===
+procesos MT5 antes: terminal=2 puente=1 wine=5
+Mem:            7746        2989        1753          25        3336        4756
+Swap:           4095         747        3348
+     0 MB COMMAND
+   705 MB java
+   520 MB node
+   392 MB next-server
+   154 MB chromium
+   140 MB chromium
+
+up to date in 1s
+   Generating static pages (153/204) 
+ ✓ Generating static pages (204/204)
+
+=== REINICIO ===
+reiniciados: forgeos forgeos-scheduler forgeos-crypto-engine ibkr-broker
+reiniciado: forgeos-forex-bot
+reiniciado: forgeos-eodhd-us-ws
+reiniciado: forgeos-alerts
+reiniciado: forgeos-scanner
+reiniciado: forgeos-reports
+reiniciado: forgeos-mt5-bridge
+forgeos online
+forgeos-scheduler online
+ibkr-broker online
+forgeos-crypto-engine online
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

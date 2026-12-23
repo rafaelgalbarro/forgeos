@@ -532,11 +532,13 @@ class IBKRClient(EWrapper, EClient):
     def accountSummary(self, reqId, account, tag, value, currency) -> None:
         if reqId == 9102:
             self.ledger_rows += 1
-            if len(self.ledger_tags) < 60:
-                self.ledger_tags.append(f"{tag}/{currency}")
+            if "CashBalance" in str(tag) and len(self.ledger_tags) < 60:
+                self.ledger_tags.append(f"{str(account)[-4:]}/{tag}/{currency}")
             # $LEDGER rows repeat NetLiquidation/PnL per currency: keep only the cash balances
             cur = str(currency or "").upper()
-            if tag == "CashBalance" and cur and cur != "BASE":
+            # IB sends "$LEDGER-CashBalance"; an aggregated "All" row must never look like an account
+            name = str(tag).split("-", 1)[-1]
+            if name == "CashBalance" and cur and cur != "BASE" and account in self._known_accounts():
                 self.account_data.setdefault(account, {})[f"CashBalance_{cur}"] = {"value": value, "currency": cur}
             return
         self.account_data.setdefault(account, {})[tag] = {"value": value, "currency": currency}

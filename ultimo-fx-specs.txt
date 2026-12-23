@@ -1,0 +1,26 @@
+
+=== OANDA: límites de riesgo ===
+FOREX_BOT_MIN_LOT_MAX_RISK_PCT=2
+FOREX_BOT_MAX_POSITIONS=3
+FX_FWD_MIN_TRADES=30
+FX_FWD_WINDOW=30
+
+=== KRAKEN: límites ===
+CRYPTO_LIVE_MAX_NOTIONAL_EUR=15
+CRYPTO_LIVE_MAX_POSITIONS=4
+CRYPTO_LIVE_STRATEGIES=
+FUTURES_SHADOW_MODE=true
+FUTURES_MAX_LEVERAGE=2
+FUTURES_LIVE_STRATEGIES=TREND_PULLBACK_1H_SHORT
+FUTURES_EXTRA_DISABLED=RSI2_TREND,FUNDING,RS_VS,BTC_SEASONAL
+FUTURES_FWD_MIN_TRADES=30
+
+=== OANDA: contratos ===
+DE30 {"symbol":"DE30.pro","digits":1,"point":0.1,"contract_size":25,"volume_min":0.002,"volume_step":0.002,"volume_max":12,"tick_size":0.1,"tick_value":2.5,"tick_value_loss":2.5,"stops_level":0,"filling_mode":1,"trade_mode":4,"currency_profit":"EUR","currency_base":"EUR","bid":26518.9,"ask":26521.2,"time":1798027746}
+US100 {"symbol":"US100.pro","digits":1,"point":0.1,"contract_size":20,"volume_min":0.001,"volume_step":0.001,"volume_max":30,"tick_size":0.1,"tick_value":1.8510805682817346,"tick_value_loss":1.8931326612712387,"stops_level":0,"filling_mode":1,"trade_mode":4,"currency_profit":"USD","currency_base":"USD","bid":27846.2,"ask":27848.1,"time":1798027747}
+USD_JPY {"symbol":"USDJPY.pro","digits":3,"point":0.001,"contract_size":100000,"volume_min":0.01,"volume_step":0.01,"volume_max":50,"tick_size":0.001,"tick_value":0.5786635187371247,"tick_value_loss":0.5787304967822584,"stops_level":0,"filling_mode":1,"trade_mode":4,"currency_profit":"JPY","currency_base":"USD","bid":161.722,"ask":161.738,"time":1798027747}
+GOLD {"symbol":"GOLD.pro","digits":2,"point":0.01,"contract_size":100,"volume_min":0.001,"volume_step":0.001,"volume_max":15,"tick_size":0.01,"tick_value":0.9255402841408673,"tick_value_loss":0.9465663306356193,"stops_level":0,"filling_mode":1,"trade_mode":4,"currency_profit":"USD","currency_base":"USD","bid":3606.84,"ask":3607.54,"time":1798027747}
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

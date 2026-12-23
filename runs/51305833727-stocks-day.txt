@@ -1,0 +1,38 @@
+
+=== ACCIONES: señales y motivos (logs de forgeos) ===
+-rw-r--r-- 1 root root  1036421 Dec 19 00:00 forgeos-out__2026-12-19_00-00-00.log
+-rw-r--r-- 1 root root   840873 Dec 20 00:00 forgeos-out__2026-12-20_00-00-00.log
+-rw-r--r-- 1 root root   924829 Dec 21 00:00 forgeos-out__2026-12-21_00-00-00.log
+-rw-r--r-- 1 root root  1028066 Dec 22 00:00 forgeos-out__2026-12-22_00-00-00.log
+-rw-r--r-- 1 root root   992251 Dec 23 00:00 forgeos-out__2026-12-23_00-00-00.log
+desde: 2026-12-21T06:00:00  hasta: 
+--- ciclos de acciones con universo > 0:
+1
+--- tickers evaluados (ProStrategy ... evaluadas):
+23
+--- señales BUY/SELL:
+      1 MRK BUY 65%
+      1 HOOD BUY 70%
+      1 GOOGL BUY 65%
+      1 COIN BUY 65%
+      1 ABBV BUY 65%
+--- qué pasó con ellas:
+    669 [AutoExecute] USDJPY → skip: precio EODHD forex no disponible
+    669 [AutoExecute] USDCHF → skip: precio EODHD forex no disponible
+    669 [AutoExecute] USDCAD → skip: precio EODHD forex no disponible
+    669 [AutoExecute] GBPUSD → skip: precio EODHD forex no disponible
+    669 [AutoExecute] EURUSD → skip: precio EODHD forex no disponible
+    669 [AutoExecute] AUDUSD → skip: precio EODHD forex no disponible
+      1 [AutoExecute] MRVL → skip (timeout IBKR)
+      1 [AutoExecute] LRCX → skip (timeout IBKR)
+      1 [AutoExecute] KLAC → skip (timeout IBKR)
+      1 [AutoExecute] GS → skip (timeout IBKR)
+      1 [AutoExecute] ARM → skip (timeout IBKR)
+--- estrategias que más rechazan (motivo HOLD):
+     23 ninguna señal (USA_PREMARKET)
+      5 skip (timeout IBKR)
+      1 skip (ya subió 6.9% > 5%)
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

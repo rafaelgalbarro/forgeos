@@ -1,103 +1,37 @@
 
 === ACCIONES: señales y motivos (logs de forgeos) ===
--rw-r--r-- 1 root root  1207250 Dec 13 00:00 forgeos-out__2026-12-13_00-00-00.log
--rw-r--r-- 1 root root  1218972 Dec 14 00:00 forgeos-out__2026-12-14_00-00-00.log
--rw-r--r-- 1 root root  7478795 Dec 15 00:00 forgeos-out__2026-12-15_00-00-00.log
--rw-r--r-- 1 root root  1045223 Dec 16 00:00 forgeos-out__2026-12-16_00-00-00.log
--rw-r--r-- 1 root root  8354201 Dec 17 00:00 forgeos-out__2026-12-17_00-00-00.log
-desde: 2026-12-15T06:00:00  hasta: 
+-rw-r--r-- 1 root root  1036421 Dec 19 00:00 forgeos-out__2026-12-19_00-00-00.log
+-rw-r--r-- 1 root root   840873 Dec 20 00:00 forgeos-out__2026-12-20_00-00-00.log
+-rw-r--r-- 1 root root   924829 Dec 21 00:00 forgeos-out__2026-12-21_00-00-00.log
+-rw-r--r-- 1 root root  1028066 Dec 22 00:00 forgeos-out__2026-12-22_00-00-00.log
+-rw-r--r-- 1 root root   992251 Dec 23 00:00 forgeos-out__2026-12-23_00-00-00.log
+desde: 2026-12-21T06:00:00  hasta: 
 --- ciclos de acciones con universo > 0:
-463
+1
 --- tickers evaluados (ProStrategy ... evaluadas):
-10401
+23
 --- señales BUY/SELL:
-     46 ASML BUY 65%
-     26 REP BUY 65%
-     20 BNP BUY 65%
-     19 XYZ BUY 65%
-     19 SCHW BUY 65%
-     19 GOOGL BUY 70%
-     19 BLK BUY 65%
-     19 BAS BUY 65%
-     19 AXP BUY 65%
-     19 AMZN BUY 65%
-     18 HOOD BUY 65%
-     17 SAP BUY 65%
-     16 PSX BUY 65%
-     15 JNJ BUY 65%
-     15 CRM BUY 70%
-     12 SMCI BUY 70%
-     12 SBUX BUY 65%
-     11 ARM BUY 70%
-      9 ADBE BUY 70%
-      8 SOFI BUY 65%
-      8 ALV BUY 65%
-      5 PYPL BUY 65%
-      5 MPC BUY 65%
-      4 NVDA BUY 75%
-      3 NKE BUY 65%
-      3 MS BUY 65%
-      3 LRCX BUY 70%
-      3 C BUY 65%
-      2 VLO BUY 70%
-      2 PSX BUY 70%
+      1 MRK BUY 65%
+      1 HOOD BUY 70%
+      1 GOOGL BUY 65%
+      1 COIN BUY 65%
+      1 ABBV BUY 65%
 --- qué pasó con ellas:
-    907 [AutoExecute] USDJPY → skip: precio EODHD forex no disponible
-    907 [AutoExecute] USDCHF → skip: precio EODHD forex no disponible
-    907 [AutoExecute] USDCAD → skip: precio EODHD forex no disponible
-    907 [AutoExecute] GBPUSD → skip: precio EODHD forex no disponible
-    907 [AutoExecute] EURUSD → skip: precio EODHD forex no disponible
-    907 [AutoExecute] AUDUSD → skip: precio EODHD forex no disponible
-     50   ❌ RECHAZADO: capital insuficiente — precio $X > presupuesto $X (utilizable≈$X)
-     19   ❌ RECHAZADO: posición duplicada en AENA
-     13 [Signal] AENA: BUY status=REJECTED_RISK conf=60% reason=posición duplicada en AENA
-     11 [AutoExecute] SOFI → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 106.34 USD; haría falta ≥ 133 USD)
-      9 [AutoExecute] IBE → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 46.72 EUR; haría falta ≥ 618 EUR)
-      6 [AutoExecute] REP → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 52.22 EUR; haría falta ≥ 400 EUR)
-      5 [Signal] AMS: BUY status=REJECTED_RISK conf=60% reason=posición duplicada en AMS
-      5 [Signal] AENA: BUY status=REJECTED_RISK conf=63% reason=posición duplicada en AENA
-      5 [AutoExecute] SOFI → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 94.84 USD; haría falta ≥ 133 USD)
-      5 [AutoExecute] REP → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 52.16 EUR; haría falta ≥ 400 EUR)
-      5 [AutoExecute] ITX → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 58.34 EUR; haría falta ≥ 457 EUR)
-      5 [AutoExecute] DTE → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 54.52 EUR; haría falta ≥ 1044 EUR)
-      5   ❌ RECHAZADO: posición duplicada en AMS
-      4 [AutoExecute] SOFI → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 106.25 USD; haría falta ≥ 133 USD)
-      4 [AutoExecute] SOFI → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 106.16 USD; haría falta ≥ 133 USD)
-      4 [AutoExecute] IBE → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 46.64 EUR; haría falta ≥ 583 EUR)
-      4 [AutoExecute] IBE → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 46.42 EUR; haría falta ≥ 503 EUR)
-      4 [AutoExecute] DTE → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 54.36 EUR; haría falta ≥ 1019 EUR)
-      4 [AutoExecute] DTE → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 54.08 EUR; haría falta ≥ 785 EUR)
-      3 [AutoExecute] XYZ → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 75.66 USD; haría falta ≥ 133 USD)
-      3 [AutoExecute] SOFI → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 95.16 USD; haría falta ≥ 133 USD)
-      3 [AutoExecute] SOFI → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 94.92 USD; haría falta ≥ 133 USD)
-      3 [AutoExecute] SOFI → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 94.72 USD; haría falta ≥ 133 USD)
-      3 [AutoExecute] SOFI → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 64.08 USD; haría falta ≥ 133 USD)
-      3 [AutoExecute] SOFI → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 106.06 USD; haría falta ≥ 133 USD)
-      3 [AutoExecute] SCHW → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 91.38 USD; haría falta ≥ 133 USD)
-      3 [AutoExecute] SCHW → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 91.29 USD; haría falta ≥ 133 USD)
-      3 [AutoExecute] REP → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 52.30 EUR; haría falta ≥ 400 EUR)
-      3 [AutoExecute] IBE → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 46.68 EUR; haría falta ≥ 600 EUR)
-      3 [AutoExecute] IBE → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 46.50 EUR; haría falta ≥ 530 EUR)
-      3 [AutoExecute] IBE → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 46.34 EUR; haría falta ≥ 479 EUR)
-      3 [AutoExecute] DTE → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 54.20 EUR; haría falta ≥ 871 EUR)
-      2 [CryptoPermission] account=U24225949 code=460 granted=false msg=No trading permissions.
-      2 [AutoExecute] XYZ → skip (coste): comisiones ida+vuelta N% > N% del importe (orden 75.88 USD; haría falta ≥ 133 USD)
+    669 [AutoExecute] USDJPY → skip: precio EODHD forex no disponible
+    669 [AutoExecute] USDCHF → skip: precio EODHD forex no disponible
+    669 [AutoExecute] USDCAD → skip: precio EODHD forex no disponible
+    669 [AutoExecute] GBPUSD → skip: precio EODHD forex no disponible
+    669 [AutoExecute] EURUSD → skip: precio EODHD forex no disponible
+    669 [AutoExecute] AUDUSD → skip: precio EODHD forex no disponible
+      1 [AutoExecute] MRVL → skip (timeout IBKR)
+      1 [AutoExecute] LRCX → skip (timeout IBKR)
+      1 [AutoExecute] KLAC → skip (timeout IBKR)
+      1 [AutoExecute] GS → skip (timeout IBKR)
+      1 [AutoExecute] ARM → skip (timeout IBKR)
 --- estrategias que más rechazan (motivo HOLD):
-   7047 ninguna señal (USA_REGULAR)
-   2070 ninguna señal (EUROPE)
-    892 ninguna señal (USA_OPEN)
-    453 skip (coste)
-    392 ninguna señal (EUROPE_OPEN)
-     18 skip (timeout IBKR)
-      7 skip (ya subió 5.5% > 5%)
-      4 skip (ya subió 5.4% > 5%)
-      4 skip (ya subió 5.1% > 5%)
-      3 skip (ya subió 7.1% > 5%)
-      3 skip (ya subió 6.0% > 5%)
-      3 skip (ya subió 5.8% > 5%)
-      2 skip (ya subió 6.9% > 5%)
-      2 skip (ya subió 6.8% > 5%)
-      2 skip (ya subió 5.9% > 5%)
+     23 ninguna señal (USA_PREMARKET)
+      5 skip (timeout IBKR)
+      1 skip (ya subió 6.9% > 5%)
 --- preparación ---
 líneas clave: 7
 256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)

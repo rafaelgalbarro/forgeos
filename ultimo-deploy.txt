@@ -1,31 +1,30 @@
 
 === COMPROBACIONES PREVIAS ===
-Desplegando a9b442b IB: diagnostico del efectivo por divisa
+Desplegando 077b4fd IB: el efectivo por divisa llega como $LEDGER-CashBalance
 
 === COPIA DE ESTADO Y ACTUALIZACIÓN ===
-estado copiado en /root/forgeos-state-20261223-123532 (sin caché)
-Updating 0939100..a9b442b
+estado copiado en /root/forgeos-state-20261223-124040 (sin caché)
+Updating a9b442b..077b4fd
 Fast-forward
- deploy/remote/forgeos-remote.sh  |  1 +
- lib/trading/ibkr-data.ts         |  3 ++-
- services/ibkr-broker/app/main.py | 14 +++++++++++++-
- 3 files changed, 16 insertions(+), 2 deletions(-)
-script remoto actualizado
+ services/ibkr-broker/app/main.py               |  8 +++++---
+ services/ibkr-broker/tests/test_ledger_cash.py | 15 +++++++++++++++
+ 2 files changed, 20 insertions(+), 3 deletions(-)
+ create mode 100644 services/ibkr-broker/tests/test_ledger_cash.py
 
 === TESTS DEL BROKER ===
-......................                                                   [100%]
-22 passed in 0.56s
+.......................                                                  [100%]
+23 passed in 0.60s
 
 === BUILD ===
 procesos MT5 antes: terminal=2 puente=1 wine=5
-Mem:            7746        2968         677          24        4433        4777
+Mem:            7746        3330        1389          24        3359        4415
 Swap:           4095         747        3348
      0 MB COMMAND
-   703 MB java
-   642 MB node
-   329 MB next-server
+   763 MB node
+   704 MB java
+   464 MB next-server
    154 MB chromium
-   140 MB chromium
+   141 MB chromium
 
 up to date in 1s
    Generating static pages (153/204) 

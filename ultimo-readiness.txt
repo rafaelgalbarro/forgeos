@@ -115,7 +115,7 @@ IBKR_CONNECT_TIMEOUT_SECONDS=30
 {
   "dayKey": "2026-12-23",
   "dayStartCapital": 72.6113,
-  "dayPnl": -0.17419999999999902,
+  "dayPnl": -0.15109999999999957,
   "exitsOnly": false,
   "dailyLimitHit": false
 }
@@ -124,9 +124,9 @@ IBKR_CONNECT_TIMEOUT_SECONDS=30
 señales registradas=92 cerradas=92 mejoraron=72 → listo=True (requiere ≥20 cerradas y mayoría mejorando)
 
 === CUENTAS IBKR (efectivo y posiciones) ===
-U15513057 base= EUR NAV= 349.24 Disponible= 234.99 USD= None EUR= None
-U24225949 base= EUR NAV= 131.03 Disponible= 97.16 USD= None EUR= None
-18|ibkr-br | 12:39:56 [ibkr-broker] WARNING CASH BY CURRENCY missing: ledger end=True rows=75 tags=['$LEDGER-Currency/EUR', '$LEDGER-CashBalance/EUR', '$LEDGER-TotalCashBalance/EUR', '$LEDGER-AccruedCash/EUR', '$LEDGER-StockMarketValue/EUR', '$LEDGER-OptionMarketValue/EUR', '$LEDGER-FutureOptionValue/EUR', '$LEDGER-FuturesPNL/EUR', '$LEDGER-NetLiquidationByCurrency/EUR', '$LEDGER-UnrealizedPnL/EUR', '$LEDGER-RealizedPnL/EUR', '$LEDGER-ExchangeRate/EUR', '$LEDGER-FundValue/EUR', '$LEDGER-NetDividend/EUR', '$LEDGER-MutualFundValue/EUR', '$LEDGER-MoneyMarketFundValue/EUR', '$LEDGER-CorporateBondValue/EUR', '$LEDGER-TBondValue/EUR', '$LEDGER-TBillValue/EUR', '$LEDGER-WarrantValue/EUR', '$LEDGER-FxCashBalance/EUR', '$LEDGER-AccountOrGroup/EUR', '$LEDGER-RealCurrency/EUR', '$LEDGER-IssuerOptionValue/EUR', '$LEDGER-Cryptocurrency/EUR', '$LEDGER-Currency/USD', '$LEDGER-CashBalance/USD', '$LEDGER-TotalCashBalance/USD', '$LEDGER-AccruedCash/USD', '$LEDGER-StockMarketValue/USD', '$LEDGER-OptionMarketValue/USD', '$LEDGER-FutureOptionValue/USD', '$LEDGER-FuturesPNL/USD', '$LEDGER-NetLiquidationByCurrency/USD', '$LEDGER-UnrealizedPnL/USD', '$LEDGER-RealizedPnL/USD', '$LEDGER-ExchangeRate/USD', '$LEDGER-FundValue/USD', '$LEDGER-NetDividend/USD', '$LEDGER-MutualFundValue/USD', '$LEDGER-MoneyMarketFundValue/USD', '$LEDGER-CorporateBondValue/USD', '$LEDGER-TBondValue/USD', '$LEDGER-TBillValue/USD', '$LEDGER-WarrantValue/USD', '$LEDGER-FxCashBalance/USD', '$LEDGER-AccountOrGroup/USD', '$LEDGER-
+U15513057 base= EUR NAV= 349.20 Disponible= 234.93 USD= None EUR= None
+U24225949 base= EUR NAV= 130.99 Disponible= 97.14 USD= None EUR= None
+18|ibkr-br | 12:44:42 [ibkr-broker] WARNING CASH BY CURRENCY missing: ledger end=True rows=75 tags=['All/$LEDGER-CashBalance/EUR', 'All/$LEDGER-TotalCashBalance/EUR', 'All/$LEDGER-FxCashBalance/EUR', 'All/$LEDGER-CashBalance/USD', 'All/$LEDGER-TotalCashBalance/USD', 'All/$LEDGER-FxCashBalance/USD', 'All/$LEDGER-CashBalance/BASE', 'All/$LEDGER-TotalCashBalance/BASE', 'All/$LEDGER-FxCashBalance/BASE'] updates=['$LEDGER-AccruedCash/BASE/True', '$LEDGER-AccruedCash/EUR/True', '$LEDGER-AccruedCash/USD/True', '$LEDGER-CashBalance/BASE/True', '$LEDGER-CashBalance/EUR/True', '$LEDGER-CashBalance/USD/True', '$LEDGER-FxCashBalance/BASE/True', '$LEDGER-FxCashBalance/EUR/True', '$LEDGER-FxCashBalance/USD/True', '$LEDGER-TotalCashBalance/BASE/True', '$LEDGER-TotalCashBalance/EUR/True', '$LEDGER-TotalCashBalance/USD/True', 'AccruedCash/EUR/True', 'SettledCashByDate-S/BASE/True', 'SettledCashByDate-S/EUR/True', 'SettledCashByDate-S/USD/True', 'SettledCashByDate/BASE/True', 'SettledCashByDate/EUR/True', 'SettledCashByDate/USD/True', 'TotalCashValue-S/EUR/True', 'TotalCashValue/EUR/True'] errors=[{'reqId': -1, 'code': 2158, 'message': 'Sec-def data farm connection is OK:secdefuk', 'advanced': '', 'errorTime': 1798029781092}, {'reqId': 9201, 'code': 2188, 'message': 'Up-to-the-second historical data requires additional subscription for the API.', 'advanced': '', 'errorTime': 1798029796725}, {'reqId': -1, 'code': 2100, 'message': 'API client has been unsubscribed from account data.', 'advanced'
    U24225949 HYDC 2.0 USD coste= 2.0243
    U15513057 GNLN 0.25 USD coste= 42.696
    U15513057 CGBSF 2000.0 USD coste= 0.079049
@@ -141,30 +141,6 @@ U24225949 base= EUR NAV= 131.03 Disponible= 97.16 USD= None EUR= None
 === BROKER: último error de Python (Traceback) ===
 
 === ACCIONES: decisiones recientes del ciclo ===
-11|forgeos | [AutoExecute] FER → skip (coste): comisiones ida+vuelta 10.36% > 1.50% del importe (orden 57.94 EUR; haría falta ≥ 400 EUR)
-11|forgeos |   ✅ APROBADO para ejecución
-11|forgeos | [AutoExecute] BAS → skip (coste): comisiones ida+vuelta 11.85% > 1.50% del importe (orden 50.63 EUR; haría falta ≥ 400 EUR)
-11|forgeos |   ✅ APROBADO para ejecución
-11|forgeos | [AutoExecute] INGA → skip (coste): comisiones ida+vuelta 7.31% > 1.50% del importe (orden 82.11 EUR; haría falta ≥ 400 EUR)
-11|forgeos |   ✅ APROBADO para ejecución
-11|forgeos | [AutoExecute] PHIA → skip (coste): comisiones ida+vuelta 7.39% > 1.03% del importe (orden 81.24 EUR; haría falta ≥ 580 EUR)
-11|forgeos |   ✅ APROBADO para ejecución
-11|forgeos | [AutoExecute] BNP → skip (coste): comisiones ida+vuelta 6.27% > 1.50% del importe (orden 95.71 EUR; haría falta ≥ 400 EUR)
-11|forgeos | [Cycle/stocks] STOCKS_EXECUTION_PREMARKET=true — live-ready: 72/92 premarket improved vs open entry
-11|forgeos |   ❌ RECHAZADO: capital insuficiente — precio $206.38 > presupuesto $203.06 (utilizable≈$253.82)
-11|forgeos |   ✅ APROBADO para ejecución
-11|forgeos |   ✅ APROBADO para ejecución
-11|forgeos | [ProStrategy] MSTR: skip (ya subió 7.5% > 5%)
-11|forgeos | [Cycle/stocks] STOCKS_EXECUTION_PREMARKET=true — live-ready: 72/92 premarket improved vs open entry
-11|forgeos |   ❌ RECHAZADO: posición duplicada en AENA
-11|forgeos |   ✅ APROBADO para ejecución
-11|forgeos | [AutoExecute] SAN → skip (coste): comisiones ida+vuelta 7.01% > 1.50% del importe (orden 85.65 EUR; haría falta ≥ 400 EUR)
-11|forgeos |   ✅ APROBADO para ejecución
-11|forgeos | [AutoExecute] BBVA → skip (coste): comisiones ida+vuelta 6.89% > 1.50% del importe (orden 87.12 EUR; haría falta ≥ 400 EUR)
-11|forgeos |   ✅ APROBADO para ejecución
-11|forgeos | [AutoExecute] IBE → skip (coste): comisiones ida+vuelta 8.39% > 1.50% del importe (orden 71.55 EUR; haría falta ≥ 400 EUR)
-11|forgeos |   ✅ APROBADO para ejecución
-11|forgeos | [AutoExecute] ITX → skip (coste): comisiones ida+vuelta 10.07% > 0.59% del importe (orden 59.58 EUR; haría falta ≥ 1012 EUR)
 11|forgeos |   ✅ APROBADO para ejecución
 11|forgeos | [AutoExecute] AMS → skip (coste): comisiones ida+vuelta 9.49% > 1.50% del importe (orden 63.22 EUR; haría falta ≥ 400 EUR)
 11|forgeos |   ✅ APROBADO para ejecución
@@ -181,18 +157,42 @@ U24225949 base= EUR NAV= 131.03 Disponible= 97.16 USD= None EUR= None
 11|forgeos | [AutoExecute] BNP → skip (coste): comisiones ida+vuelta 6.27% > 1.50% del importe (orden 95.63 EUR; haría falta ≥ 400 EUR)
 11|forgeos | [Cycle/stocks] STOCKS_EXECUTION_PREMARKET=true — live-ready: 72/92 premarket improved vs open entry
 11|forgeos | [ProStrategy] MSTR: skip (ya subió 7.4% > 5%)
+11|forgeos | [Cycle/stocks] STOCKS_EXECUTION_PREMARKET=true — live-ready: 72/92 premarket improved vs open entry
+11|forgeos |   ✅ APROBADO para ejecución
+11|forgeos | [AutoExecute] IBE → skip (coste): comisiones ida+vuelta 8.39% > 1.50% del importe (orden 71.52 EUR; haría falta ≥ 400 EUR)
+11|forgeos |   ❌ RECHAZADO: posición duplicada en AENA
+11|forgeos |   ✅ APROBADO para ejecución
+11|forgeos | [AutoExecute] ITX → skip (coste): comisiones ida+vuelta 10.07% > 0.58% del importe (orden 59.60 EUR; haría falta ≥ 1032 EUR)
+11|forgeos |   ✅ APROBADO para ejecución
+11|forgeos | [AutoExecute] BBVA → skip (coste): comisiones ida+vuelta 6.89% > 1.50% del importe (orden 87.12 EUR; haría falta ≥ 400 EUR)
+11|forgeos |   ✅ APROBADO para ejecución
+11|forgeos | [AutoExecute] AMS → skip (coste): comisiones ida+vuelta 9.48% > 1.50% del importe (orden 63.28 EUR; haría falta ≥ 400 EUR)
+11|forgeos |   ✅ APROBADO para ejecución
+11|forgeos | [AutoExecute] SAN → skip (coste): comisiones ida+vuelta 7.01% > 1.50% del importe (orden 85.58 EUR; haría falta ≥ 400 EUR)
+11|forgeos |   ✅ APROBADO para ejecución
+11|forgeos | [AutoExecute] IAG → skip (coste): comisiones ida+vuelta 6.77% > 1.50% del importe (orden 88.64 EUR; haría falta ≥ 400 EUR)
+11|forgeos |   ✅ APROBADO para ejecución
+11|forgeos | [AutoExecute] FER → skip (coste): comisiones ida+vuelta 10.35% > 1.50% del importe (orden 57.96 EUR; haría falta ≥ 400 EUR)
+11|forgeos |   ✅ APROBADO para ejecución
+11|forgeos | [AutoExecute] BAS → skip (coste): comisiones ida+vuelta 11.85% > 1.50% del importe (orden 50.64 EUR; haría falta ≥ 400 EUR)
+11|forgeos |   ✅ APROBADO para ejecución
+11|forgeos | [AutoExecute] INGA → skip (coste): comisiones ida+vuelta 7.31% > 1.50% del importe (orden 82.05 EUR; haría falta ≥ 400 EUR)
+11|forgeos |   ✅ APROBADO para ejecución
+11|forgeos | [AutoExecute] PHIA → skip (coste): comisiones ida+vuelta 7.38% > 1.50% del importe (orden 81.30 EUR; haría falta ≥ 400 EUR)
+11|forgeos |   ✅ APROBADO para ejecución
+11|forgeos | [AutoExecute] BNP → skip (coste): comisiones ida+vuelta 6.27% > 1.50% del importe (orden 95.64 EUR; haría falta ≥ 400 EUR)
 
 === ACCIONES: resumen de ciclos ===
-11|forgeos | [ProStrategy] BAC: US_LISTED 07:37 America/New_York usPhase=PRE_MARKET strategyPhase=USA_PREMARKET forge=PRE_MARKET eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA]
-11|forgeos | [ProStrategy] MRVL: US_LISTED 07:37 America/New_York usPhase=PRE_MARKET strategyPhase=USA_PREMARKET forge=PRE_MARKET eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA]
-11|forgeos | [ProStrategy] BLK: US_LISTED 07:37 America/New_York usPhase=PRE_MARKET strategyPhase=USA_PREMARKET forge=PRE_MARKET eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA]
-11|forgeos | [ProStrategy] SCHW: US_LISTED 07:37 America/New_York usPhase=PRE_MARKET strategyPhase=USA_PREMARKET forge=PRE_MARKET eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA]
-11|forgeos | [ProStrategy] C: US_LISTED 07:37 America/New_York usPhase=PRE_MARKET strategyPhase=USA_PREMARKET forge=PRE_MARKET eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA]
-11|forgeos | [ProStrategy] V: US_LISTED 07:37 America/New_York usPhase=PRE_MARKET strategyPhase=USA_PREMARKET forge=PRE_MARKET eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA]
-11|forgeos | [ProStrategy] HOOD: US_LISTED 07:37 America/New_York usPhase=PRE_MARKET strategyPhase=USA_PREMARKET forge=PRE_MARKET eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA]
-11|forgeos | [ProStrategy] UNH: US_LISTED 07:37 America/New_York usPhase=PRE_MARKET strategyPhase=USA_PREMARKET forge=PRE_MARKET eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA]
-11|forgeos | [ProStrategy] JNJ: US_LISTED 07:37 America/New_York usPhase=PRE_MARKET strategyPhase=USA_PREMARKET forge=PRE_MARKET eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA]
-11|forgeos | [Cycle/stocks] ✅ 68 results, pending=0 phase=PRE_MARKET
+11|forgeos | [ProStrategy] ASML: EU_LOCAL Amsterdam/AEB 13:40 Europe/Amsterdam open=true usPhase=PRE_MARKET forge=PRE_MARKET eligible=[EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION]
+11|forgeos | [ProStrategy] INGA: EU_LOCAL Amsterdam/AEB 13:40 Europe/Amsterdam open=true usPhase=PRE_MARKET forge=PRE_MARKET eligible=[EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION]
+11|forgeos | [ProStrategy] ADYEN: EU_LOCAL Amsterdam/AEB 13:40 Europe/Amsterdam open=true usPhase=PRE_MARKET forge=PRE_MARKET eligible=[EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION]
+11|forgeos | [ProStrategy] PHIA: EU_LOCAL Amsterdam/AEB 13:40 Europe/Amsterdam open=true usPhase=PRE_MARKET forge=PRE_MARKET eligible=[EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION]
+11|forgeos | [ProStrategy] MC: EU_LOCAL Paris/SBF 13:40 Europe/Paris open=true usPhase=PRE_MARKET forge=PRE_MARKET eligible=[EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION]
+11|forgeos | [ProStrategy] OR: EU_LOCAL Paris/SBF 13:40 Europe/Paris open=true usPhase=PRE_MARKET forge=PRE_MARKET eligible=[EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION]
+11|forgeos | [ProStrategy] TTE: EU_LOCAL Paris/SBF 13:40 Europe/Paris open=true usPhase=PRE_MARKET forge=PRE_MARKET eligible=[EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION]
+11|forgeos | [ProStrategy] AIR: EU_LOCAL Paris/SBF 13:40 Europe/Paris open=true usPhase=PRE_MARKET forge=PRE_MARKET eligible=[EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION]
+11|forgeos | [ProStrategy] BNP: EU_LOCAL Paris/SBF 13:40 Europe/Paris open=true usPhase=PRE_MARKET forge=PRE_MARKET eligible=[EU_APERTURA_BREAKOUT,EU_EMA21_PULLBACK,EU_TREND_CONTINUATION]
+11|forgeos | [Cycle/stocks] ✅ 30 results, pending=0 phase=PRE_MARKET
 
 === SCHEDULER ===
 17|forgeos | [Scheduler] stocks/scan error: fetch failed
@@ -200,9 +200,9 @@ U24225949 base= EUR NAV= 131.03 Disponible= 97.16 USD= None EUR= None
 17|forgeos | [Scheduler] stocks/in-play error: fetch failed
 17|forgeos | [Scheduler] stocks/scan error: fetch failed
 17|forgeos | [Scheduler] Error en ciclo: fetch failed
+17|forgeos | [Scheduler] Error en ciclo: fetch failed
 17|forgeos | [Scheduler] stocks/in-play error: fetch failed
 17|forgeos | [Scheduler] stocks/scan error: fetch failed
-17|forgeos | [Scheduler] Error en ciclo: fetch failed
 17|forgeos | [Scheduler] Error en ciclo: fetch failed
 17|forgeos | [Scheduler] stocks/in-play error: fetch failed
 17|forgeos | [Scheduler] stocks/scan error: fetch failed
@@ -212,21 +212,21 @@ U24225949 base= EUR NAV= 131.03 Disponible= 97.16 USD= None EUR= None
 17|forgeos | [Scheduler] Error en ciclo: fetch failed
 
 === CRIPTO: motor ===
-2026-12-23 12:34:13 +00:00: [Kraken/Futures] cycle margin=72.4331 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=2 orders=0 shadow=0 held=[PF_ADAUSD:RS_VS_BTC_1H_SHORT:stop_0.60%<0.6% | PF_LTCUSD:RS_VS_BTC_1H_SHORT:stop_
-2026-12-23 12:34:14 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=2 orders=0 held=2 6668ms
-2026-12-23 12:35:13 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=0 orders=0 held=0 5835ms
-2026-12-23 12:36:13 +00:00: [Kraken/Futures] cycle margin=72.4344 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 shadow=0 held=[PF_ADAUSD:RS_VS_BTC_1H_SHORT:stop_0.58%<0.6%]
-2026-12-23 12:36:14 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 held=1 6418ms
-2026-12-23 12:37:14 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=1 orders=0 held=0 6790ms
-2026-12-23 12:37:42 +00:00: [CryptoEngine] arranque pid=1540146 venue=futures analysis=60000ms exits=5s
-2026-12-23 12:37:55 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 held=0 12845ms
-2026-12-23 12:39:02 +00:00: [Kraken/Futures] cycle margin=72.4371 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 shadow=0 held=[PF_LTCUSD:RS_VS_BTC_1H_SHORT:stop_0.38%<0.6%]
-2026-12-23 12:39:02 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 held=1 6459ms
-2026-12-23 12:20:46 +00:00: (Use `node --trace-warnings ...` to show where the warning was created)
-2026-12-23 12:30:55 +00:00: (node:1537961) ExperimentalWarning: SQLite is an experimental feature and might change at any time
-2026-12-23 12:30:55 +00:00: (Use `node --trace-warnings ...` to show where the warning was created)
+2026-12-23 12:40:02 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 held=1 6064ms
+2026-12-23 12:41:02 +00:00: [Kraken/Futures] cycle margin=72.4480 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 shadow=0 held=[PF_LTCUSD:RS_VS_BTC_1H_SHORT:stop_0.41%<0.6%]
+2026-12-23 12:41:02 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 held=1 6359ms
+2026-12-23 12:42:03 +00:00: [Kraken/Futures] cycle margin=72.4520 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 shadow=0 held=[PF_LTCUSD:RS_VS_BTC_1H_SHORT:stop_0.41%<0.6%]
+2026-12-23 12:42:03 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 held=1 6909ms
+2026-12-23 12:42:53 +00:00: [CryptoEngine] arranque pid=1541558 venue=futures analysis=60000ms exits=5s
+2026-12-23 12:43:06 +00:00: [Kraken/Futures] cycle margin=72.4575 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=2 orders=0 shadow=1 held=[PF_NEARUSD:LIQUIDITY_SWEEP_15M_SHORT:stop_0.27%<0.6%]
+2026-12-23 12:43:06 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=2 orders=0 held=1 12776ms
+2026-12-23 12:44:13 +00:00: [Kraken/Futures] cycle margin=72.4602 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=2 orders=0 shadow=1 held=[PF_NEARUSD:LIQUIDITY_SWEEP_15M_SHORT:stop_0.28%<0.6%]
+2026-12-23 12:44:13 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=2 orders=0 held=1 6633ms
 2026-12-23 12:37:42 +00:00: (node:1540146) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 2026-12-23 12:37:42 +00:00: (Use `node --trace-warnings ...` to show where the warning was created)
+2026-12-23 12:40:41 +00:00: [CryptoJournal] read failed: Unterminated string in JSON at position 42 (line 1 column 43)
+2026-12-23 12:42:53 +00:00: (node:1541558) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-12-23 12:42:53 +00:00: (Use `node --trace-warnings ...` to show where the warning was created)
 --- preparación ---
 líneas clave: 7
 256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)

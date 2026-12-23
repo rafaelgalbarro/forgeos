@@ -519,10 +519,11 @@ export async function fetchTradingOpenSymbols(): Promise<string[]> {
 async function fetchTradingOpenSymbolsLive(): Promise<string[]> {
   try {
     const positions = await ibkrServiceFetch<
-      Array<{ symbol?: string; position?: number }>
+      Array<{ symbol?: string; position?: number; secType?: string }>
     >("/api/ibkr/positions");
     if (!Array.isArray(positions)) return [];
     return positions
+      .filter((p) => String(p.secType ?? "").toUpperCase() !== "CASH") // converted currency is not a stock
       .filter((p) => typeof p.position === "number" && Math.abs(p.position) > 0)
       .map((p) => (p.symbol ?? "").toUpperCase())
       .filter(Boolean);

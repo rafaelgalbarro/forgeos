@@ -257,6 +257,7 @@ for acct, tags in (d or {}).items():
     g = lambda k: (tags.get(k) or {}).get("value")
     c = lambda k: (tags.get(k) or {}).get("currency")
     print(acct, "base=", c("NetLiquidation"), "NAV=", g("NetLiquidation"), "Disponible=", g("AvailableFunds"), "USD=", g("CashBalance_USD"), "EUR=", g("CashBalance_EUR"))'
+  pm2 logs ibkr-broker --lines 400 --nostream 2>&1 | grep "CASH BY CURRENCY" | tail -1 | cut -c1-1500
   curl -s --max-time 20 http://localhost:8002/api/ibkr/positions -H "X-Internal-API-Key: $API_KEY" | python3 -c '
 import sys, json
 try: rows = json.load(sys.stdin)

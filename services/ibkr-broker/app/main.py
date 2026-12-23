@@ -401,6 +401,9 @@ class IBKRClient(EWrapper, EClient):
         self.positions_data: list[dict[str, Any]] = []
         self.orders_data: list[dict[str, Any]] = []
         self.ledger_done = threading.Event()
+        self.ledger_rows = 0
+        self.ledger_tags: list[str] = []
+        self.updates_tags: set[str] = set()
         self.account_done = threading.Event()
         self._account_lock = threading.Lock()
         self._acct_update_done: dict[str, threading.Event] = {}
@@ -528,6 +531,9 @@ class IBKRClient(EWrapper, EClient):
 
     def accountSummary(self, reqId, account, tag, value, currency) -> None:
         if reqId == 9102:
+            self.ledger_rows += 1
+            if len(self.ledger_tags) < 60:
+                self.ledger_tags.append(f"{tag}/{currency}")
             # $LEDGER rows repeat NetLiquidation/PnL per currency: keep only the cash balances
             cur = str(currency or "").upper()
             if tag == "CashBalance" and cur and cur != "BASE":
@@ -548,6 +554,8 @@ class IBKRClient(EWrapper, EClient):
         self.account_done.set()
 
     def updateAccountValue(self, key, val, currency, accountName) -> None:
+        if "Cash" in str(key):
+            self.updates_tags.add(f"{key}/{currency}/{bool(accountName)}")
         wanted = {
             "NetLiquidation",
             "TotalCashValue",
@@ -877,8 +885,9 @@ class IBKRClient(EWrapper, EClient):
             self.cancelAccountSummary(9101)
             # cash per currency (23/12: USD bought in the EUR account were invisible to the sizing)
             self.ledger_done.clear()
+            self.ledger_rows, self.ledger_tags = 0, []
             self.reqAccountSummary(9102, "All", "$LEDGER:ALL")
-            self.ledger_done.wait(5)
+            got = self.ledger_done.wait(5)
             self.cancelAccountSummary(9102)
             for account in self._known_accounts():
                 tags_for = self.account_data.get(account) or {}
@@ -887,6 +896,9 @@ class IBKRClient(EWrapper, EClient):
                 # Always refresh CashBalance_USD/EUR via account updates when missing
                 elif "CashBalance_USD" not in tags_for and "CashBalance_EUR" not in tags_for:
                     self._fill_account_via_updates(account)
+            if not any("CashBalance_" in k for t in self.account_data.values() for k in t):
+                log.warning("CASH BY CURRENCY missing: ledger end=%s rows=%s tags=%s updates=%s errors=%s",
+                            got, self.ledger_rows, self.ledger_tags, sorted(self.updates_tags)[:60], self.errors[-3:])
             return self.account_data
 
     def positions(self) -> list[dict[str, Any]]:

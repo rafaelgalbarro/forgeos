@@ -78,37 +78,37 @@ Starting Gateway with this command:
 2026-12-23 09:47:50:352 IBC: Starting Gateway
 
 === HISTORIAL DE CONEXIÓN DEL BROKER (pm2 ibkr-broker) ===
-18|ibkr-br | 09:58:12 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 09:58:30 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 09:58:48 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 09:59:01 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 09:59:06 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 09:59:24 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 09:59:42 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 10:00:00 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 10:00:01 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 10:00:15 [ibkr-broker] WARNING [AutoReconnect] Intento 1/3 reconectando IBKR...
-18|ibkr-br | 10:00:15 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 10:00:18 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 10:00:36 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 10:00:46 [ibkr-broker] WARNING [AutoReconnect] gateway ib-gateway en inicio de sesión (esperando aprobación 2FA en el móvil (12 min)) — no se reinicia
-18|ibkr-br | 10:00:54 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 10:01:01 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 10:01:12 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 10:01:30 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 10:01:48 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 10:02:01 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 10:02:06 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 10:03:01 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 10:04:01 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 10:05:01 [ibapi.client] WARNING Disconnected; resetting connection
-18|ibkr-br | 10:05:46 [ibkr-broker] WARNING [AutoReconnect] Intento 1/3 reconectando IBKR...
+18|ibkr-br | INFO:     127.0.0.1:44330 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:33988 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:57508 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:55990 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:42110 - "GET /api/ibkr/positions HTTP/1.1" 503 Service Unavailable
+18|ibkr-br | INFO:     127.0.0.1:60246 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:41102 - "GET /api/ibkr/positions HTTP/1.1" 503 Service Unavailable
+18|ibkr-br | INFO:     127.0.0.1:37026 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:50550 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:59692 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:50376 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:47110 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:34316 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:57508 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:58112 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:37650 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:46460 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:41548 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:44874 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:42344 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:44858 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:34702 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:37188 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:36944 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:41102 - "POST /api/ibkr/connect HTTP/1.1" 200 OK
 
 === LAUNCHER.LOG tras el último reinicio diario (sin credenciales) ===
 total 1524
 drwxr-xr-x  4 1000 1000   4096 2026-12-23_10:05 .
-drwx------ 18 root root  12288 2026-12-23_09:44 ..
-drwxr-xr-x  2 1000 1000   4096 2026-12-23_10:05 iibpdahdkamdblnmllagdjehpkpmboaimkalppmn
+drwx------ 18 root root  12288 2026-12-23_12:28 ..
+drwxr-xr-x  2 1000 1000   4096 2026-12-23_12:23 iibpdahdkamdblnmllagdjehpkpmboaimkalppmn
 drwxr-xr-x  2 1000 1000   4096 2026-12-21_04:30 jars
 -rw-r--r--  1 1000 1000    610 2026-12-23_10:05 jts.ini
 -rw-r--r--  1 1000 1000 369690 2026-12-20_18:19 launcher.20261220.log

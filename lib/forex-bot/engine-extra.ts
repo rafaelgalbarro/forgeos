@@ -358,7 +358,7 @@ export async function runExtraStrategies(ctx: ExtraCtx): Promise<number> {
     const recentStop = coolH > 0 && ctx.trades.some((t) => t.mode !== "shadow" && t.instrument === a.instrument && t.exitReason === "SL" && t.closedAt && Date.now() - Date.parse(t.closedAt) < coolH * 3600_000);
     if (real && sameInstReal) ctx.notes.push(`${a.id}: ya hay posición real en ${a.instrument}`);
     else if (real && recentStop) ctx.notes.push(`${a.id}: espera tras stop en ${a.instrument}`);
-    const mode: Mode = real && !sameInstReal && !recentStop && realOpen < fxMaxPositions() ? ctx.mode : "shadow";
+    let mode: Mode = real && !sameInstReal && !recentStop && realOpen < fxMaxPositions() ? ctx.mode : "shadow";
     let lots: number | null = null;
     let units = 0;
     let riskAcc = 0;
@@ -372,7 +372,9 @@ export async function runExtraStrategies(ctx: ExtraCtx): Promise<number> {
         minLotMaxRiskPct: fxMinLotMaxRiskPct(),
       });
       if (!s.ok) {
-        if (mode !== "shadow") { ctx.notes.push(`${a.id}: ${s.reason}`); continue; }
+        // 23/12: the minimum lot does not fit the account (DE30: ~7 € on 61 €) → no real order, but the
+        // trade is still recorded in simulation (it used to vanish from the strategy's record)
+        if (mode !== "shadow") { ctx.notes.push(`${a.id}: ${s.reason} — queda en simulación`); mode = "shadow"; }
       } else { lots = s.lots; units = Math.round(s.lots * i.contract_size); riskAcc = s.riskAccount; }
     }
     const trade: FxTrade = {

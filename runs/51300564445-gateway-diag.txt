@@ -1,0 +1,167 @@
+
+=== CONTENEDOR ===
+estado=running reinicios=0 inicio=2026-12-20T17:27:16.485760906Z salud= politica=always
+TRADING_MODE=live
+
+=== EVENTOS IBC (últimas 3000 líneas) ===
+2026-12-20 18:11:50:708 IBC: Duration since login: 501 seconds
+2026-12-20 18:11:50:708 IBC: Re-login after second factor authentication timeout in 5 second
+2026-12-20 18:11:55:800 IBC: Login attempt: 4
+2026-12-20 18:13:24:272 IBC: detected dialog entitled: Second Factor Authentication; event=Opened
+2026-12-20 18:13:24:272 IBC: Second Factor Authentication initiated
+2026-12-20 18:16:54:707 IBC: detected dialog entitled: Second Factor Authentication; event=Closed
+2026-12-20 18:16:54:707 IBC: Duration since login: 298 seconds
+2026-12-20 18:16:54:707 IBC: Re-login after second factor authentication timeout in 5 second
+2026-12-20 18:16:59:794 IBC: Login attempt: 5
+2026-12-20 18:16:59:983 IBC: detected dialog entitled: ** no title **; event=Opened
+2026-12-20 18:17:00:007 IBC: Too many failed login attempts. Please wait 55 seconds before attempting to re-login again.
+2026-12-20 18:17:00:010 IBC: Will re-login at 2026-12-20 18:17:58:009; login number: 6
+2026-12-20 18:17:00:090 IBC: detected dialog entitled: ** no title **; event=Closed
+2026-12-20 18:17:58:098 IBC: Login attempt: 6
+2026-12-20 18:18:24:253 IBC: detected dialog entitled: Second Factor Authentication; event=Opened
+2026-12-20 18:18:24:253 IBC: Second Factor Authentication initiated
+2026-12-20 18:19:34:012 IBC: detected dialog entitled: Second Factor Authentication; event=Closed
+2026-12-20 18:19:34:012 IBC: Duration since login: 154 seconds
+2026-12-20 18:19:34:013 IBC: If login has not completed, IBC will exit in 60 seconds
+2026-12-20 18:19:38:689 IBC: detected frame entitled: Starting application...; event=Closed
+2026-12-20 18:19:38:689 IBC: Login has completed
+2026-12-20 18:19:38:714 IBC: detected dialog entitled: Trader Workstation Configuration; event=Opened
+2026-12-20 18:19:38:716 IBC: Got config dialog from future
+2026-12-20 18:19:38:716 IBC: Got config dialog from future
+2026-12-20 18:19:38:716 IBC: Got config dialog from future
+2026-12-20 18:19:38:861 IBC: Setting Auto restart time
+2026-12-20 18:19:38:884 IBC: Auto restart time set to 04:30 AM
+2026-12-20 18:19:39:234 IBC: detected dialog entitled: IBKR Gateway; event=Opened
+2026-12-20 18:19:39:239 IBC: detected dialog entitled: Pending Tasks; event=Closed
+2026-12-20 18:19:39:621 IBC: detected dialog entitled: Login Messages; event=Opened
+2026-12-21 04:25:31:088 IBC: detected frame entitled: Exit Session Setting; event=Opened
+2026-12-21 04:30:00:192 IBC: detected dialog entitled: Restart in progress; event=Opened
+2026-12-21 04:30:00:231 IBC: detected frame entitled: Exit Session Setting; event=Closed
+IBC returned exit status 0
+Finding autorestart file
+autorestart file found at /home/ibgateway/tws_settings/iibpdahdkamdblnmllagdjehpkpmboaimkalppmn/autorestart: authentication will not be required
+AUTORESTART_OPTION is -Drestart=iibpdahdkamdblnmllagdjehpkpmboaimkalppmn
+IBC will restart shortly
+"/home/ibgateway/Jts/ibgateway/10.50.1k/jre/bin/java" --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-exports=java.base/sun.util=ALL-UNNAMED --
+    AutoRestartTime=04:30 AM
+    ExistingSessionDetectedAction=primary
+    ExitAfterSecondFactorAuthenticationTimeout=no
+    IbLoginId=***
+    ReloginAfterSecondFactorAuthenticationTimeout=yes
+    SecondFactorAuthenticationTimeout=180
+ibcsessionid = 655HCUaB
+restart = iibpdahdkamdblnmllagdjehpkpmboaimkalppmn
+2026-12-21 04:30:04:675 IBC: using default config dialog manager
+2026-12-21 04:30:04:835 IBC: Re-starting session
+2026-12-21 04:30:07:918 IBC: Getting config dialog
+2026-12-21 04:30:07:919 IBC: Creating config dialog future
+2026-12-21 04:30:07:919 IBC: Getting config dialog
+2026-12-21 04:30:07:919 IBC: Getting config dialog
+2026-12-21 04:30:07:921 IBC: Waiting for config dialog future to complete
+2026-12-21 04:30:07:921 IBC: Waiting for config dialog future to complete
+2026-12-21 04:30:09:722 IBC: detected frame entitled: IBKR Gateway; event=Opened
+2026-12-21 04:30:09:728 IBC: Invoking config dialog menu
+2026-12-21 04:30:09:745 IBC: detected frame entitled: IBKR Gateway; event=Opened
+2026-12-21 04:30:09:746 IBC: Login dialog WINDOW_OPENED: LoginState is LOGGED_OUT
+2026-12-21 04:30:09:892 IBC: detected dialog entitled: Gateway; event=Opened
+
+=== ARRANQUES DEL CONTENEDOR ===
+.> Starting IBC/IB gateway
+.> Starting IBC in live mode, with params:
+Starting IBC version  on 2026-12-20 at 17:27:16
+Starting Gateway with this command:
+2026-12-20 17:27:18:179 IBC: Starting Gateway
+Starting Gateway with this command:
+2026-12-21 04:30:04:848 IBC: Starting Gateway
+
+=== HISTORIAL DE CONEXIÓN DEL BROKER (pm2 ibkr-broker) ===
+18|ibkr-br | INFO:     127.0.0.1:50626 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:41446 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:47698 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:33504 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:56746 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:40308 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:50148 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:44330 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:33988 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:57508 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:55990 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:42110 - "GET /api/ibkr/positions HTTP/1.1" 503 Service Unavailable
+18|ibkr-br | INFO:     127.0.0.1:60246 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:41102 - "GET /api/ibkr/positions HTTP/1.1" 503 Service Unavailable
+18|ibkr-br | INFO:     127.0.0.1:37026 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:50550 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:59692 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:50376 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:47110 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:34316 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:57508 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:58112 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:37650 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:46460 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:41548 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+
+=== LAUNCHER.LOG tras el último reinicio diario (sin credenciales) ===
+total 1476
+drwxr-xr-x  4 1000 1000   4096 2026-12-23_00:00 .
+drwx------ 18 root root  12288 2026-12-20_17:27 ..
+drwxr-xr-x  2 1000 1000   4096 2026-12-21_04:30 iibpdahdkamdblnmllagdjehpkpmboaimkalppmn
+drwxr-xr-x  2 1000 1000   4096 2026-12-21_04:30 jars
+-rw-r--r--  1 1000 1000    611 2026-12-21_04:30 jts.ini
+-rw-r--r--  1 1000 1000 369690 2026-12-20_18:19 launcher.20261220.log
+-rw-r--r--  1 1000 1000 406523 2026-12-21_23:58 launcher.20261221.log
+-rw-r--r--  1 1000 1000 475584 2026-12-22_23:59 launcher.20261222.log
+-rw-r--r--  1 1000 1000 192589 2026-12-23_09:41 launcher.log
+-rw-r--r--  1 1000 1000     18 2026-12-21_04:30 loginFailFrequency.txt
+-rw-r--r--  1 1000 1000   3146 2026-12-21_04:30 xmlopt.dat
+2026-12-23 09:14:35.558 INFO  [JTS-GstatMessageMgr-24] - Sending a request to GSTAT [url=https://api.ibkr.com/v1/gstat//bulletins,data='{"p":"10501k","t":"Maintenance","tz":"Africa/Abidjan","peer":"ldc1.ibllc.com","format":"webapp
+2026-12-23 09:14:35.749 INFO  [JTS-GstatMessageMgr-24] - Received response [errorCode=204,contentLen=-1].
+2026-12-23 09:14:35.754 INFO  [JavaFX Application Thread] - GstatMessagePanel: bridge already created
+2026-12-23 09:14:35.754 INFO  [JavaFX Application Thread] - GstatMessagePanel: setup web app is done
+2026-12-23 09:17:35.749 INFO  [JTS-GstatMessageMgr-24] - Sending a request to GSTAT [url=https://api.ibkr.com/v1/gstat//bulletins,data='{"p":"10501k","t":"Maintenance","tz":"Africa/Abidjan","peer":"ldc1.ibllc.com","format":"webapp
+2026-12-23 09:17:35.888 INFO  [JTS-GstatMessageMgr-24] - Received response [errorCode=204,contentLen=-1].
+2026-12-23 09:17:35.894 INFO  [JavaFX Application Thread] - GstatMessagePanel: bridge already created
+2026-12-23 09:17:35.895 INFO  [JavaFX Application Thread] - GstatMessagePanel: setup web app is done
+2026-12-23 09:20:35.889 INFO  [JTS-GstatMessageMgr-24] - Sending a request to GSTAT [url=https://api.ibkr.com/v1/gstat//bulletins,data='{"p":"10501k","t":"Maintenance","tz":"Africa/Abidjan","peer":"ldc1.ibllc.com","format":"webapp
+2026-12-23 09:20:36.027 INFO  [JTS-GstatMessageMgr-24] - Received response [errorCode=204,contentLen=-1].
+2026-12-23 09:20:36.033 INFO  [JavaFX Application Thread] - GstatMessagePanel: bridge already created
+2026-12-23 09:20:36.033 INFO  [JavaFX Application Thread] - GstatMessagePanel: setup web app is done
+2026-12-23 09:23:36.027 INFO  [JTS-GstatMessageMgr-24] - Sending a request to GSTAT [url=https://api.ibkr.com/v1/gstat//bulletins,data='{"p":"10501k","t":"Maintenance","tz":"Africa/Abidjan","peer":"ldc1.ibllc.com","format":"webapp
+2026-12-23 09:23:36.161 INFO  [JTS-GstatMessageMgr-24] - Received response [errorCode=204,contentLen=-1].
+2026-12-23 09:23:36.166 INFO  [JavaFX Application Thread] - GstatMessagePanel: bridge already created
+2026-12-23 09:23:36.166 INFO  [JavaFX Application Thread] - GstatMessagePanel: setup web app is done
+2026-12-23 09:26:36.161 INFO  [JTS-GstatMessageMgr-24] - Sending a request to GSTAT [url=https://api.ibkr.com/v1/gstat//bulletins,data='{"p":"10501k","t":"Maintenance","tz":"Africa/Abidjan","peer":"ldc1.ibllc.com","format":"webapp
+2026-12-23 09:26:36.256 INFO  [JTS-GstatMessageMgr-24] - Received response [errorCode=204,contentLen=-1].
+2026-12-23 09:26:36.261 INFO  [JavaFX Application Thread] - GstatMessagePanel: bridge already created
+2026-12-23 09:26:36.261 INFO  [JavaFX Application Thread] - GstatMessagePanel: setup web app is done
+2026-12-23 09:29:36.256 INFO  [JTS-GstatMessageMgr-24] - Sending a request to GSTAT [url=https://api.ibkr.com/v1/gstat//bulletins,data='{"p":"10501k","t":"Maintenance","tz":"Africa/Abidjan","peer":"ldc1.ibllc.com","format":"webapp
+2026-12-23 09:29:36.417 INFO  [JTS-GstatMessageMgr-24] - Received response [errorCode=204,contentLen=-1].
+2026-12-23 09:29:36.421 INFO  [JavaFX Application Thread] - GstatMessagePanel: bridge already created
+2026-12-23 09:29:36.421 INFO  [JavaFX Application Thread] - GstatMessagePanel: setup web app is done
+2026-12-23 09:32:36.417 INFO  [JTS-GstatMessageMgr-24] - Sending a request to GSTAT [url=https://api.ibkr.com/v1/gstat//bulletins,data='{"p":"10501k","t":"Maintenance","tz":"Africa/Abidjan","peer":"ldc1.ibllc.com","format":"webapp
+2026-12-23 09:32:36.570 INFO  [JTS-GstatMessageMgr-24] - Received response [errorCode=204,contentLen=-1].
+2026-12-23 09:32:36.576 INFO  [JavaFX Application Thread] - GstatMessagePanel: bridge already created
+2026-12-23 09:32:36.576 INFO  [JavaFX Application Thread] - GstatMessagePanel: setup web app is done
+2026-12-23 09:35:36.570 INFO  [JTS-GstatMessageMgr-24] - Sending a request to GSTAT [url=https://api.ibkr.com/v1/gstat//bulletins,data='{"p":"10501k","t":"Maintenance","tz":"Africa/Abidjan","peer":"ldc1.ibllc.com","format":"webapp
+2026-12-23 09:35:36.667 INFO  [JTS-GstatMessageMgr-24] - Received response [errorCode=204,contentLen=-1].
+2026-12-23 09:35:36.673 INFO  [JavaFX Application Thread] - GstatMessagePanel: bridge already created
+2026-12-23 09:35:36.673 INFO  [JavaFX Application Thread] - GstatMessagePanel: setup web app is done
+2026-12-23 09:38:36.667 INFO  [JTS-GstatMessageMgr-24] - Sending a request to GSTAT [url=https://api.ibkr.com/v1/gstat//bulletins,data='{"p":"10501k","t":"Maintenance","tz":"Africa/Abidjan","peer":"ldc1.ibllc.com","format":"webapp
+2026-12-23 09:38:36.814 INFO  [JTS-GstatMessageMgr-24] - Received response [errorCode=204,contentLen=-1].
+2026-12-23 09:38:36.818 INFO  [JavaFX Application Thread] - GstatMessagePanel: bridge already created
+2026-12-23 09:38:36.818 INFO  [JavaFX Application Thread] - GstatMessagePanel: setup web app is done
+2026-12-23 09:41:36.814 INFO  [JTS-GstatMessageMgr-24] - Sending a request to GSTAT [url=https://api.ibkr.com/v1/gstat//bulletins,data='{"p":"10501k","t":"Maintenance","tz":"Africa/Abidjan","peer":"ldc1.ibllc.com","format":"webapp
+2026-12-23 09:41:36.965 INFO  [JTS-GstatMessageMgr-24] - Received response [errorCode=204,contentLen=-1].
+2026-12-23 09:41:36.970 INFO  [JavaFX Application Thread] - GstatMessagePanel: bridge already created
+2026-12-23 09:41:36.970 INFO  [JavaFX Application Thread] - GstatMessagePanel: setup web app is done
+
+=== VENTANAS ABIERTAS AHORA ===
+
+=== VOLÚMENES DEL CONTENEDOR ===
+/root/ib-tws-settings -> /home/ibgateway/tws_settings
+/root/ibc-full -> /home/ibgateway/ibc
+
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

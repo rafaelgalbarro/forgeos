@@ -101,9 +101,65 @@ Starting Gateway with this command:
 18|ibkr-br | INFO:     127.0.0.1:46460 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
 18|ibkr-br | INFO:     127.0.0.1:41548 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
 
+=== LAUNCHER.LOG tras el último reinicio diario (sin credenciales) ===
+total 1476
+drwxr-xr-x  4 1000 1000   4096 2026-12-23_00:00 .
+drwx------ 18 root root  12288 2026-12-20_17:27 ..
+drwxr-xr-x  2 1000 1000   4096 2026-12-21_04:30 iibpdahdkamdblnmllagdjehpkpmboaimkalppmn
+drwxr-xr-x  2 1000 1000   4096 2026-12-21_04:30 jars
+-rw-r--r--  1 1000 1000    611 2026-12-21_04:30 jts.ini
+-rw-r--r--  1 1000 1000 369690 2026-12-20_18:19 launcher.20261220.log
+-rw-r--r--  1 1000 1000 406523 2026-12-21_23:58 launcher.20261221.log
+-rw-r--r--  1 1000 1000 475584 2026-12-22_23:59 launcher.20261222.log
+-rw-r--r--  1 1000 1000 192589 2026-12-23_09:41 launcher.log
+-rw-r--r--  1 1000 1000     18 2026-12-21_04:30 loginFailFrequency.txt
+-rw-r--r--  1 1000 1000   3146 2026-12-21_04:30 xmlopt.dat
+2026-12-23 09:14:35.558 INFO  [JTS-GstatMessageMgr-24] - Sending a request to GSTAT [url=https://api.ibkr.com/v1/gstat//bulletins,data='{"p":"10501k","t":"Maintenance","tz":"Africa/Abidjan","peer":"ldc1.ibllc.com","format":"webapp
+2026-12-23 09:14:35.749 INFO  [JTS-GstatMessageMgr-24] - Received response [errorCode=204,contentLen=-1].
+2026-12-23 09:14:35.754 INFO  [JavaFX Application Thread] - GstatMessagePanel: bridge already created
+2026-12-23 09:14:35.754 INFO  [JavaFX Application Thread] - GstatMessagePanel: setup web app is done
+2026-12-23 09:17:35.749 INFO  [JTS-GstatMessageMgr-24] - Sending a request to GSTAT [url=https://api.ibkr.com/v1/gstat//bulletins,data='{"p":"10501k","t":"Maintenance","tz":"Africa/Abidjan","peer":"ldc1.ibllc.com","format":"webapp
+2026-12-23 09:17:35.888 INFO  [JTS-GstatMessageMgr-24] - Received response [errorCode=204,contentLen=-1].
+2026-12-23 09:17:35.894 INFO  [JavaFX Application Thread] - GstatMessagePanel: bridge already created
+2026-12-23 09:17:35.895 INFO  [JavaFX Application Thread] - GstatMessagePanel: setup web app is done
+2026-12-23 09:20:35.889 INFO  [JTS-GstatMessageMgr-24] - Sending a request to GSTAT [url=https://api.ibkr.com/v1/gstat//bulletins,data='{"p":"10501k","t":"Maintenance","tz":"Africa/Abidjan","peer":"ldc1.ibllc.com","format":"webapp
+2026-12-23 09:20:36.027 INFO  [JTS-GstatMessageMgr-24] - Received response [errorCode=204,contentLen=-1].
+2026-12-23 09:20:36.033 INFO  [JavaFX Application Thread] - GstatMessagePanel: bridge already created
+2026-12-23 09:20:36.033 INFO  [JavaFX Application Thread] - GstatMessagePanel: setup web app is done
+2026-12-23 09:23:36.027 INFO  [JTS-GstatMessageMgr-24] - Sending a request to GSTAT [url=https://api.ibkr.com/v1/gstat//bulletins,data='{"p":"10501k","t":"Maintenance","tz":"Africa/Abidjan","peer":"ldc1.ibllc.com","format":"webapp
+2026-12-23 09:23:36.161 INFO  [JTS-GstatMessageMgr-24] - Received response [errorCode=204,contentLen=-1].
+2026-12-23 09:23:36.166 INFO  [JavaFX Application Thread] - GstatMessagePanel: bridge already created
+2026-12-23 09:23:36.166 INFO  [JavaFX Application Thread] - GstatMessagePanel: setup web app is done
+2026-12-23 09:26:36.161 INFO  [JTS-GstatMessageMgr-24] - Sending a request to GSTAT [url=https://api.ibkr.com/v1/gstat//bulletins,data='{"p":"10501k","t":"Maintenance","tz":"Africa/Abidjan","peer":"ldc1.ibllc.com","format":"webapp
+2026-12-23 09:26:36.256 INFO  [JTS-GstatMessageMgr-24] - Received response [errorCode=204,contentLen=-1].
+2026-12-23 09:26:36.261 INFO  [JavaFX Application Thread] - GstatMessagePanel: bridge already created
+2026-12-23 09:26:36.261 INFO  [JavaFX Application Thread] - GstatMessagePanel: setup web app is done
+2026-12-23 09:29:36.256 INFO  [JTS-GstatMessageMgr-24] - Sending a request to GSTAT [url=https://api.ibkr.com/v1/gstat//bulletins,data='{"p":"10501k","t":"Maintenance","tz":"Africa/Abidjan","peer":"ldc1.ibllc.com","format":"webapp
+2026-12-23 09:29:36.417 INFO  [JTS-GstatMessageMgr-24] - Received response [errorCode=204,contentLen=-1].
+2026-12-23 09:29:36.421 INFO  [JavaFX Application Thread] - GstatMessagePanel: bridge already created
+2026-12-23 09:29:36.421 INFO  [JavaFX Application Thread] - GstatMessagePanel: setup web app is done
+2026-12-23 09:32:36.417 INFO  [JTS-GstatMessageMgr-24] - Sending a request to GSTAT [url=https://api.ibkr.com/v1/gstat//bulletins,data='{"p":"10501k","t":"Maintenance","tz":"Africa/Abidjan","peer":"ldc1.ibllc.com","format":"webapp
+2026-12-23 09:32:36.570 INFO  [JTS-GstatMessageMgr-24] - Received response [errorCode=204,contentLen=-1].
+2026-12-23 09:32:36.576 INFO  [JavaFX Application Thread] - GstatMessagePanel: bridge already created
+2026-12-23 09:32:36.576 INFO  [JavaFX Application Thread] - GstatMessagePanel: setup web app is done
+2026-12-23 09:35:36.570 INFO  [JTS-GstatMessageMgr-24] - Sending a request to GSTAT [url=https://api.ibkr.com/v1/gstat//bulletins,data='{"p":"10501k","t":"Maintenance","tz":"Africa/Abidjan","peer":"ldc1.ibllc.com","format":"webapp
+2026-12-23 09:35:36.667 INFO  [JTS-GstatMessageMgr-24] - Received response [errorCode=204,contentLen=-1].
+2026-12-23 09:35:36.673 INFO  [JavaFX Application Thread] - GstatMessagePanel: bridge already created
+2026-12-23 09:35:36.673 INFO  [JavaFX Application Thread] - GstatMessagePanel: setup web app is done
+2026-12-23 09:38:36.667 INFO  [JTS-GstatMessageMgr-24] - Sending a request to GSTAT [url=https://api.ibkr.com/v1/gstat//bulletins,data='{"p":"10501k","t":"Maintenance","tz":"Africa/Abidjan","peer":"ldc1.ibllc.com","format":"webapp
+2026-12-23 09:38:36.814 INFO  [JTS-GstatMessageMgr-24] - Received response [errorCode=204,contentLen=-1].
+2026-12-23 09:38:36.818 INFO  [JavaFX Application Thread] - GstatMessagePanel: bridge already created
+2026-12-23 09:38:36.818 INFO  [JavaFX Application Thread] - GstatMessagePanel: setup web app is done
+2026-12-23 09:41:36.814 INFO  [JTS-GstatMessageMgr-24] - Sending a request to GSTAT [url=https://api.ibkr.com/v1/gstat//bulletins,data='{"p":"10501k","t":"Maintenance","tz":"Africa/Abidjan","peer":"ldc1.ibllc.com","format":"webapp
+2026-12-23 09:41:36.965 INFO  [JTS-GstatMessageMgr-24] - Received response [errorCode=204,contentLen=-1].
+2026-12-23 09:41:36.970 INFO  [JavaFX Application Thread] - GstatMessagePanel: bridge already created
+2026-12-23 09:41:36.970 INFO  [JavaFX Application Thread] - GstatMessagePanel: setup web app is done
+
+=== VENTANAS ABIERTAS AHORA ===
+
 === VOLÚMENES DEL CONTENEDOR ===
-/root/ibc-full -> /home/ibgateway/ibc
 /root/ib-tws-settings -> /home/ibgateway/tws_settings
+/root/ibc-full -> /home/ibgateway/ibc
 
 --- preparación ---
 líneas clave: 7

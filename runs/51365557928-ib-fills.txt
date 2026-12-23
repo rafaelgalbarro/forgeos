@@ -1,0 +1,107 @@
+
+=== IBKR: ejecuciones en los logs (compras y ventas) ===
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Signal] NVDA: BUY status=ERROR conf=65% reason=IBKR no Filled: rejected/ABSENT_NO_POSITION
+11|forgeos | [Signal] QCOM: BUY status=ERROR conf=65% reason=IBKR no Filled: rejected/ABSENT_NO_POSITION
+11|forgeos | [Telegram] BUY Filled → bucket horario (sin alerta): MRK ibkrId=2593
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+11|forgeos | [Exit/stocks] revisadas=0 cerradas=0 parciales=0 trailing_activos=0
+
+=== IBKR: diario local de operaciones de acciones (si existe) ===
+ml
+portfolio-optimizer-state.json
+telegram-trades
+alerts-state.json
+cache
+ib-convert-2026-12-23-U15513057
+forex-bot
+walkforward-fx.log
+walkforward-fx.json
+crypto-forum40-latest.json
+crypto-forum40-latest.json.bak-wf
+walkforward-crypto.log
+walkforward-crypto.json
+journal
+db.sqlite
+ib-broker-closed.json
+reports
+intraday-backtest-latest.json
+pm-backtest-latest.json
+gap-backtest-latest.json
+tsc-phase-h.txt
+tsc-errors-final.txt
+webpack-build-check.txt
+tsc-errors-before.txt
+tsc-phase-k.txt
+sprint1
+tsc-errors-after.txt
+tsc-phase-i.txt
+tsc-errors-phase-c.txt
+qa-deep
+qa-api-probe.json
+live-risk-audit.json
+live-risk-audit-routes-qa.json
+logs
+investment-dev-8001.js
+bin
+v2-store
+registry
+v2-store-multi-company-cert
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

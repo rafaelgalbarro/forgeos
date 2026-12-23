@@ -1,0 +1,47 @@
+
+=== COMPROBACIONES PREVIAS ===
+Desplegando 1d5a9bc IB: cambio EUR→USD (whatIf por defecto, límite acotado, un cambio real al día)
+
+=== COPIA DE ESTADO Y ACTUALIZACIÓN ===
+estado copiado en /root/forgeos-state-20261223-121236 (sin caché)
+Updating 38e953d..1d5a9bc
+Fast-forward
+ deploy/remote/forgeos-remote.sh  | 18 +++++++++
+ services/ibkr-broker/app/main.py | 79 ++++++++++++++++++++++++++++++++++++++++
+ 2 files changed, 97 insertions(+)
+
+=== TESTS DEL BROKER ===
+......................                                                   [100%]
+22 passed in 0.58s
+
+=== BUILD ===
+procesos MT5 antes: terminal=2 puente=1 wine=5
+Mem:            7746        3664         604          26        3812        4082
+Swap:           4095         412        3683
+     0 MB COMMAND
+   836 MB java
+   727 MB node
+   569 MB next-server
+   189 MB chromium
+   189 MB chromium
+
+up to date in 1s
+   Generating static pages (153/204) 
+ ✓ Generating static pages (204/204)
+
+=== REINICIO ===
+reiniciados: forgeos forgeos-scheduler forgeos-crypto-engine ibkr-broker
+reiniciado: forgeos-forex-bot
+reiniciado: forgeos-eodhd-us-ws
+reiniciado: forgeos-alerts
+reiniciado: forgeos-scanner
+reiniciado: forgeos-reports
+reiniciado: forgeos-mt5-bridge
+forgeos online
+forgeos-scheduler online
+ibkr-broker online
+forgeos-crypto-engine online
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

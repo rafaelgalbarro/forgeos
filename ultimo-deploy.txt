@@ -1,34 +1,29 @@
 
 === COMPROBACIONES PREVIAS ===
-Desplegando 38e953d OANDA: si el lote mínimo no cabe en el riesgo, la operación se anota en simulación
+Desplegando 1d5a9bc IB: cambio EUR→USD (whatIf por defecto, límite acotado, un cambio real al día)
 
 === COPIA DE ESTADO Y ACTUALIZACIÓN ===
-estado copiado en /root/forgeos-state-20261223-111028 (sin caché)
-Updating 41957e8..38e953d
+estado copiado en /root/forgeos-state-20261223-121236 (sin caché)
+Updating 38e953d..1d5a9bc
 Fast-forward
- deploy/remote/forgeos-remote.sh                 | 25 +++++++++++++++++++++---
- lib/forex-bot/__tests__/owner-confirmed.test.ts | 26 +++++++++++++++++++++++++
- lib/forex-bot/engine-extra.ts                   |  6 ++++--
- lib/forex-bot/killswitch.ts                     | 14 ++++++++++++-
- lib/trading/crypto/futures-config.ts            | 17 ++++++++++++++++
- lib/trading/crypto/futures-engine.ts            | 14 ++++++++++---
- 6 files changed, 93 insertions(+), 9 deletions(-)
- create mode 100644 lib/forex-bot/__tests__/owner-confirmed.test.ts
+ deploy/remote/forgeos-remote.sh  | 18 +++++++++
+ services/ibkr-broker/app/main.py | 79 ++++++++++++++++++++++++++++++++++++++++
+ 2 files changed, 97 insertions(+)
 
 === TESTS DEL BROKER ===
 ......................                                                   [100%]
-22 passed in 0.56s
+22 passed in 0.58s
 
 === BUILD ===
 procesos MT5 antes: terminal=2 puente=1 wine=5
-Mem:            7746        3422         733          28        3927        4324
-Swap:           4095         352        3743
+Mem:            7746        3664         604          26        3812        4082
+Swap:           4095         412        3683
      0 MB COMMAND
-   875 MB java
-   699 MB node
-   387 MB next-server
-   190 MB chromium
-   188 MB chromium
+   836 MB java
+   727 MB node
+   569 MB next-server
+   189 MB chromium
+   189 MB chromium
 
 up to date in 1s
    Generating static pages (153/204) 

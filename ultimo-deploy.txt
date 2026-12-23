@@ -1,16 +1,19 @@
 
 === COMPROBACIONES PREVIAS ===
-Desplegando 41957e8 remote: gateway-restart y gateway-restart-log
+Desplegando 38e953d OANDA: si el lote mínimo no cabe en el riesgo, la operación se anota en simulación
 
 === COPIA DE ESTADO Y ACTUALIZACIÓN ===
-estado copiado en /root/forgeos-state-20261223-094412 (sin caché)
-Updating 3f440d1..41957e8
+estado copiado en /root/forgeos-state-20261223-111028 (sin caché)
+Updating 41957e8..38e953d
 Fast-forward
- deploy/remote/forgeos-remote.sh                    | 28 ++++++++++++++-
- services/ibkr-broker/app/main.py                   | 42 +++++++++++++++++-----
- .../ibkr-broker/tests/test_auto_reconnect_route.py | 39 ++++++++++++++++++++
- 3 files changed, 99 insertions(+), 10 deletions(-)
- create mode 100644 services/ibkr-broker/tests/test_auto_reconnect_route.py
+ deploy/remote/forgeos-remote.sh                 | 25 +++++++++++++++++++++---
+ lib/forex-bot/__tests__/owner-confirmed.test.ts | 26 +++++++++++++++++++++++++
+ lib/forex-bot/engine-extra.ts                   |  6 ++++--
+ lib/forex-bot/killswitch.ts                     | 14 ++++++++++++-
+ lib/trading/crypto/futures-config.ts            | 17 ++++++++++++++++
+ lib/trading/crypto/futures-engine.ts            | 14 ++++++++++---
+ 6 files changed, 93 insertions(+), 9 deletions(-)
+ create mode 100644 lib/forex-bot/__tests__/owner-confirmed.test.ts
 
 === TESTS DEL BROKER ===
 ......................                                                   [100%]
@@ -18,14 +21,14 @@ Fast-forward
 
 === BUILD ===
 procesos MT5 antes: terminal=2 puente=1 wine=5
-Mem:            7746        2617         908          10        4539        5128
-Swap:           4095         365        3730
+Mem:            7746        3422         733          28        3927        4324
+Swap:           4095         352        3743
      0 MB COMMAND
-   419 MB node
-   400 MB java
-   385 MB next-server
-   227 MB node
-   147 MB node
+   875 MB java
+   699 MB node
+   387 MB next-server
+   190 MB chromium
+   188 MB chromium
 
 up to date in 1s
    Generating static pages (153/204) 

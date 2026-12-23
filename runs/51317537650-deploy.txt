@@ -1,0 +1,52 @@
+
+=== COMPROBACIONES PREVIAS ===
+Desplegando 38e953d OANDA: si el lote mínimo no cabe en el riesgo, la operación se anota en simulación
+
+=== COPIA DE ESTADO Y ACTUALIZACIÓN ===
+estado copiado en /root/forgeos-state-20261223-111028 (sin caché)
+Updating 41957e8..38e953d
+Fast-forward
+ deploy/remote/forgeos-remote.sh                 | 25 +++++++++++++++++++++---
+ lib/forex-bot/__tests__/owner-confirmed.test.ts | 26 +++++++++++++++++++++++++
+ lib/forex-bot/engine-extra.ts                   |  6 ++++--
+ lib/forex-bot/killswitch.ts                     | 14 ++++++++++++-
+ lib/trading/crypto/futures-config.ts            | 17 ++++++++++++++++
+ lib/trading/crypto/futures-engine.ts            | 14 ++++++++++---
+ 6 files changed, 93 insertions(+), 9 deletions(-)
+ create mode 100644 lib/forex-bot/__tests__/owner-confirmed.test.ts
+
+=== TESTS DEL BROKER ===
+......................                                                   [100%]
+22 passed in 0.56s
+
+=== BUILD ===
+procesos MT5 antes: terminal=2 puente=1 wine=5
+Mem:            7746        3422         733          28        3927        4324
+Swap:           4095         352        3743
+     0 MB COMMAND
+   875 MB java
+   699 MB node
+   387 MB next-server
+   190 MB chromium
+   188 MB chromium
+
+up to date in 1s
+   Generating static pages (153/204) 
+ ✓ Generating static pages (204/204)
+
+=== REINICIO ===
+reiniciados: forgeos forgeos-scheduler forgeos-crypto-engine ibkr-broker
+reiniciado: forgeos-forex-bot
+reiniciado: forgeos-eodhd-us-ws
+reiniciado: forgeos-alerts
+reiniciado: forgeos-scanner
+reiniciado: forgeos-reports
+reiniciado: forgeos-mt5-bridge
+forgeos online
+forgeos-scheduler online
+ibkr-broker online
+forgeos-crypto-engine online
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

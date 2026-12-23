@@ -1032,6 +1032,27 @@ case "$ACTION" in
     ls -la /root/ib-tws-settings | head
     true
     ;;
+  gateway-restart-log)
+    # Read-only: launcher.log around a daily restart (ARG = YYYYMMDD), no credentials
+    f="/root/ib-tws-settings/launcher.${ARG:-20261221}.log"; [ -f "$f" ] || f=/root/ib-tws-settings/launcher.log
+    sec "LAUNCHER $f 04:29:55–04:32"
+    grep -aE "04:(29:5|3[01])" "$f" | grep -avE "GSTAT|Gstat" | grep -aviE "password|userid|username|user=|token" | grep -aE "WARN|ERROR|ialog|ogin|uth|onnect|essage|xpir|ompet|utorestart|oft" | cut -c1-230 | head -70
+    true
+    ;;
+  gateway-restart)
+    # Cold restart: IB sends ONE phone approval. Waits up to 8 min without restarting again.
+    sec "IB GATEWAY: reinicio (aprobar el aviso en el móvil)"
+    docker restart ib-gateway >/dev/null && echo "reiniciado $(date -u +%H:%M:%S) UTC"
+    ok=""
+    for i in $(seq 1 48); do
+      sleep 10
+      curl -s --max-time 8 -X POST http://localhost:8002/api/ibkr/reconnect -H "X-Internal-API-Key: $API_KEY" >/dev/null 2>&1
+      if curl -s --max-time 5 http://localhost:8002/api/ibkr/status -H "X-Internal-API-Key: $API_KEY" | grep -qE '"connected": ?true'; then ok=1; echo "CONECTADO tras $((i*10)) s"; break; fi
+    done
+    [ -n "$ok" ] || echo "SIN CONEXIÓN en 8 min"
+    docker logs --since 10m ib-gateway 2>&1 | grep " IBC: " | grep -iE "Second Factor|Login (has|attempt)|detected dialog|re-login|exit" | cut -c1-170 | tail -14
+    true
+    ;;
   gateway-diag)
     # Read-only: why the IB Gateway does not finish logging in (no credentials printed)
     sec "CONTENEDOR"

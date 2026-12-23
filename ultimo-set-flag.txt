@@ -1,8 +1,8 @@
 
-=== AJUSTE FUTURES_SHADOW_MODE ===
-antes: true
-FUTURES_SHADOW_MODE=false
-forgeos-crypto-engine reiniciado
+=== AJUSTE FX_OWNER_CONFIRMED ===
+antes: F35_SARDAR_DE30_H1
+FX_OWNER_CONFIRMED=F35_SARDAR_DE30_H1,F04_KUMO_USDJPY_H1
+forgeos y scheduler reiniciados
 --- preparación ---
 líneas clave: 7
 256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)

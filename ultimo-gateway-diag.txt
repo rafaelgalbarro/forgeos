@@ -4,27 +4,6 @@ estado=running reinicios=0 inicio=2026-12-23T09:47:48.821544099Z salud= politica
 TRADING_MODE=live
 
 === EVENTOS IBC (últimas 3000 líneas) ===
-2026-12-21 04:30:00:231 IBC: detected frame entitled: Exit Session Setting; event=Closed
-IBC returned exit status 0
-Finding autorestart file
-autorestart file found at /home/ibgateway/tws_settings/iibpdahdkamdblnmllagdjehpkpmboaimkalppmn/autorestart: authentication will not be required
-AUTORESTART_OPTION is -Drestart=iibpdahdkamdblnmllagdjehpkpmboaimkalppmn
-IBC will restart shortly
-"/home/ibgateway/Jts/ibgateway/10.50.1k/jre/bin/java" --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-exports=java.base/sun.util=ALL-UNNAMED --
-    AutoRestartTime=04:30 AM
-    ExistingSessionDetectedAction=primary
-    ExitAfterSecondFactorAuthenticationTimeout=no
-    IbLoginId=***
-    ReloginAfterSecondFactorAuthenticationTimeout=yes
-    SecondFactorAuthenticationTimeout=180
-ibcsessionid = 655HCUaB
-restart = iibpdahdkamdblnmllagdjehpkpmboaimkalppmn
-2026-12-21 04:30:04:675 IBC: using default config dialog manager
-2026-12-21 04:30:04:835 IBC: Re-starting session
-2026-12-21 04:30:07:918 IBC: Getting config dialog
-2026-12-21 04:30:07:919 IBC: Creating config dialog future
-2026-12-21 04:30:07:919 IBC: Getting config dialog
-2026-12-21 04:30:07:919 IBC: Getting config dialog
 2026-12-21 04:30:07:921 IBC: Waiting for config dialog future to complete
 2026-12-21 04:30:07:921 IBC: Waiting for config dialog future to complete
 2026-12-21 04:30:09:722 IBC: detected frame entitled: IBKR Gateway; event=Opened
@@ -64,6 +43,27 @@ ibcsessionid = oj2Fl51I
 2026-12-23 09:47:55:732 IBC: detected frame entitled: Authenticating...; event=Opened
 2026-12-23 09:47:56:124 IBC: detected dialog entitled: Second Factor Authentication; event=Opened
 2026-12-23 09:47:56:124 IBC: Second Factor Authentication initiated
+2026-12-23 10:04:28:906 IBC: detected dialog entitled: Second Factor Authentication; event=Closed
+2026-12-23 10:04:28:906 IBC: Duration since login: 993 seconds
+2026-12-23 10:04:28:906 IBC: Re-login after second factor authentication timeout in 5 second
+2026-12-23 10:04:34:031 IBC: Login attempt: 2
+2026-12-23 10:04:38:902 IBC: detected dialog entitled: Second Factor Authentication; event=Opened
+2026-12-23 10:04:38:902 IBC: Second Factor Authentication initiated
+2026-12-23 10:05:30:341 IBC: detected dialog entitled: Second Factor Authentication; event=Closed
+2026-12-23 10:05:30:341 IBC: Duration since login: 56 seconds
+2026-12-23 10:05:30:341 IBC: If login has not completed, IBC will exit in 60 seconds
+2026-12-23 10:05:35:414 IBC: detected dialog entitled: IBKR Gateway; event=Opened
+2026-12-23 10:05:35:415 IBC: detected frame entitled: Starting application...; event=Closed
+2026-12-23 10:05:35:415 IBC: Login has completed
+2026-12-23 10:05:35:450 IBC: detected dialog entitled: Trader Workstation Configuration; event=Opened
+2026-12-23 10:05:35:453 IBC: Got config dialog from future
+2026-12-23 10:05:35:453 IBC: Got config dialog from future
+2026-12-23 10:05:35:453 IBC: Got config dialog from future
+2026-12-23 10:05:35:654 IBC: Setting Auto restart time
+2026-12-23 10:05:35:683 IBC: Auto restart time changed from 11:45 PM to 04:30 AM
+2026-12-23 10:05:35:822 IBC: detected dialog entitled: Pending Tasks; event=Closed
+2026-12-23 10:05:35:823 IBC: detected dialog entitled: Trader Workstation Configuration; event=Closed
+2026-12-23 10:05:36:128 IBC: detected dialog entitled: Login Messages; event=Opened
 
 === ARRANQUES DEL CONTENEDOR ===
 Starting IBC version  on 2026-12-20 at 17:27:16
@@ -78,85 +78,84 @@ Starting Gateway with this command:
 2026-12-23 09:47:50:352 IBC: Starting Gateway
 
 === HISTORIAL DE CONEXIÓN DEL BROKER (pm2 ibkr-broker) ===
-18|ibkr-br | INFO:     127.0.0.1:56746 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
-18|ibkr-br | INFO:     127.0.0.1:40308 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
-18|ibkr-br | INFO:     127.0.0.1:50148 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
-18|ibkr-br | INFO:     127.0.0.1:44330 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
-18|ibkr-br | INFO:     127.0.0.1:33988 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
-18|ibkr-br | INFO:     127.0.0.1:57508 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
-18|ibkr-br | INFO:     127.0.0.1:55990 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
-18|ibkr-br | INFO:     127.0.0.1:42110 - "GET /api/ibkr/positions HTTP/1.1" 503 Service Unavailable
-18|ibkr-br | INFO:     127.0.0.1:60246 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
-18|ibkr-br | INFO:     127.0.0.1:41102 - "GET /api/ibkr/positions HTTP/1.1" 503 Service Unavailable
-18|ibkr-br | INFO:     127.0.0.1:37026 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
-18|ibkr-br | INFO:     127.0.0.1:50550 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
-18|ibkr-br | INFO:     127.0.0.1:59692 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
-18|ibkr-br | INFO:     127.0.0.1:50376 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
-18|ibkr-br | INFO:     127.0.0.1:47110 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
-18|ibkr-br | INFO:     127.0.0.1:34316 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
-18|ibkr-br | INFO:     127.0.0.1:57508 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
-18|ibkr-br | INFO:     127.0.0.1:58112 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
-18|ibkr-br | INFO:     127.0.0.1:37650 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
-18|ibkr-br | INFO:     127.0.0.1:46460 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
-18|ibkr-br | INFO:     127.0.0.1:41548 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
-18|ibkr-br | INFO:     127.0.0.1:44874 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
-18|ibkr-br | INFO:     127.0.0.1:42344 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 200 OK
-18|ibkr-br | INFO:     127.0.0.1:44858 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 200 OK
-18|ibkr-br | INFO:     127.0.0.1:34702 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 200 OK
+18|ibkr-br | 09:58:12 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 09:58:30 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 09:58:48 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 09:59:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 09:59:06 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 09:59:24 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 09:59:42 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 10:00:00 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 10:00:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 10:00:15 [ibkr-broker] WARNING [AutoReconnect] Intento 1/3 reconectando IBKR...
+18|ibkr-br | 10:00:15 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 10:00:18 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 10:00:36 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 10:00:46 [ibkr-broker] WARNING [AutoReconnect] gateway ib-gateway en inicio de sesión (esperando aprobación 2FA en el móvil (12 min)) — no se reinicia
+18|ibkr-br | 10:00:54 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 10:01:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 10:01:12 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 10:01:30 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 10:01:48 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 10:02:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 10:02:06 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 10:03:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 10:04:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 10:05:01 [ibapi.client] WARNING Disconnected; resetting connection
+18|ibkr-br | 10:05:46 [ibkr-broker] WARNING [AutoReconnect] Intento 1/3 reconectando IBKR...
 
 === LAUNCHER.LOG tras el último reinicio diario (sin credenciales) ===
-total 1512
-drwxr-xr-x  4 1000 1000   4096 2026-12-23_00:00 .
+total 1524
+drwxr-xr-x  4 1000 1000   4096 2026-12-23_10:05 .
 drwx------ 18 root root  12288 2026-12-23_09:44 ..
-drwxr-xr-x  2 1000 1000   4096 2026-12-21_04:30 iibpdahdkamdblnmllagdjehpkpmboaimkalppmn
+drwxr-xr-x  2 1000 1000   4096 2026-12-23_10:05 iibpdahdkamdblnmllagdjehpkpmboaimkalppmn
 drwxr-xr-x  2 1000 1000   4096 2026-12-21_04:30 jars
--rw-r--r--  1 1000 1000    611 2026-12-23_09:47 jts.ini
+-rw-r--r--  1 1000 1000    610 2026-12-23_10:05 jts.ini
 -rw-r--r--  1 1000 1000 369690 2026-12-20_18:19 launcher.20261220.log
 -rw-r--r--  1 1000 1000 406523 2026-12-21_23:58 launcher.20261221.log
 -rw-r--r--  1 1000 1000 475584 2026-12-22_23:59 launcher.20261222.log
--rw-r--r--  1 1000 1000 230418 2026-12-23_10:03 launcher.log
--rw-r--r--  1 1000 1000     18 2026-12-21_04:30 loginFailFrequency.txt
--rw-r--r--  1 1000 1000   3146 2026-12-21_04:30 xmlopt.dat
-2026-12-23 09:47:54.595 INFO  [AWT-EventQueue-0] - Saving peer in jts.ini [hostPort=ldc1.ibllc.com:4001,context=IBMiscUrl.miscUrlsMessage]...
-2026-12-23 09:47:55.049 INFO  [JavaFX Application Thread] - GstatMessagePanel: setup web app is done
-2026-12-23 09:47:55.079 INFO  [AWT-EventQueue-0] - Stopping GstatMessageMgr...
-2026-12-23 09:47:55.390 ERROR [JTS-CachedThreadExecutor-12] - AdManager: get next image failed with status 404
-2026-12-23 09:47:55.462 INFO  [AWT-EventQueue-0] - Prelogin delay:0
-2026-12-23 09:47:55.465 INFO  [JTS-Login-14] - Starting launcher login thread
-2026-12-23 09:47:55.466 INFO  [JTS-Login-14] - LauncherLoginThread.runLoginWithUI()[hotBackupStrategy=ON,loginAttempt=1,socketDelay=20000].
-2026-12-23 09:47:55.467 INFO  [JTS-Login-14] - SPLASH Connecting to server
-2026-12-23 09:47:55.469 INFO  [JTS-Login-14] - ### startLogin startTime=1798019275461
-2026-12-23 09:47:55.469 INFO  [JTS-Login-14] - ### loginAttempt loginAttempt=1
-2026-12-23 09:47:55.469 INFO  [JTS-Login-14] - Connecting ldc1.ibllc.com:4001 (SSL) timeout=20000...
-2026-12-23 09:47:55.476 INFO  [JTS-Login-14] - ### onSocketOpenStart socketOpenStart=1798019275469; endPoint=ldc1.ibllc.com; port=4001
-2026-12-23 09:47:55.514 INFO  [JTS-Login-14] - ### onSocketOpenEnd socketOpenEnd=1798019275514
-2026-12-23 09:47:55.515 INFO  [JTS-Login-14] - Connected to ldc1.ibllc.com:4001 (SSL)/202.38.4.21 remote-ip on local port 0 socket local addrs:port /172.17.0.2:42046
-2026-12-23 09:47:55.515 INFO  [JTS-Login-14] - Updating machine info [connectionAddress=/172.17.0.2]...
-2026-12-23 09:47:55.516 INFO  [JTS-Login-14] - JTSAuthConnection.onConnected(): lastKnownCipherStatus=INSECURE
-2026-12-23 09:47:55.516 INFO  [JTS-Login-14] - Changing state for connection from PRELOGON to PRELOGON in C 419497745: SessionSocket:2
-2026-12-23 09:47:55.516 INFO  [JTS-Login-14] - Authenticating
-2026-12-23 09:47:55.520 INFO  [JTS-Login-14] - AuthTimeoutMonitor-CCP: deactivate
-2026-12-23 09:47:55.521 INFO  [JTS-Login-14] - AuthTimeoutMonitor-CCP: timeout=20000
-2026-12-23 09:47:55.522 INFO  [JTS-Login-14] - AuthTimeoutMonitor-CCP: activate
-2026-12-23 09:47:55.530 INFO  [JTS-Login-14] - SPLASH -0001 step 1 AuthDispatcher.connect
-2026-12-23 09:47:55.532 INFO  [JTS-Login-14] - Sending connect request
-2026-12-23 09:47:55.534 INFO  [JTS-Login-14] - AuthDispatcher.initNSMsgVersionLimits: minVersion=51, maxVersion=52
-2026-12-23 09:47:55.535 INFO  [JTS-Login-14] - AuthDispatcher.NSConnectRequest: userSessionID=6b2b98cb.01c8, beeDemoType=NULL
-2026-12-23 09:47:55.540 INFO  [JTS-Login-14] - ### onNsMsg loginMessageReq=1798019275535; brandNewUser=false
-2026-12-23 09:47:55.662 INFO  [JTS-Login-14] - SPLASH Authenticating
-2026-12-23 09:47:55.662 INFO  [JTS-CCPListenerS2-17] - Listener thread [sessionID=2] is ready to process messages.
-2026-12-23 09:47:55.663 INFO  [JTS-Login-14] - Terminating launcher login thread
-2026-12-23 09:47:55.710 INFO  [JTS-AuthDispatcherS2-18] - ### onStartAuthentication
-2026-12-23 09:47:55.710 INFO  [JTS-AuthDispatcherS2-18] - sendXYZMessage: 777
-2026-12-23 09:47:55.752 INFO  [JTS-AuthDispatcherS2-18] - processXYZMessage: 777, protocol version: 52
-2026-12-23 09:47:55.755 INFO  [JTS-AuthDispatcherS2-18] - sendXYZMessage: 777
-2026-12-23 09:47:55.795 INFO  [JTS-AuthDispatcherS2-18] - processXYZMessage: 777, protocol version: 52
-2026-12-23 09:47:55.805 INFO  [JTS-AuthDispatcherS2-18] - Session Token received in AuthenticationMessageXYZ=8d188XXXXX.., messageId=SERVER_KEY (4)
-2026-12-23 09:47:55.806 INFO  [JTS-AuthDispatcherS2-18] - sendXYZMessage: 777
-2026-12-23 09:47:55.846 INFO  [JTS-AuthDispatcherS2-18] - processXYZMessage: 777, protocol version: 52
-2026-12-23 09:47:55.847 INFO  [JTS-AuthDispatcherS2-18] - Passed pwd authentication.
-2026-12-23 09:47:55.847 INFO  [JTS-AuthDispatcherS2-18] - sendXYZMessage: 775
-2026-12-23 09:47:55.887 INFO  [JTS-AuthDispatcherS2-18] - processXYZMessage: 775, protocol version: 52
+-rw-r--r--  1 1000 1000 247173 2026-12-23_10:05 launcher.log
+-rw-r--r--  1 1000 1000     44 2026-12-23_10:05 xmlopt.dat
+2026-12-23 10:04:34.370 INFO  [JTS-Login-28] - Changing state for connection from PRELOGON to PRELOGON in C 1145124150: SessionSocket:3
+2026-12-23 10:04:34.370 INFO  [JTS-Login-28] - Authenticating
+2026-12-23 10:04:34.371 INFO  [JTS-Login-28] - AuthTimeoutMonitor-CCP: deactivate
+2026-12-23 10:04:34.371 INFO  [JTS-Login-28] - AuthTimeoutMonitor-CCP: timeout=20000
+2026-12-23 10:04:34.371 INFO  [JTS-Login-28] - AuthTimeoutMonitor-CCP: activate
+2026-12-23 10:04:34.371 INFO  [JTS-Login-28] - SPLASH -0001 step 1 AuthDispatcher.connect
+2026-12-23 10:04:34.372 INFO  [JTS-Login-28] - Sending connect request
+2026-12-23 10:04:34.372 INFO  [JTS-Login-28] - AuthDispatcher.initNSMsgVersionLimits: minVersion=51, maxVersion=52
+2026-12-23 10:04:34.372 INFO  [JTS-Login-28] - AuthDispatcher.NSConnectRequest: userSessionID=6b2b9cb2.00aa, beeDemoType=NULL
+2026-12-23 10:04:34.373 INFO  [JTS-Login-28] - ### onNsMsg loginMessageReq=1798020274373; brandNewUser=false
+2026-12-23 10:04:34.494 INFO  [JTS-Login-28] - SPLASH Authenticating
+2026-12-23 10:04:34.495 INFO  [JTS-CCPListenerS3-31] - Listener thread [sessionID=3] is ready to process messages.
+2026-12-23 10:04:34.495 INFO  [JTS-Login-28] - Terminating launcher login thread
+2026-12-23 10:04:34.539 INFO  [JTS-AuthDispatcherS3-32] - ### onStartAuthentication
+2026-12-23 10:04:34.539 INFO  [JTS-AuthDispatcherS3-32] - sendXYZMessage: 777
+2026-12-23 10:04:34.581 INFO  [JTS-AuthDispatcherS3-32] - processXYZMessage: 777, protocol version: 52
+2026-12-23 10:04:34.582 INFO  [JTS-AuthDispatcherS3-32] - sendXYZMessage: 777
+2026-12-23 10:04:34.624 INFO  [JTS-AuthDispatcherS3-32] - processXYZMessage: 777, protocol version: 52
+2026-12-23 10:04:34.629 INFO  [JTS-AuthDispatcherS3-32] - Session Token received in AuthenticationMessageXYZ=7e344XXXXX.., messageId=SERVER_KEY (4)
+2026-12-23 10:04:34.629 INFO  [JTS-AuthDispatcherS3-32] - sendXYZMessage: 777
+2026-12-23 10:04:34.670 INFO  [JTS-AuthDispatcherS3-32] - processXYZMessage: 777, protocol version: 52
+2026-12-23 10:04:34.670 INFO  [JTS-AuthDispatcherS3-32] - Passed pwd authentication.
+2026-12-23 10:04:34.671 INFO  [JTS-AuthDispatcherS3-32] - sendXYZMessage: 775
+2026-12-23 10:04:38.735 INFO  [JTS-AuthDispatcherS3-32] - processXYZMessage: 775, protocol version: 52
+2026-12-23 10:05:30.331 INFO  [JTS-AuthDispatcherS3-32] - processXYZMessage: 771, protocol version: 52
+2026-12-23 10:05:30.331 INFO  [JTS-AuthDispatcherS3-32] - Finished authentication.
+2026-12-23 10:05:30.340 INFO  [JTS-AuthDispatcherS3-32] - Authentication completed.
+2026-12-23 10:05:30.342 INFO  [JTS-AuthDispatcherS3-32] - ### onAuthenticationCompleted tokenProtocol=5; authenticated=true
+2026-12-23 10:05:30.342 INFO  [JTS-AuthDispatcherS3-32] - Creating new Pre-Logon SSO authenticator on connect...
+2026-12-23 10:05:30.393 INFO  [JTS-PostAuthenticateS3-39] - Interrupting dispatcher [sessionID=3]...
+2026-12-23 10:05:30.393 INFO  [JTS-PostAuthenticateS3-39] - AuthTimeoutMonitor-CCP: deactivate
+2026-12-23 10:05:30.393 INFO  [JTS-PostAuthenticateS3-39] - Authentication complete
+2026-12-23 10:05:30.393 INFO  [JTS-PostAuthenticateS3-39] - Creating a FixLogonHandlerFactory instance...
+2026-12-23 10:05:30.395 INFO  [JTS-PostAuthenticateS3-39] - Instance created.
+2026-12-23 10:05:30.407 INFO  [JTS-PostAuthenticateS3-39] - JDOMFactory Class =interface org.jdom.JDOMFactory
+2026-12-23 10:05:30.417 INFO  [JTS-PostAuthenticateS3-39] - hsqldb jdbc =class org.hsqldb.jdbcDriver 2.4
+2026-12-23 10:05:30.422 INFO  [JTS-PostAuthenticateS3-39] - Changing state for connection from PRELOGON to PRELOGON in C 1145124150: SessionSocket:3
+2026-12-23 10:05:30.423 INFO  [JTS-PostAuthenticateS3-39] - createOrRenameToNewStyleUserDirectory: no action: use existing newDir=/home/ibgateway/tws_settings/iibpdahdkamdblnmllagdjehpkpmboaimkalppmn
+2026-12-23 10:05:30.427 INFO  [JTS-PostAuthenticateS3-39] - performLogSwitch() [force=false]
+2026-12-23 10:05:30.433 INFO  [JTS-PostAuthenticateS3-39] - Switching to a new encrypted log...
 
 === VENTANAS ABIERTAS AHORA ===
 

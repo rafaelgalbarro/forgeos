@@ -1,0 +1,51 @@
+
+=== CONTENEDOR ===
+estado=running reinicios=0 inicio=2026-12-20T17:27:16.485760906Z salud= politica=always
+TRADING_MODE=live
+
+=== EVENTOS IBC (últimas 3000 líneas) ===
+
+=== ARRANQUES DEL CONTENEDOR ===
+.> Starting IBC/IB gateway
+.> Starting IBC in live mode, with params:
+Starting IBC version  on 2026-12-20 at 17:27:16
+Starting Gateway with this command:
+2026-12-20 17:27:18:179 IBC: Starting Gateway
+Starting Gateway with this command:
+2026-12-21 04:30:04:848 IBC: Starting Gateway
+
+=== HISTORIAL DE CONEXIÓN DEL BROKER (pm2 ibkr-broker) ===
+18|ibkr-br | INFO:     127.0.0.1:49880 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:50626 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:41446 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:47698 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:33504 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:56746 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:40308 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:50148 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:44330 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:33988 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:57508 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:55990 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:42110 - "GET /api/ibkr/positions HTTP/1.1" 503 Service Unavailable
+18|ibkr-br | INFO:     127.0.0.1:60246 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:41102 - "GET /api/ibkr/positions HTTP/1.1" 503 Service Unavailable
+18|ibkr-br | INFO:     127.0.0.1:37026 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:50550 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:59692 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:50376 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:47110 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:34316 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:57508 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:58112 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:37650 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+18|ibkr-br | INFO:     127.0.0.1:46460 - "POST /api/ibkr/auto-reconnect HTTP/1.1" 422 Unprocessable Content
+
+=== VOLÚMENES DEL CONTENEDOR ===
+/root/ibc-full -> /home/ibgateway/ibc
+/root/ib-tws-settings -> /home/ibgateway/tws_settings
+
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

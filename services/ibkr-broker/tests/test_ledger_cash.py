@@ -1,15 +1,15 @@
 from app.main import IBKRClient
 
 
-def test_ledger_rows_give_cash_per_currency_and_nothing_else(monkeypatch):
+def test_ledger_prefix_gives_cash_per_currency_and_nothing_else():
     c = IBKRClient()
-    monkeypatch.setattr(c, "_known_accounts", lambda: ["U1"])
-    c.accountSummary(9101, "U1", "NetLiquidation", "349", "EUR")
-    c.accountSummary(9102, "U1", "$LEDGER-CashBalance", "213.4", "USD")
-    c.accountSummary(9102, "U1", "$LEDGER-CashBalance", "34.9", "EUR")
-    c.accountSummary(9102, "U1", "$LEDGER-CashBalance", "234.9", "BASE")
-    c.accountSummary(9102, "U1", "$LEDGER-TotalCashBalance", "999", "USD")
-    c.accountSummary(9102, "All", "$LEDGER-CashBalance", "500", "USD")
-    assert set(c.account_data) == {"U1"}
-    assert set(c.account_data["U1"]) == {"NetLiquidation", "CashBalance_USD", "CashBalance_EUR"}
-    assert c.account_data["U1"]["CashBalance_USD"]["value"] == "213.4"
+    c.accountSummary(9101, "U1", "UnrealizedPnL", "5", "EUR")
+    c.updateAccountValue("$LEDGER-CashBalance", "213.4", "USD", "U1")
+    c.updateAccountValue("$LEDGER-CashBalance", "34.9", "EUR", "U1")
+    c.updateAccountValue("$LEDGER-CashBalance", "234.9", "BASE", "U1")
+    c.updateAccountValue("$LEDGER-UnrealizedPnL", "999", "USD", "U1")
+    tags = c.account_data["U1"]
+    assert tags["CashBalance_USD"]["value"] == "213.4"
+    assert tags["CashBalance_EUR"]["value"] == "34.9"
+    assert "CashBalance_BASE" not in tags
+    assert tags["UnrealizedPnL"]["value"] == "5"

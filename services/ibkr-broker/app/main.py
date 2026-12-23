@@ -400,10 +400,6 @@ class IBKRClient(EWrapper, EClient):
         self.account_data: dict[str, dict[str, Any]] = {}
         self.positions_data: list[dict[str, Any]] = []
         self.orders_data: list[dict[str, Any]] = []
-        self.ledger_done = threading.Event()
-        self.ledger_rows = 0
-        self.ledger_tags: list[str] = []
-        self.updates_tags: set[str] = set()
         self.account_done = threading.Event()
         self._account_lock = threading.Lock()
         self._acct_update_done: dict[str, threading.Event] = {}
@@ -530,17 +526,6 @@ class IBKRClient(EWrapper, EClient):
             log.warning("IBKR fast-fail code=%s reqId=%s: %s", code, reqId, errorString)
 
     def accountSummary(self, reqId, account, tag, value, currency) -> None:
-        if reqId == 9102:
-            self.ledger_rows += 1
-            if "CashBalance" in str(tag) and len(self.ledger_tags) < 60:
-                self.ledger_tags.append(f"{str(account)[-4:]}/{tag}/{currency}")
-            # $LEDGER rows repeat NetLiquidation/PnL per currency: keep only the cash balances
-            cur = str(currency or "").upper()
-            # IB sends "$LEDGER-CashBalance"; an aggregated "All" row must never look like an account
-            name = str(tag).split("-", 1)[-1]
-            if name == "CashBalance" and cur and cur != "BASE" and account in self._known_accounts():
-                self.account_data.setdefault(account, {})[f"CashBalance_{cur}"] = {"value": value, "currency": cur}
-            return
         self.account_data.setdefault(account, {})[tag] = {"value": value, "currency": currency}
         # Per-currency cash balances (CashBalance arrives with currency=USD/EUR)
         if tag == "CashBalance" and currency:
@@ -550,14 +535,15 @@ class IBKRClient(EWrapper, EClient):
             }
 
     def accountSummaryEnd(self, reqId: int) -> None:
-        if reqId == 9102:
-            self.ledger_done.set()
-            return
         self.account_done.set()
 
     def updateAccountValue(self, key, val, currency, accountName) -> None:
-        if "Cash" in str(key):
-            self.updates_tags.add(f"{key}/{currency}/{bool(accountName)}")
+        # IB prefixes the per-currency rows: "$LEDGER-CashBalance". Without this the USD bought on 23/12
+        # were invisible. The BASE row is the sum of all currencies, not a cash balance.
+        if str(key) == "$LEDGER-CashBalance":
+            key = "CashBalance"
+        if key == "CashBalance" and str(currency or "").upper() == "BASE":
+            return
         wanted = {
             "NetLiquidation",
             "TotalCashValue",
@@ -885,12 +871,6 @@ class IBKRClient(EWrapper, EClient):
             if not self.account_done.wait(IBKR_WAIT_TIMEOUT_SEC):
                 raise TimeoutError("Timeout leyendo cuenta")
             self.cancelAccountSummary(9101)
-            # cash per currency (23/12: USD bought in the EUR account were invisible to the sizing)
-            self.ledger_done.clear()
-            self.ledger_rows, self.ledger_tags = 0, []
-            self.reqAccountSummary(9102, "All", "$LEDGER:ALL")
-            got = self.ledger_done.wait(5)
-            self.cancelAccountSummary(9102)
             for account in self._known_accounts():
                 tags_for = self.account_data.get(account) or {}
                 if "NetLiquidation" not in tags_for and "TotalCashValue" not in tags_for:
@@ -898,9 +878,9 @@ class IBKRClient(EWrapper, EClient):
                 # Always refresh CashBalance_USD/EUR via account updates when missing
                 elif "CashBalance_USD" not in tags_for and "CashBalance_EUR" not in tags_for:
                     self._fill_account_via_updates(account)
-            if not any("CashBalance_" in k for t in self.account_data.values() for k in t):
-                log.warning("CASH BY CURRENCY missing: ledger end=%s rows=%s tags=%s updates=%s errors=%s",
-                            got, self.ledger_rows, self.ledger_tags, sorted(self.updates_tags)[:60], self.errors[-3:])
+            missing = [a for a in self._known_accounts() if not any(k.startswith("CashBalance_") for k in self.account_data.get(a) or {})]
+            if missing:
+                log.warning("CASH BY CURRENCY missing for %s", missing)
             return self.account_data
 
     def positions(self) -> list[dict[str, Any]]:

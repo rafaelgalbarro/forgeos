@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { ibkrCostGate, ibkrRoundTripCostPct } from "@/lib/trading/costs/ibkr-stock-costs";
+import { qtyToPassCostGate, ibkrCostGate, ibkrRoundTripCostPct } from "@/lib/trading/costs/ibkr-stock-costs";
 
 describe("IBKR stock cost gate", () => {
   it("1 share of SMCI ($33) costs ~2% round trip and is blocked", () => {
@@ -16,5 +16,15 @@ describe("IBKR stock cost gate", () => {
   });
   it("a €450 EU order passes", () => {
     expect(ibkrCostGate({ ccy: "EUR", shares: 10, price: 45, targetPrice: 47.7 }).ok).toBe(true);
+  });
+
+  it("enlarges to the smallest profitable order, within cash and stop limits", () => {
+    process.env.IB_MAX_ROUNDTRIP_COST_PCT = "1.5";
+    const base = { ccy: "USD", shares: 1, price: 50, targetPrice: 53, stopPrice: 49, nav: 370 };
+    expect(qtyToPassCostGate({ ...base, cash: 213 })).toBe(3); // $150 ≥ $133
+    expect(qtyToPassCostGate({ ...base, cash: 140 })).toBeNull(); // 3 shares do not fit
+    expect(qtyToPassCostGate({ ...base, cash: 213, stopPrice: 40 })).toBeNull(); // loses $30 > 3 %
+    expect(qtyToPassCostGate({ ...base, cash: 213, stopPrice: null })).toBeNull();
+    delete process.env.IB_MAX_ROUNDTRIP_COST_PCT;
   });
 });

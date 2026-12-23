@@ -4,7 +4,7 @@
  * Solo servidor (API routes) â€” llama IBKR FastAPI directamente, sin loopback HTTP a Next.js.
  */
 
-import { ibkrCostGate } from '@/lib/trading/costs/ibkr-stock-costs'
+import { ibkrCostGate, qtyToPassCostGate } from '@/lib/trading/costs/ibkr-stock-costs'
 import 'server-only'
 
 import { RiskManager } from './risk/risk-manager'
@@ -3263,6 +3263,21 @@ export class TradingEngine {
       })
     }
     if (kind === 'stocks' && (process.env.IB_COST_GATE ?? 'true').trim().toLowerCase() !== 'false') {
+      if (!sized.fractional && (process.env.IB_SIZE_TO_COST_GATE ?? 'false').trim().toLowerCase() === 'true') {
+        const enlarged = qtyToPassCostGate({
+          ccy: sizingCurrency === 'EUR' ? 'EUR' : 'USD',
+          shares: resolvedShares,
+          price: priceData.currentPrice,
+          targetPrice: riskOk.takeProfitPrice,
+          cash: cashForSizing,
+          stopPrice: riskOk.stopLossPrice,
+          nav: Math.max(cashForSizing, account.navUSD > 0 ? account.navUSD : 0),
+        })
+        if (enlarged != null && enlarged > resolvedShares) {
+          console.log(`[AutoExecute] ${ticker} tamaño ${resolvedShares} → ${enlarged} acciones (importe mínimo rentable)`)
+          resolvedShares = enlarged
+        }
+      }
       const gate = ibkrCostGate({
         ccy: sizingCurrency === 'EUR' ? 'EUR' : 'USD',
         shares: resolvedShares,

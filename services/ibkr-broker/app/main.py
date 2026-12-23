@@ -400,6 +400,7 @@ class IBKRClient(EWrapper, EClient):
         self.account_data: dict[str, dict[str, Any]] = {}
         self.positions_data: list[dict[str, Any]] = []
         self.orders_data: list[dict[str, Any]] = []
+        self.ledger_done = threading.Event()
         self.account_done = threading.Event()
         self._account_lock = threading.Lock()
         self._acct_update_done: dict[str, threading.Event] = {}
@@ -526,6 +527,12 @@ class IBKRClient(EWrapper, EClient):
             log.warning("IBKR fast-fail code=%s reqId=%s: %s", code, reqId, errorString)
 
     def accountSummary(self, reqId, account, tag, value, currency) -> None:
+        if reqId == 9102:
+            # $LEDGER rows repeat NetLiquidation/PnL per currency: keep only the cash balances
+            cur = str(currency or "").upper()
+            if tag == "CashBalance" and cur and cur != "BASE":
+                self.account_data.setdefault(account, {})[f"CashBalance_{cur}"] = {"value": value, "currency": cur}
+            return
         self.account_data.setdefault(account, {})[tag] = {"value": value, "currency": currency}
         # Per-currency cash balances (CashBalance arrives with currency=USD/EUR)
         if tag == "CashBalance" and currency:
@@ -535,6 +542,9 @@ class IBKRClient(EWrapper, EClient):
             }
 
     def accountSummaryEnd(self, reqId: int) -> None:
+        if reqId == 9102:
+            self.ledger_done.set()
+            return
         self.account_done.set()
 
     def updateAccountValue(self, key, val, currency, accountName) -> None:
@@ -865,6 +875,11 @@ class IBKRClient(EWrapper, EClient):
             if not self.account_done.wait(IBKR_WAIT_TIMEOUT_SEC):
                 raise TimeoutError("Timeout leyendo cuenta")
             self.cancelAccountSummary(9101)
+            # cash per currency (23/12: USD bought in the EUR account were invisible to the sizing)
+            self.ledger_done.clear()
+            self.reqAccountSummary(9102, "All", "$LEDGER:ALL")
+            self.ledger_done.wait(5)
+            self.cancelAccountSummary(9102)
             for account in self._known_accounts():
                 tags_for = self.account_data.get(account) or {}
                 if "NetLiquidation" not in tags_for and "TotalCashValue" not in tags_for:

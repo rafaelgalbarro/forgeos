@@ -202,8 +202,17 @@ export function pickStockAccountCapitalFromMap(
 }
 
 /**
+ * Part of the EUR cash counted as USD buying power. Default 0: IB rejected every US order not covered
+ * by real USD cash in this account ("Inactive", Nov–Dec). STOCKS_US_EUR_SHARE=0.9 restores the old rule.
+ */
+export function usBuyEurShare(): number {
+  const n = Number(process.env.STOCKS_US_EUR_SHARE ?? "0");
+  return Number.isFinite(n) ? Math.min(0.9, Math.max(0, n)) : 0;
+}
+
+/**
  * USD buying power of the EUR stocks account for a US stock BUY:
- * USD cash (or minus a USD loan) + 90 % of EUR cash at a conservative EUR/USD, capped by
+ * USD cash (or minus a USD loan) + usBuyEurShare() of EUR cash at a conservative EUR/USD, capped by
  * AvailableFunds. Disabled with STOCKS_US_FROM_EUR_ACCOUNT=false.
  */
 export function usdBuyingPowerFromEurAccount(
@@ -216,8 +225,9 @@ export function usdBuyingPowerFromEurAccount(
   if (!id) return null;
   const { cashUsd, cashEur, availableFunds, availableFundsCurrency } = extractAccountCashFromTags(accountMap[id]);
   const fx = eurUsdFxForMargin();
-  let usable = cashUsd + Math.max(0, cashEur) * fx * 0.9;
-  let detail = `USD $${cashUsd.toFixed(2)} + 90% de EUR €${Math.max(0, cashEur).toFixed(2)} @${fx.toFixed(2)}`;
+  const share = usBuyEurShare();
+  let usable = cashUsd + Math.max(0, cashEur) * fx * share;
+  let detail = `USD $${cashUsd.toFixed(2)} + ${(share * 100).toFixed(0)}% de EUR €${Math.max(0, cashEur).toFixed(2)} @${fx.toFixed(2)}`;
   const afUsd = availableFunds > 0 ? (availableFundsCurrency === "USD" ? availableFunds : availableFunds * fx) : 0;
   if (afUsd > 0 && afUsd < usable) {
     usable = afUsd;

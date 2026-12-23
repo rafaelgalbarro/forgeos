@@ -2,7 +2,7 @@
  * World-class multi-agent signal helpers for ForgeOS trading.
  */
 
-import { eurUsdFxForMargin } from "@/lib/trading/stock-account-capital";
+import { eurUsdFxForMargin, usBuyEurShare } from "@/lib/trading/stock-account-capital";
 import "server-only";
 
 import { getBatchQuotes } from "@/lib/market-data/eodhd";
@@ -552,7 +552,7 @@ export async function runPreOrderRiskCheck(input: {
     const alt = await fetchCapitalSnapshotForAccount(ibkrEurStocksAccountId()).catch(() => null);
     if (alt) {
       const fx = eurUsdFxForMargin();
-      let altUsd = alt.cashUSD + Math.max(0, alt.cashEUR) * fx * 0.9;
+      let altUsd = alt.cashUSD + Math.max(0, alt.cashEUR) * fx * usBuyEurShare();
       if (alt.availableFunds > 0) altUsd = Math.min(altUsd, alt.availableFunds * fx);
       if (altUsd > available) {
         capital = alt;

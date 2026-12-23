@@ -58,3 +58,25 @@ export function ibkrCostGate(args: { ccy: StockCcy; shares: number; price: numbe
       : `comisiones ida+vuelta ${costPct.toFixed(2)}% > ${maxPct.toFixed(2)}% del importe (orden ${(shares * price).toFixed(2)} ${ccy}; haría falta ≥ ${minValue.toFixed(0)} ${ccy})`,
   };
 }
+
+/**
+ * One order large enough to pay its commissions instead of being skipped as too small.
+ * Overrides the confidence-based size, so it stays off unless the owner sets IB_SIZE_TO_COST_GATE=true.
+ * Smallest whole-share quantity that passes the cost gate, if it fits in 95 % of the cash and the loss
+ * at the stop stays ≤ maxLossPct of the account; null when it does not (the entry is then skipped).
+ */
+export function qtyToPassCostGate(args: {
+  ccy: StockCcy; shares: number; price: number; targetPrice?: number | null; cash: number; stopPrice?: number | null; nav: number; maxLossPct?: number;
+}): number | null {
+  const { ccy, price, cash, nav } = args;
+  if (!(price > 0) || !(cash > 0)) return null;
+  const maxQty = Math.floor((cash * 0.95) / price);
+  for (let q = Math.max(1, Math.floor(args.shares)); q <= maxQty; q += 1) {
+    if (!ibkrCostGate({ ccy, shares: q, price, targetPrice: args.targetPrice }).ok) continue;
+    const stop = args.stopPrice ?? 0;
+    if (!(stop > 0 && stop < price)) return null; // unknown risk: do not enlarge
+    const lossPct = nav > 0 ? (((price - stop) * q) / nav) * 100 : Infinity;
+    return lossPct <= (args.maxLossPct ?? 3) ? q : null;
+  }
+  return null;
+}

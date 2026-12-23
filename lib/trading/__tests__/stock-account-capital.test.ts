@@ -70,4 +70,18 @@ describe("stock-account-capital", () => {
       expect(pick.detail).toMatch(/U15513057/);
     }
   });
+
+  it("US stock spends only the real USD cash of the EUR account (23/12)", () => {
+    const map = {
+      U24225949: { CashBalance_USD: { value: "11", currency: "USD" } },
+      U15513057: {
+        CashBalance_EUR: { value: "34.9", currency: "EUR" }, CashBalance_USD: { value: "213.4", currency: "USD" },
+        AvailableFunds: { value: "234.94", currency: "EUR" },
+      },
+    };
+    const us = pickStockAccountCapitalFromMap(map, "AAPL");
+    expect(us.accountId).toBe("U15513057");
+    expect(us.usableCash).toBeCloseTo(213.4, 2);
+    expect(pickStockAccountCapitalFromMap(map, "MC").usableCash).toBeCloseTo(34.9, 2);
+  });
 });

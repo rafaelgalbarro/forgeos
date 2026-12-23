@@ -1,0 +1,26 @@
+
+=== OANDA: límites de riesgo ===
+FOREX_BOT_MIN_LOT_MAX_RISK_PCT=2
+FOREX_BOT_MAX_POSITIONS=3
+FX_FWD_MIN_TRADES=30
+FX_FWD_WINDOW=30
+FX_OWNER_CONFIRMED=F35_SARDAR_DE30_H1
+
+=== KRAKEN: límites ===
+CRYPTO_LIVE_MAX_NOTIONAL_EUR=15
+CRYPTO_LIVE_MAX_POSITIONS=4
+CRYPTO_LIVE_STRATEGIES=
+FUTURES_SHADOW_MODE=true
+FUTURES_MAX_LEVERAGE=2
+FUTURES_LIVE_STRATEGIES=TREND_PULLBACK_1H_SHORT
+FUTURES_EXTRA_DISABLED=RSI2_TREND,FUNDING,RS_VS,BTC_SEASONAL
+FUTURES_FWD_MIN_TRADES=30
+FUTURES_LIVE_ONLY=C40_F07_MACD_AO_H4
+FUTURES_OWNER_CONFIRMED=C40_F07_MACD_AO_H4
+
+=== OANDA: contratos ===
+DE30 {"symbol":"DE30.pro","digits":1,"point":0.1,"contract_size":25,"volume_min":0.002,"volume_step":0.002,"volume_max":12,"tick_size":0.1,"tick_value":2.5,"tick_value_loss":2.5,"stops_level":0,"filling_mode":1,"trade_mode":4,"currency_profit":"EUR","currency_base":"EUR","bid":26516.9,"ask":26519.2,"time":1798028112}
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

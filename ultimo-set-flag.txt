@@ -1,8 +1,8 @@
 
-=== AJUSTE FUTURES_FWD_MIN_TRADES ===
+=== AJUSTE FX_OWNER_CONFIRMED ===
 antes: 
-FUTURES_FWD_MIN_TRADES=30
-forgeos-crypto-engine reiniciado
+FX_OWNER_CONFIRMED=F35_SARDAR_DE30_H1
+forgeos y scheduler reiniciados
 --- preparación ---
 líneas clave: 7
 256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)

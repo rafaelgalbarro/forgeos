@@ -115,7 +115,7 @@ IBKR_CONNECT_TIMEOUT_SECONDS=30
 {
   "dayKey": "2026-12-23",
   "dayStartCapital": 72.6113,
-  "dayPnl": -0.18429999999999325,
+  "dayPnl": -0.18089999999999407,
   "exitsOnly": false,
   "dailyLimitHit": false
 }
@@ -124,7 +124,7 @@ IBKR_CONNECT_TIMEOUT_SECONDS=30
 señales registradas=92 cerradas=92 mejoraron=72 → listo=True (requiere ≥20 cerradas y mayoría mejorando)
 
 === CUENTAS IBKR (efectivo y posiciones) ===
-U15513057 base= EUR NAV= 349.19 Disponible= 235.02 USD= None EUR= None
+U15513057 base= EUR NAV= 349.25 Disponible= 234.99 USD= None EUR= None
 U24225949 base= EUR NAV= 131.04 Disponible= 97.16 USD= None EUR= None
    U24225949 HYDC 2.0 USD coste= 2.0243
    U15513057 GNLN 0.25 USD coste= 42.696
@@ -211,7 +211,6 @@ U24225949 base= EUR NAV= 131.04 Disponible= 97.16 USD= None EUR= None
 17|forgeos | [Scheduler] Error en ciclo: fetch failed
 
 === CRIPTO: motor ===
-2026-12-23 12:28:09 +00:00: [Kraken/Futures] cycle margin=72.4371 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=3 orders=0 shadow=2 held=[PF_XRPUSD:RS_VS_BTC_1H_SHORT:stop_0.46%<0.6%]
 2026-12-23 12:28:09 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=3 orders=0 held=1 7195ms
 2026-12-23 12:29:09 +00:00: [Kraken/Futures] cycle margin=72.4358 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=3 orders=0 shadow=1 held=[PF_XRPUSD:RS_VS_BTC_1H_SHORT:stop_0.46%<0.6% | PF_ADAUSD:RS_VS_BTC_1H_SHORT:stop_
 2026-12-23 12:29:09 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=3 orders=0 held=2 6716ms
@@ -221,6 +220,7 @@ U24225949 base= EUR NAV= 131.04 Disponible= 97.16 USD= None EUR= None
 2026-12-23 12:31:07 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=0 orders=0 held=0 11178ms
 2026-12-23 12:32:13 +00:00: [Kraken/Futures] cycle margin=72.4270 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 shadow=0 held=[PF_LTCUSD:RS_VS_BTC_1H_SHORT:stop_0.38%<0.6%]
 2026-12-23 12:32:13 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 held=1 6403ms
+2026-12-23 12:33:13 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=0 orders=0 held=0 5662ms
 2026-12-23 12:14:52 +00:00: (Use `node --trace-warnings ...` to show where the warning was created)
 2026-12-23 12:20:46 +00:00: (node:1535742) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 2026-12-23 12:20:46 +00:00: (Use `node --trace-warnings ...` to show where the warning was created)

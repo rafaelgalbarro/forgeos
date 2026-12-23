@@ -23,6 +23,7 @@ import {
 import {
   futuresMaxLeverage,
   futuresShadowMode,
+  isFuturesOwnerConfirmed,
   isFuturesStrategyLive,
 } from "@/lib/trading/crypto/futures-config";
 import {
@@ -139,7 +140,11 @@ function futuresForwardGate(strategy: string, side: "long" | "short"): { ok: boo
     fwdCache = { at: Date.now(), map };
   }
   const rec = fwdCache.map.get(`${strategy.toUpperCase()}|${side}`) ?? { n: 0, sum: 0 };
-  if (rec.n < minN) return { ok: false, reason: `rodaje_${rec.n}_${minN}` };
+  const need = isFuturesOwnerConfirmed(strategy) ? Math.min(minN, 5) : minN;
+  if (rec.n < need) {
+    if (isFuturesOwnerConfirmed(strategy)) return { ok: true, reason: null };
+    return { ok: false, reason: `rodaje_${rec.n}_${need}` };
+  }
   if (rec.sum <= 0) return { ok: false, reason: `fwd_${rec.sum.toFixed(2)}EUR` };
   return { ok: true, reason: null };
 }
@@ -777,14 +782,17 @@ export async function runKrakenFuturesAnalysisCycle(): Promise<{
     collected.push(...rankSignals(raw, strategyReliabilityMap()));
   }
 
+  const rankBefore = (a: RankedSignal, b: RankedSignal): number =>
+    Number(isFuturesStrategyLive(b.strategyId)) - Number(isFuturesStrategyLive(a.strategyId)) || b.score - a.score;
   const bestByKey = new Map<string, RankedSignal>();
   for (const s of collected) {
     if (s.direction !== "BUY" && s.direction !== "SELL") continue;
     const key = `${s.pair}:${s.direction}`;
     const prev = bestByKey.get(key);
-    if (!prev || s.score > prev.score) bestByKey.set(key, s);
+    // a strategy that may trade real never loses its slot to one that is only simulated
+    if (!prev || rankBefore(s, prev) < 0) bestByKey.set(key, s);
   }
-  const ranked = [...bestByKey.values()].sort((a, b) => b.score - a.score);
+  const ranked = [...bestByKey.values()].sort(rankBefore);
 
   const maxPos = cryptoLiveMaxPositions();
   const openCount = listOpenCryptoJournal({ shadow: false }).filter(

@@ -75,7 +75,24 @@ export function futuresDisabledStrategies(): Set<string> {
   return new Set(raw.toUpperCase().split(/[,\s]+/).filter(Boolean));
 }
 
+function envList(key: string): Set<string> {
+  const raw = readCryptoEnvLocal(key) ?? process.env[key] ?? "";
+  return new Set(raw.toUpperCase().split(/[,\s]+/).filter(Boolean));
+}
+
+/** 23/12: when set, real money ONLY for these ids (exact); everything else stays in simulation. */
+export function futuresLiveOnly(): Set<string> {
+  return envList("FUTURES_LIVE_ONLY");
+}
+
+/** Strategies the owner confirmed one by one: no long warm-up (see futuresForwardGate). */
+export function isFuturesOwnerConfirmed(strategyId: string): boolean {
+  return envList("FUTURES_OWNER_CONFIRMED").has(strategyId.trim().toUpperCase());
+}
+
 export function isFuturesStrategyLive(strategyId: string): boolean {
+  const only = futuresLiveOnly();
+  if (only.size && !only.has(strategyId.trim().toUpperCase())) return false;
   const list = parseFuturesLiveStrategiesList();
   // entries are prefixes too ("RSI2_TREND" = RSI2_TREND_15M and RSI2_TREND_1H): the remote flag is capped at 60 chars
   const sid = strategyId.trim().toUpperCase();

@@ -35,6 +35,13 @@ export function killSwitchState(trades: readonly FxTrade[], strategy: string): {
   return { demoted: true, reason, since };
 }
 
+export const OWNER_MIN_TRADES = 5;
+
+/** Exact id match against a comma list ("A,B"): never a prefix, so one confirmation opens one strategy. */
+export function ownerConfirmed(list: string | null | undefined, id: string): boolean {
+  return (list ?? "").toUpperCase().split(/[,\s]+/).filter(Boolean).includes(id.trim().toUpperCase());
+}
+
 /**
  * Forward gate (review 02/12): the backtest picks the best of ~1,200 combinations, so part of each
  * edge is luck. Real money now also needs the combination's OWN forward record (real + simulated
@@ -43,7 +50,11 @@ export function killSwitchState(trades: readonly FxTrade[], strategy: string): {
  * generating trades, so it earns its way back automatically.
  */
 export function forwardGate(trades: readonly FxTrade[], strategy: string, instrument?: string): { ok: boolean; reason: string | null; n: number; sumR: number } {
-  const minN = Math.max(0, Number(process.env.FX_FWD_MIN_TRADES ?? "5") || 0);
+  // 23/12: strategies the owner confirmed one by one (FX_OWNER_CONFIRMED) skip the long warm-up, but
+  // their own record must stay positive from the 5th trade on, and the kill switch still applies.
+  const confirmed = ownerConfirmed(process.env.FX_OWNER_CONFIRMED, strategy);
+  const cfgMin = Math.max(0, Number(process.env.FX_FWD_MIN_TRADES ?? "5") || 0);
+  const minN = confirmed ? Math.min(cfgMin, OWNER_MIN_TRADES) : cfgMin;
   const win = Math.max(3, Number(process.env.FX_FWD_WINDOW ?? "12") || 12);
   if (minN === 0) return { ok: true, reason: null, n: 0, sumR: 0 };
   const recs = trades
@@ -51,6 +62,7 @@ export function forwardGate(trades: readonly FxTrade[], strategy: string, instru
     .sort((a, b) => Date.parse(a.closedAt!) - Date.parse(b.closedAt!));
   const last = recs.slice(-win);
   const sumR = last.reduce((s, t) => s + t.rMultiple!, 0);
+  if (confirmed && recs.length < minN) return { ok: true, reason: null, n: recs.length, sumR };
   if (recs.length < minN) return { ok: false, reason: `rodaje ${recs.length}/${minN} ops`, n: recs.length, sumR };
   if (sumR <= 0) return { ok: false, reason: `${sumR.toFixed(1)} R en sus últimas ${last.length}`, n: recs.length, sumR };
   return { ok: true, reason: null, n: recs.length, sumR };

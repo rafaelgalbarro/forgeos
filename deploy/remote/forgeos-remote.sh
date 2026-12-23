@@ -510,10 +510,10 @@ PY
 do_set_flag() {
   local key="${1%%:*}" val="${1#*:}"
   case "$key" in
-    CRYPTO_LIVE_MAX_NOTIONAL_EUR|CRYPTO_LIVE_MAX_POSITIONS|FUTURES_MAX_LEVERAGE|STOCKS_EXECUTION_ENABLED|STOCKS_EXECUTION_US|STOCKS_EXECUTION_EU|STOCKS_EXECUTION_PREMARKET|STOCKS_MAX_POSITIONS_PER_ACCOUNT|FOREX_BOT_MODE|FOREX_BOT_LIVE_CONFIRM|FOREX_BOT_RISK_PCT|FOREX_BOT_MAX_POSITIONS|FOREX_BOT_MIN_LOT_MAX_RISK_PCT|IB_COST_GATE|IB_MAX_ROUNDTRIP_COST_PCT|STOCKS_US_FROM_EUR_ACCOUNT|GAP_GO_ENABLED|GAP_GO_NOTIONAL_USD|STOCKS_CYCLE_MAX_TICKERS|PM_BOT_ENABLED|PM_BOT_NOTIONAL_USD|STOCKS_MONITOR_HOLD|FUTURES_EXTRA_DISABLED|FUTURES_LIVE_STRATEGIES|FUTURES_SHADOW_MODE|FX_REAL_MIN_TF|FX_FWD_MIN_TRADES|FX_FWD_WINDOW|FUTURES_FWD_MIN_TRADES|FUTURES_FWD_WINDOW) ;;
+    CRYPTO_LIVE_MAX_NOTIONAL_EUR|CRYPTO_LIVE_MAX_POSITIONS|FUTURES_MAX_LEVERAGE|STOCKS_EXECUTION_ENABLED|STOCKS_EXECUTION_US|STOCKS_EXECUTION_EU|STOCKS_EXECUTION_PREMARKET|STOCKS_MAX_POSITIONS_PER_ACCOUNT|FOREX_BOT_MODE|FOREX_BOT_LIVE_CONFIRM|FOREX_BOT_RISK_PCT|FOREX_BOT_MAX_POSITIONS|FOREX_BOT_MIN_LOT_MAX_RISK_PCT|IB_COST_GATE|IB_MAX_ROUNDTRIP_COST_PCT|STOCKS_US_FROM_EUR_ACCOUNT|GAP_GO_ENABLED|GAP_GO_NOTIONAL_USD|STOCKS_CYCLE_MAX_TICKERS|PM_BOT_ENABLED|PM_BOT_NOTIONAL_USD|STOCKS_MONITOR_HOLD|FUTURES_EXTRA_DISABLED|FUTURES_LIVE_STRATEGIES|FUTURES_SHADOW_MODE|FX_REAL_MIN_TF|FX_FWD_MIN_TRADES|FX_FWD_WINDOW|FUTURES_FWD_MIN_TRADES|FUTURES_FWD_WINDOW|FX_OWNER_CONFIRMED|FUTURES_LIVE_ONLY|FUTURES_OWNER_CONFIRMED) ;;
     *) echo "clave no permitida: $key"; exit 2;;
   esac
-  if [ "$key" = STOCKS_MONITOR_HOLD ] || [ "$key" = FUTURES_EXTRA_DISABLED ] || [ "$key" = FUTURES_LIVE_STRATEGIES ]; then
+  if [ "$key" = STOCKS_MONITOR_HOLD ] || [ "$key" = FUTURES_EXTRA_DISABLED ] || [ "$key" = FUTURES_LIVE_STRATEGIES ] || [ "$key" = FX_OWNER_CONFIRMED ] || [ "$key" = FUTURES_LIVE_ONLY ] || [ "$key" = FUTURES_OWNER_CONFIRMED ]; then
     val="$(echo "$val" | tr -cd 'A-Z0-9_.')"; val="${val//./,}"
   elif [ "$key" = FOREX_BOT_MODE ]; then
     val="$(echo "$val" | tr 'A-Z' 'a-z')"
@@ -1030,6 +1030,22 @@ case "$ACTION" in
     done
     [ $ok -ne 0 ] && { echo "sin conexión en 5 min (el contenedor nuevo sigue esperando la aprobación; ib-gateway-old queda para volver atrás)"; docker logs --tail 15 ib-gateway 2>&1 | grep -viE 'password|userid' | grep IBC | cut -c1-200; }
     ls -la /root/ib-tws-settings | head
+    true
+    ;;
+  fx-specs)
+    # Read-only: broker contract data + current risk limits (ARG = symbols separated by '.')
+    sec "OANDA: límites de riesgo"
+    grep -E "^(FOREX_BOT_[A-Z_]*(RISK|POS|LOSS|LEVERAGE)[A-Z_]*|FX_[A-Z_]+)=" .env.local
+    sec "KRAKEN: límites"
+    grep -E "^(FUTURES_[A-Z_]+|CRYPTO_LIVE_[A-Z_]+|CRYPTO_MAX[A-Z_]*)=" .env.local | grep -viE "key|secret"
+    sec "OANDA: contratos"
+    node -e '
+      const fs=require("fs"); const env={}; for (const l of fs.readFileSync(".env.local","utf8").split("\n")) { const m=/^(MT5_[A-Z_]+)=(.*)$/.exec(l); if (m) env[m[1]]=m[2].replace(/^["\x27]|["\x27]$/g,""); }
+      const base=(env.MT5_BRIDGE_URL||"http://127.0.0.1:8004").replace(/\/$/,""); const h={"X-Bridge-Key":env.MT5_BRIDGE_KEY||""};
+      (async()=>{ for (const s of (process.argv[1]||"DE30.US100.USD_JPY.GOLD").split(".")) { try {
+        const r=await (await fetch(`${base}/resolve?base=${encodeURIComponent(s)}`,{headers:h})).json();
+        const i=await (await fetch(`${base}/symbol?symbol=${encodeURIComponent(r.symbol)}`,{headers:h})).json(); console.log(s, JSON.stringify(i).slice(0,700)); } catch(e){ console.log(s,"error",e.message);} } })();
+    ' "$ARG"
     true
     ;;
   gateway-restart-log)

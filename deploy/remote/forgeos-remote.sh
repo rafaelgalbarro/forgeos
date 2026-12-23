@@ -1032,6 +1032,24 @@ case "$ACTION" in
     ls -la /root/ib-tws-settings | head
     true
     ;;
+  ib-convert)
+    # ARG = ACCOUNT:EUR (simulación) | ACCOUNT:EUR:REAL. One real conversion per day (marker file).
+    IFS=':' read -r acct eur real <<< "$ARG"
+    [ -n "$eur" ] || { echo "uso: ib-convert CUENTA:EUR[:REAL]"; exit 2; }
+    ibc() { curl -s --max-time 90 "$@" -H "X-Internal-API-Key: $API_KEY" -H 'Content-Type: application/json'; }
+    cash() { ibc http://localhost:8002/api/ibkr/account | A="$acct" python3 -c 'import json,os,sys; d=json.load(sys.stdin).get(os.environ["A"],{}); print({k:v.get("value") for k,v in d.items() if k.startswith("CashBalance") or k in ("AvailableFunds","NetLiquidation","TotalCashValue")})'; }
+    sec "IB: saldo antes ($acct)"; cash
+    wi=true; mark="/var/www/forgeos/.forgeos/ib-convert-$(date +%F)-$acct"
+    if [ "$real" = REAL ]; then
+      [ -f "$mark" ] && { echo "ya se hizo un cambio real hoy en $acct: no se repite"; exit 9; }
+      wi=false; date -u > "$mark"
+    fi
+    sec "IB: vender $eur EUR → USD (simulación=$wi)"
+    r="$(ibc -X POST http://localhost:8002/api/ibkr/convert-eur-usd -d "{\"account\":\"$acct\",\"eur\":$eur,\"what_if\":$wi}")"; echo "$r"
+    if [ "$wi" = false ] && ! echo "$r" | grep -q '"status":"Filled"'; then echo "NO confirmado como ejecutado: revisar saldo antes de repetir"; fi
+    sleep 6; sec "IB: saldo después"; cash
+    true
+    ;;
   fx-specs)
     # Read-only: broker contract data + current risk limits (ARG = symbols separated by '.')
     sec "OANDA: límites de riesgo"

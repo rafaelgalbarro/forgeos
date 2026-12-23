@@ -662,6 +662,8 @@ class IBKRClient(EWrapper, EClient):
             "initMarginChange": init_margin if init_margin else None,
             "maintMarginChange": maint_margin if maint_margin else None,
             "presubmittedAgeSec": None,
+            "commission": next((c for c in (getattr(orderState, k, None) for k in ("commissionAndFees", "commission", "minCommissionAndFees", "minCommission")) if isinstance(c, (int, float)) and 0 <= c < 1e300), None),
+            "commissionCurrency": getattr(orderState, "commissionAndFeesCurrency", None) or getattr(orderState, "commissionCurrency", None),
         }
         try:
             oid = int(orderId)
@@ -2795,6 +2797,61 @@ class IBKRClient(EWrapper, EClient):
         log.info("PROTECT %s %s qty=%s SL=%s TP=%s → %s", account, symbol, quantity, sl, tp, result)
         return {"ok": all(r["status"] in IBKR_ACCEPTED_STATUSES for r in result), "oca": oca, "orders": result}
 
+    def convert_eur_to_usd(self, *, account: str, eur: float, what_if: bool = True) -> dict[str, Any]:
+        """
+        SELL EUR.USD on IDEALPRO (owner request 23/12). Limit 10 pips under the bid, cancelled if it has
+        not filled in 45 s, so nothing stays resting. what_if=True only asks IB for margin/commission.
+        """
+        from .forex_pairs import build_cash_contract, get_pair
+
+        self.ensure_connected()
+        pair = get_pair("EURUSD")
+        if not pair:
+            raise RuntimeError("par EURUSD no definido")
+        quote = self.forex_quote(pair)
+        bid = float(quote.get("bid") or 0)
+        if not 0.8 < bid < 1.6:
+            raise RuntimeError(f"sin cotización EUR/USD válida: {quote}")
+        o = Order()
+        o.action = "SELL"
+        o.orderType = "LMT"
+        o.totalQuantity = float(int(eur))
+        o.lmtPrice = round(bid - 0.0010, 4)
+        o.tif = "DAY"
+        o.account = account
+        o.whatIf = bool(what_if)
+        o.transmit = True
+        apply_order_legacy_attr_compat(o)
+        with self._order_id_lock:
+            oid = allocate_consecutive_order_ids(self, 1)[0]
+            self.place_ack_events[oid] = threading.Event()
+            self.order_context[oid] = {"kind": "FXCONV", "symbol": "EURUSD", "account": account}
+            self.placeOrder(oid, build_cash_contract(pair), o)
+        deadline = time.time() + (15 if what_if else 45)
+        status = "NO_ACK"
+        while time.time() < deadline:
+            time.sleep(0.5)
+            status = self.place_ack_status.get(oid, "NO_ACK")
+            if status in ("Filled", "Cancelled", "ApiCancelled", "Inactive") or (what_if and status != "NO_ACK"):
+                break
+        if not what_if and status not in ("Filled", "Cancelled", "ApiCancelled", "Inactive"):
+            try:
+                from ibapi.order_cancel import OrderCancel
+
+                self.cancelOrder(oid, OrderCancel())
+            except (ImportError, TypeError):
+                self.cancelOrder(oid)  # type: ignore[call-arg]
+            time.sleep(3)
+            status = self.place_ack_status.get(oid, status)
+        row = next((r for r in reversed(self.orders_data) if r.get("orderId") == oid), {})
+        errors = [f"{e.get('code')} {e.get('message')}" for e in self.place_ack_errors.get(oid, [])]
+        self.place_ack_events.pop(oid, None)
+        out = {"ok": status == "Filled" or (what_if and status not in ("Inactive", "Cancelled", "NO_ACK")), "whatIf": bool(what_if),
+               "orderId": oid, "status": status, "eur": o.totalQuantity, "bid": bid, "limit": o.lmtPrice,
+               "commission": row.get("commission"), "commissionCurrency": row.get("commissionCurrency"), "errors": errors}
+        log.info("FXCONV %s → %s", account, out)
+        return out
+
     def cancel_stale_presubmitted(self, max_age_seconds: float = 300.0) -> dict[str, Any]:
         """Cancel PreSubmitted orders older than max_age_seconds."""
         self.ensure_connected()
@@ -3163,6 +3220,28 @@ def cancel_all_ibkr_orders():
         return result
     except Exception as exc:
         audit("ORDERS_CANCEL_ALL_FAILED", None, {"error": str(exc)})
+        raise HTTPException(503, str(exc)) from exc
+
+
+class ConvertEurUsdRequest(BaseModel):
+    account: str = Field(min_length=1, max_length=32)
+    eur: float = Field(ge=50, le=1000)
+    what_if: bool = True
+
+
+@app.post("/api/ibkr/convert-eur-usd", dependencies=auth)
+def convert_eur_usd(body: ConvertEurUsdRequest):
+    """EUR → USD in one account; what_if (default) never sends a real order."""
+    if emergency_stop():
+        raise HTTPException(423, "Parada de emergencia activada")
+    if not settings.live_trading_enabled or settings.ibkr_read_only:
+        raise HTTPException(423, "Live trading desactivado o IBKR_READ_ONLY")
+    try:
+        out = ibkr.convert_eur_to_usd(account=body.account.strip(), eur=body.eur, what_if=body.what_if)
+        if not body.what_if:
+            audit("FX_CONVERT_EUR_USD", "EURUSD", out)
+        return out
+    except Exception as exc:
         raise HTTPException(503, str(exc)) from exc
 
 

@@ -1,0 +1,14 @@
+
+=== IB: saldo antes (U15513057) ===
+{'AvailableFunds': '236.83', 'NetLiquidation': '351.00', 'TotalCashValue': '236.83'}
+EUR/USD MT5 1.06762 Kraken 1.06758
+
+=== IB: vender 200 EUR → USD (simulación=true) ===
+{"ok":true,"whatIf":true,"orderId":2585,"status":"PreSubmitted","eur":200.0,"bid":1.06762,"limit":1.0666,"commission":0.0,"commissionCurrency":null,"errors":[]}
+
+=== IB: saldo después ===
+{'AvailableFunds': '236.83', 'NetLiquidation': '351.01', 'TotalCashValue': '236.83'}
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

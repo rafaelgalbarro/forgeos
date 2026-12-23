@@ -1,0 +1,79 @@
+
+=== LAUNCHER /root/ib-tws-settings/launcher.20261221.log 04:29:55–04:32 ===
+      1 cause=null
+      1 reason=DISCONNECT_AUTHORIZATION_FAILED
+      1 systemMessage=null,keepSocketOpen=false
+2026-12-21 04:30:05.881 WARN  [JTS-Main] - The locales jar directory resolved to '/home/ibgateway/tws_settings/jars' ('installDir' system property is not set).
+2026-12-21 04:30:06.679 WARN  [JTS-Main] - The locales jar directory resolved to '/home/ibgateway/tws_settings/jars' ('installDir' system property is not set).
+2026-12-21 04:30:06.679 WARN  [JTS-Main] - The locales jar directory resolved to '/home/ibgateway/tws_settings/jars' ('installDir' system property is not set).
+2026-12-21 04:30:06.747 WARN  [JTS-Main] - The locales jar directory resolved to '/home/ibgateway/tws_settings/jars' ('installDir' system property is not set).
+2026-12-21 04:30:07.912 INFO  [JTS-Main] - AB-DEBUG: Connection is initialized from ConnectionEndPoint: ldc1.ibllc.com:4001 (SSL)
+2026-12-21 04:30:07.916 INFO  [JTS-MiscUlrsRequester-5] - Connecting ldc1.ibllc.com:4001 (SSL) timeout=10000...
+2026-12-21 04:30:07.919 INFO  [AWT-EventQueue-0] - Reading data from '/home/ibgateway/tws_settings/iibpdahdkamdblnmllagdjehpkpmboaimkalppmn/autorestart'...
+2026-12-21 04:30:07.932 INFO  [AWT-EventQueue-0] - Deleting '/home/ibgateway/tws_settings/iibpdahdkamdblnmllagdjehpkpmboaimkalppmn/autorestart'...
+2026-12-21 04:30:08.096 INFO  [JTS-MiscUlrsRequester-5] - Connected to ldc1.ibllc.com:4001 (SSL)/202.38.4.21 remote-ip on local port 0 socket local addrs:port /172.17.0.2:48494
+2026-12-21 04:30:08.096 INFO  [JTS-MiscUlrsRequester-5] - Updating machine info [connectionAddress=/172.17.0.2]...
+2026-12-21 04:30:08.133 WARN  [JTS-MiscUlrsRequester-5] - Missing Tag for langTag:NO_PAPER_MAPPING
+2026-12-21 04:30:08.135 INFO  [JTS-AuthDispatcherS1-7] - Starting dispatcher thread [sessionID=1]...
+2026-12-21 04:30:08.138 INFO  [JTS-MiscUlrsRequester-5] - LOGIN_TIME_MONITOR	 false 04:30:08:137 since start = 0 thread delay = 0 global delay = 0 tag=null, cls=AuthDispatcher method=send
+2026-12-21 04:30:08.139 INFO  [JTS-AuthResponseMonitor-8] - Starting auth response monitor thread
+2026-12-21 04:30:08.345 INFO  [JTS-MISC URLsListenerS1-6] - Listener thread [sessionID=1] is ready to process messages.
+2026-12-21 04:30:08.394 INFO  [JTS-AuthDispatcherS1-7] - Received NS_MISC_URLS
+2026-12-21 04:30:08.395 INFO  [JTS-AuthDispatcherS1-7] - IBMiscUrl.miscUrlMessage()[sslRequired=true]
+2026-12-21 04:30:08.399 INFO  [JTS-AuthDispatcherS1-7] - Misc URL: scope is blank - setting userScope to EXTERNAL
+2026-12-21 04:30:08.401 INFO  [JTS-AuthDispatcherS1-7] - Misc URL: setting userScope to EXTERNAL
+2026-12-21 04:30:08.408 INFO  [JTS-AuthDispatcherS1-7] - Disconnecting ldc1.ibllc.com:4001 (SSL) [disconnectDetails=DisconnectDetails[sessionID=1,endPoint=ldc1.ibllc.com:4001 (SSL),reason=DISCONNECT_BY_DESIGN,cause=null,systemMess
+2026-12-21 04:30:08.412 INFO  [JTS-AuthDispatcherS1-7] - Socket closed.
+2026-12-21 04:30:08.413 INFO  [JTS-AuthDispatcherS1-7] - SocketTracker[name=name=MISC URLs(ldc1.ibllc.com:4001 (SSL)),usesCcpConMan=false,lastReadTimestamp=1797827408383,lastReadDateTime=2026-12-21T04:30:08.383,lastFixSendTime=].
+2026-12-21 04:30:08.413 INFO  [JTS-AuthDispatcherS1-7] - Interrupting dispatcher [sessionID=1]...
+2026-12-21 04:30:08.413 INFO  [JTS-AuthDispatcherS1-7] - Interrupting listener [sessionID=1,disconnectSocket=true]...
+2026-12-21 04:30:08.413 INFO  [JTS-MISC URLsListenerS1-6] - Socket or stream for connection ldc1.ibllc.com:4001 (SSL) was closed by another thread.
+2026-12-21 04:30:08.415 INFO  [JTS-AuthDispatcherS1-7] - Dispatcher thread terminating [sessionID=1,interrupted=true]...
+2026-12-21 04:30:08.416 INFO  [JTS-AuthResponseMonitor-8] - Terminating auth response monitor thread
+2026-12-21 04:30:09.348 ERROR [JTS-CachedThreadExecutor-12] - AdManager: get next image failed with status 404
+2026-12-21 04:30:09.409 INFO  [AWT-EventQueue-0] - AB-DEBUG: Connection is initialized from ConnectionEndPoint: ldc1.ibllc.com:4001 (SSL)
+2026-12-21 04:30:09.413 INFO  [AWT-EventQueue-0] - CONN CALC: Last connection attempt time is cleared!
+2026-12-21 04:30:09.413 INFO  [AWT-EventQueue-0] - CONN CALC: Last connection set as now:04:30:09:413
+2026-12-21 04:30:09.414 INFO  [AWT-EventQueue-0] - Prelogin delay:0
+2026-12-21 04:30:09.415 INFO  [JTS-Login-14] - Starting launcher login thread
+2026-12-21 04:30:09.416 INFO  [JTS-Login-14] - LauncherLoginThread.runLoginWithUI()[hotBackupStrategy=ON,loginAttempt=1,socketDelay=20000].
+2026-12-21 04:30:09.417 INFO  [JTS-Login-14] - SPLASH Connecting to server
+2026-12-21 04:30:09.425 INFO  [JTS-Login-14] - ### startLogin startTime=1797827409413
+2026-12-21 04:30:09.425 INFO  [JTS-Login-14] - ### loginAttempt loginAttempt=1
+2026-12-21 04:30:09.426 INFO  [JTS-Login-14] - Connecting ldc1.ibllc.com:4001 (SSL) timeout=20000...
+2026-12-21 04:30:09.428 INFO  [JTS-Login-14] - ### onSocketOpenStart socketOpenStart=1797827409426; endPoint=ldc1.ibllc.com; port=4001
+2026-12-21 04:30:09.469 INFO  [JTS-Login-14] - ### onSocketOpenEnd socketOpenEnd=1797827409469
+2026-12-21 04:30:09.469 INFO  [JTS-Login-14] - Connected to ldc1.ibllc.com:4001 (SSL)/202.38.4.21 remote-ip on local port 0 socket local addrs:port /172.17.0.2:48498
+2026-12-21 04:30:09.469 INFO  [JTS-Login-14] - Updating machine info [connectionAddress=/172.17.0.2]...
+2026-12-21 04:30:09.471 INFO  [JTS-Login-14] - JTSAuthConnection.onConnected(): lastKnownCipherStatus=INSECURE
+2026-12-21 04:30:09.472 INFO  [AWT-EventQueue-0] - Saving peer in jts.ini [hostPort=ldc1.ibllc.com:4001,context=IBMiscUrl.miscUrlsMessage]...
+2026-12-21 04:30:09.471 INFO  [JTS-Login-14] - Changing state for connection from PRELOGON to PRELOGON in C 2121902094: SessionSocket:2
+2026-12-21 04:30:09.476 INFO  [JTS-Login-14] - Authenticating
+2026-12-21 04:30:09.477 INFO  [JTS-Login-14] - AuthTimeoutMonitor-CCP: deactivate
+2026-12-21 04:30:09.478 INFO  [JTS-Login-14] - AuthTimeoutMonitor-CCP: timeout=20000
+2026-12-21 04:30:09.480 INFO  [JTS-Login-14] - AuthTimeoutMonitor-CCP: activate
+2026-12-21 04:30:09.480 INFO  [JTS-AuthTimeoutMonitorThread-CCP-19] - Starting auth timeout monitor thread for CCP
+2026-12-21 04:30:09.491 INFO  [JTS-Login-14] - SPLASH -0001 step 1 AuthDispatcher.connect
+2026-12-21 04:30:09.493 INFO  [JTS-Login-14] - Sending connect request
+2026-12-21 04:30:09.495 INFO  [JTS-AuthDispatcherS2-18] - Starting dispatcher thread [sessionID=2]...
+2026-12-21 04:30:09.496 INFO  [JTS-Login-14] - AuthDispatcher.initNSMsgVersionLimits: minVersion=51, maxVersion=52
+2026-12-21 04:30:09.497 INFO  [JTS-Login-14] - AuthDispatcher.NSConnectRequest: userSessionID=6b281bd6.00fe, beeDemoType=NULL
+2026-12-21 04:30:09.634 INFO  [JTS-Login-14] - SPLASH Authenticating
+2026-12-21 04:30:09.637 INFO  [JTS-CCPListenerS2-17] - Listener thread [sessionID=2] is ready to process messages.
+2026-12-21 04:30:09.642 INFO  [JTS-Login-14] - Terminating launcher login thread
+2026-12-21 04:30:09.674 INFO  [JTS-AuthDispatcherS2-18] - set nsMsgVersion: context=AuthStart; version=52
+2026-12-21 04:30:09.675 INFO  [JTS-AuthDispatcherS2-18] - Received NS_AUTH_START: 1
+2026-12-21 04:30:09.680 INFO  [JTS-AuthDispatcherS2-18] - pwd time to expiry ms: 2304548991000 days: 26674
+2026-12-21 04:30:09.680 INFO  [JTS-AuthDispatcherS2-18] - Long pwd allowed: true
+2026-12-21 04:30:09.722 INFO  [JTS-AuthDispatcherS2-18] - Disconnecting ldc1.ibllc.com:4001 (SSL) [disconnectDetails=DisconnectDetails[sessionID=2,endPoint=ldc1.ibllc.com:4001 (SSL),reason=DISCONNECT_AUTHORIZATION_FAILED,cause=nul
+2026-12-21 04:30:09.725 INFO  [JTS-AuthDispatcherS2-18] - Socket closed.
+2026-12-21 04:30:09.725 INFO  [JTS-AuthDispatcherS2-18] - AuthTimeoutMonitor-CCP: deactivate
+2026-12-21 04:30:09.725 INFO  [JTS-AuthTimeoutMonitorThread-CCP-19] - Terminating auth timeout monitor thread for CCP
+2026-12-21 04:30:09.725 INFO  [JTS-AuthDispatcherS2-18] - SocketTracker[name=name=CCP(ldc1.ibllc.com:4001 (SSL)),usesCcpConMan=false,lastReadTimestamp=1797827409673,lastReadDateTime=2026-12-21T04:30:09.673,lastFixSendTime=].
+2026-12-21 04:30:09.725 INFO  [JTS-AuthDispatcherS2-18] - Interrupting dispatcher [sessionID=2]...
+2026-12-21 04:30:09.725 INFO  [JTS-CCPListenerS2-17] - Socket or stream for connection ldc1.ibllc.com:4001 (SSL) was closed by another thread.
+2026-12-21 04:30:09.725 INFO  [JTS-AuthDispatcherS2-18] - Interrupting listener [sessionID=2,disconnectSocket=true]...
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

@@ -1,5 +1,8 @@
 
 === LAUNCHER /root/ib-tws-settings/launcher.20261221.log 04:29:55–04:32 ===
+      1 cause=null
+      1 reason=DISCONNECT_AUTHORIZATION_FAILED
+      1 systemMessage=null,keepSocketOpen=false
 2026-12-21 04:30:05.881 WARN  [JTS-Main] - The locales jar directory resolved to '/home/ibgateway/tws_settings/jars' ('installDir' system property is not set).
 2026-12-21 04:30:06.679 WARN  [JTS-Main] - The locales jar directory resolved to '/home/ibgateway/tws_settings/jars' ('installDir' system property is not set).
 2026-12-21 04:30:06.679 WARN  [JTS-Main] - The locales jar directory resolved to '/home/ibgateway/tws_settings/jars' ('installDir' system property is not set).

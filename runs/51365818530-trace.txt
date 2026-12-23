@@ -1,0 +1,88 @@
+
+=== TRAZA GILD en forgeos (últimas 6000 líneas) ===
+11|forgeos | [SmartExecution] checklist GILD PASS — spread=PASS volume=PASS macro=NO_DATA earnings=NO_DATA correlation=WARN
+11|forgeos | [SmartExecution] plan smart_1798037224818_9ceud GILD REAL=[LMT entry, monitor bracket/OCO] PLANNED=[ibkr_native_bracket, ibkr_native_oco, vwap_multi_slice_transmit, iceberg_display_size, atr_trailing_distance]
+11|forgeos | [AutoExecute] GILD BUY qty=1 precio=$162.60 SL=$159.35 TP=$172.36
+11|forgeos | [Signal] GILD → auto-ejecutar instantáneo (notional=$163)
+11|forgeos | [Signal] GILD: MOMENTUM conf=65% → auto-ejecutar
+11|forgeos | [AutoExecute] GILD BUY conf=65% qty=1 limit=$162.60 → llamando approveAndExecute/submitSupervisedLiveLimitOrder
+11|forgeos | [AutoExecute] GILD BUY → llamando submitSupervisedLiveLimitOrder qty=1 limitSuggested=$162.6 account=U15513057 outsideRth=true
+11|forgeos | [AutoExecute] GILD → precio obtenido: $162.6000
+11|forgeos | [AutoExecute] GILD → creando propuesta ibkr-broker (BUY qty=1 LMT=$162.6 ccy=USD primary=— account=U15513057)…
+11|forgeos | [AutoExecute] GILD → propuesta creada: id=1a20936e-3b54-485a-9ba2-a0f5cdc29a97
+11|forgeos | [AutoExecute] GILD → aprobando propuesta…
+11|forgeos | [AutoExecute] GILD → propuesta aprobada: token=7b2265787022…
+11|forgeos | [AutoExecute] GILD → ejecutando orden IBKR…
+11|forgeos | [Telegram] filtrado (solo operaciones): «❌ RECHAZADA GILD: IBKR status=PendingSubmit (not Submitted/PreSubmitted/Filled)»
+11|forgeos | [Signal] GILD: BUY status=ERROR conf=65% reason=Execute failed after APPROVED: IBKR status=PendingSubmit (not Submitted/PreSubmitted/Filled)
+11|forgeos | [AutoExecute] GILD → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] GILD price-source=rest $162.72 (EODHD-REST)
+11|forgeos | [AutoExecute] GILD → precio: $162.72 (EODHD-REST)
+11|forgeos | [ProStrategy] GILD: US_LISTED 09:51 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROS
+11|forgeos | [History] GILD: EODHD directo (191 barras)
+11|forgeos | [Signal] GILD BUY agents=MOMENTUM conf=65%
+11|forgeos | [Capital] GILD USD → U15513057 cashUSD=$106.02
+11|forgeos | [Telegram] filtrado (solo operaciones): «💡 OPORTUNIDAD 🇺🇸 GILD BUY 65% @ $162.72 — sin capital (cuenta U15513057 cuent»
+11|forgeos | [Signal] GILD: SIGNAL_NO_CAPITAL conf=65% price=$162.72 cuenta U15513057 cuenta U15513057 | USD $106.02 + 0% de EUR €5.49 @1.08 → utilizable $106.02
+11|forgeos | [AutoExecute] GILD → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] GILD price-source=rest $162.55 (EODHD-REST)
+11|forgeos | [AutoExecute] GILD → precio: $162.55 (EODHD-REST)
+11|forgeos | [ProStrategy] GILD: US_LISTED 09:55 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROS
+11|forgeos | [History] GILD: EODHD directo (191 barras)
+11|forgeos | [Signal] GILD BUY agents=MOMENTUM conf=65%
+11|forgeos | [Capital] GILD USD → U15513057 cashUSD=$106.02
+11|forgeos | [Signal] GILD: SIGNAL_NO_CAPITAL conf=65% price=$162.55 cuenta U15513057 cuenta U15513057 | USD $106.02 + 0% de EUR €5.49 @1.08 → utilizable $106.02
+11|forgeos | [AutoExecute] GILD → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] GILD price-source=rest $162.69 (EODHD-REST)
+11|forgeos | [AutoExecute] GILD → precio: $162.69 (EODHD-REST)
+11|forgeos | [ProStrategy] GILD: US_LISTED 09:58 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROS
+11|forgeos | [History] GILD: EODHD directo (191 barras)
+11|forgeos | [Signal] GILD BUY agents=MOMENTUM conf=65%
+11|forgeos | [Capital] GILD USD → U15513057 cashUSD=$106.02
+11|forgeos | [Signal] GILD: SIGNAL_NO_CAPITAL conf=65% price=$162.69 cuenta U15513057 cuenta U15513057 | USD $106.02 + 0% de EUR €5.49 @1.08 → utilizable $106.02
+11|forgeos | [AutoExecute] GILD → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] GILD price-source=rest $162.38 (EODHD-REST)
+11|forgeos | [AutoExecute] GILD → precio: $162.38 (EODHD-REST)
+11|forgeos | [ProStrategy] GILD: US_LISTED 10:02 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROS
+11|forgeos | [History] GILD: EODHD directo (191 barras)
+11|forgeos | [Signal] GILD BUY agents=MOMENTUM conf=65%
+11|forgeos | [Capital] GILD USD → U15513057 cashUSD=$106.02
+11|forgeos | [Signal] GILD: SIGNAL_NO_CAPITAL conf=65% price=$162.38 cuenta U15513057 cuenta U15513057 | USD $106.02 + 0% de EUR €5.49 @1.08 → utilizable $106.02
+11|forgeos | [AutoExecute] GILD → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] GILD price-source=rest $161.64 (EODHD-REST)
+11|forgeos | [AutoExecute] GILD → precio: $161.64 (EODHD-REST)
+11|forgeos | [ProStrategy] GILD: US_LISTED 10:06 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROS
+11|forgeos | [History] GILD: EODHD directo (191 barras)
+11|forgeos | [ProStrategy] GILD: ninguna señal (USA_OPEN) evaluadas=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROSS,USA_TREND_FOLLOWING,USA_INVERSE_HS,USA_DOUBLE_BOTTOM,USA_EARNI
+11|forgeos | [AutoExecute] GILD → obteniendo precio (EODHD-WS/EU REST/Alpaca)…
+11|forgeos | [Universe] GILD price-source=rest $161.60 (EODHD-REST)
+11|forgeos | [AutoExecute] GILD → precio: $161.60 (EODHD-REST)
+11|forgeos | [ProStrategy] GILD: US_LISTED 10:10 America/New_York usPhase=REGULAR strategyPhase=USA_OPEN forge=USA_REGULAR eligible=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROS
+11|forgeos | [History] GILD: EODHD directo (191 barras)
+11|forgeos | [ProStrategy] GILD: ninguna señal (USA_OPEN) evaluadas=[USA_GAP_AND_GO,USA_MOMENTUM_PRIMERA_HORA,USA_VWAP_BOUNCE,USA_REVERSAL_OVERSOLD,USA_EODHD_MOMENTUM,USA_BB_OVERSOLD,USA_MACD_CROSS,USA_TREND_FOLLOWING,USA_INVERSE_HS,USA_DOUBLE_BOTTOM,USA_EARNI
+
+=== TRAZA GILD en broker ===
+18|ibkr-br | INFO:     127.0.0.1:40432 - "GET /api/ibkr/price/GILD?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:56712 - "GET /api/ibkr/market-data?symbol=GILD&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:56680 - "GET /api/ibkr/price/GILD?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:40358 - "GET /api/ibkr/market-data?symbol=GILD&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:40322 - "GET /api/ibkr/price/GILD?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:44510 - "GET /api/ibkr/market-data?symbol=GILD&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:38456 - "GET /api/ibkr/price/GILD?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:44510 - "GET /api/ibkr/historical?symbol=GILD&duration=5%20D&barSize=5%20mins&bar=5%20mins&exchange=SMART&currency=USD&secType=STK&useRTH=0 HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:44522 - "GET /api/ibkr/market-data?symbol=GILD&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:44510 - "GET /api/ibkr/price/GILD?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:42724 - "GET /api/ibkr/market-data?symbol=GILD&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:42708 - "GET /api/ibkr/price/GILD?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:60144 - "GET /api/ibkr/market-data?symbol=GILD&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:60114 - "GET /api/ibkr/price/GILD?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:36996 - "GET /api/ibkr/market-data?symbol=GILD&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:37018 - "GET /api/ibkr/price/GILD?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:43988 - "GET /api/ibkr/historical?symbol=GILD&duration=5%20D&barSize=5%20mins&bar=5%20mins&exchange=SMART&currency=USD&secType=STK&useRTH=0 HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:56830 - "GET /api/ibkr/market-data?symbol=GILD&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:57950 - "GET /api/ibkr/market-data?symbol=GILD&exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+18|ibkr-br | INFO:     127.0.0.1:58032 - "GET /api/ibkr/price/GILD?exchange=SMART&currency=USD&secType=STK HTTP/1.1" 200 OK
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

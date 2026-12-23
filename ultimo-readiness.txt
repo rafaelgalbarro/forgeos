@@ -115,7 +115,7 @@ IBKR_CONNECT_TIMEOUT_SECONDS=30
 {
   "dayKey": "2026-12-23",
   "dayStartCapital": 72.6113,
-  "dayPnl": -0.1436999999999955,
+  "dayPnl": -0.14979999999999905,
   "exitsOnly": false,
   "dailyLimitHit": false
 }
@@ -125,7 +125,7 @@ señales registradas=92 cerradas=92 mejoraron=72 → listo=True (requiere ≥20 
 
 === CUENTAS IBKR (efectivo y posiciones) ===
 U15513057 base= EUR NAV= 349.16 Disponible= 234.89 USD= 244.98 EUR= 5.491
-U24225949 base= EUR NAV= 130.97 Disponible= 97.13 USD= 103.72 EUR= 0.00
+U24225949 base= EUR NAV= 130.99 Disponible= 97.13 USD= 103.72 EUR= 0.00
    U24225949 HYDC 2.0 USD coste= 2.0243
    U15513057 GNLN 0.25 USD coste= 42.696
    U15513057 CGBSF 2000.0 USD coste= 0.079049
@@ -138,32 +138,6 @@ U24225949 base= EUR NAV= 130.97 Disponible= 97.13 USD= 103.72 EUR= 0.00
    U24225949 APLT.CVR 300.0 USD coste= 0.0137
 
 === BROKER: último error de Python (Traceback) ===
-779:18|ibkr-br | Traceback (most recent call last):
-18|ibkr-br | Traceback (most recent call last):
-18|ibkr-br |   File "/usr/lib/python3/dist-packages/uvicorn/protocols/http/h11_impl.py", line 403, in run_asgi
-18|ibkr-br |     result = await app(  # type: ignore[func-returns-value]
-18|ibkr-br |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-18|ibkr-br |         self.scope, self.receive, self.send
-18|ibkr-br |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-18|ibkr-br |     )
-18|ibkr-br |     ^
-18|ibkr-br |   File "/usr/lib/python3/dist-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
-18|ibkr-br |     return await self.app(scope, receive, send)
-18|ibkr-br |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-18|ibkr-br |   File "/usr/lib/python3/dist-packages/fastapi/applications.py", line 1133, in __call__
-18|ibkr-br |     await super().__call__(scope, receive, send)
-18|ibkr-br |   File "/usr/lib/python3/dist-packages/starlette/applications.py", line 107, in __call__
-18|ibkr-br |     await self.middleware_stack(scope, receive, send)
-18|ibkr-br |   File "/usr/lib/python3/dist-packages/starlette/middleware/errors.py", line 186, in __call__
-18|ibkr-br |     raise exc
-18|ibkr-br |   File "/usr/lib/python3/dist-packages/starlette/middleware/errors.py", line 164, in __call__
-18|ibkr-br |     await self.app(scope, receive, _send)
-18|ibkr-br |   File "/usr/lib/python3/dist-packages/starlette/middleware/exceptions.py", line 63, in __call__
-18|ibkr-br |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
-18|ibkr-br |   File "/usr/lib/python3/dist-packages/starlette/_exception_handler.py", line 53, in wrapped_app
-18|ibkr-br |     raise exc
-18|ibkr-br |   File "/usr/lib/python3/dist-packages/starlette/_exception_handler.py", line 42, in wrapped_app
-18|ibkr-br |     await app(scope, receive, sender)
 
 === ACCIONES: decisiones recientes del ciclo ===
 11|forgeos | [AutoExecute] IAG → skip (coste): comisiones ida+vuelta 6.77% > 1.50% del importe (orden 88.67 EUR; haría falta ≥ 400 EUR)
@@ -237,16 +211,16 @@ U24225949 base= EUR NAV= 130.97 Disponible= 97.13 USD= 103.72 EUR= 0.00
 17|forgeos | [Scheduler] Ciclos typed completados: 2026-12-23T12:50:48.138Z ok=3 skipped=0 stocks, crypto, forex
 
 === CRIPTO: motor ===
-2026-12-23 12:47:14 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=3 orders=0 held=2 7223ms
-2026-12-23 12:47:36 +00:00: [CryptoEngine] arranque pid=1542973 venue=futures analysis=60000ms exits=5s
-2026-12-23 12:47:49 +00:00: [Kraken/Futures] cycle margin=72.4615 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 shadow=0 held=[PF_LTCUSD:RS_VS_BTC_1H_SHORT:stop_0.48%<0.6%]
-2026-12-23 12:47:50 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=1 orders=0 held=1 12526ms
 2026-12-23 12:48:56 +00:00: [Kraken/Futures] cycle margin=72.4629 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 shadow=0 held=[PF_LTCUSD:RS_VS_BTC_1H_SHORT:stop_0.48%<0.6%]
 2026-12-23 12:48:56 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 held=1 6330ms
 2026-12-23 12:49:56 +00:00: [Kraken/Futures] cycle margin=72.4676 symbols=12 dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=1 orders=0 shadow=0 held=[PF_LTCUSD:RS_VS_BTC_1H_SHORT:stop_0.48%<0.6%]
 2026-12-23 12:49:57 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 held=1 6476ms
 2026-12-23 12:50:57 +00:00: [Kraken/Futures] cycle margin=72.4676 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 shadow=0 held=[PF_LTCUSD:RS_VS_BTC_1H_SHORT:stop_0.44%<0.6%]
 2026-12-23 12:50:57 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 held=1 6632ms
+2026-12-23 12:51:57 +00:00: [Kraken/Futures] cycle margin=72.4636 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 shadow=0 held=[PF_LTCUSD:RS_VS_BTC_1H_SHORT:stop_0.48%<0.6%]
+2026-12-23 12:51:57 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 held=1 6145ms
+2026-12-23 12:52:57 +00:00: [Kraken/Futures] cycle margin=72.4615 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 shadow=0 held=[PF_LTCUSD:RS_VS_BTC_1H_SHORT:stop_0.45%<0.6%]
+2026-12-23 12:52:57 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=1 orders=0 held=1 6348ms
 2026-12-23 12:40:41 +00:00: [CryptoJournal] read failed: Unterminated string in JSON at position 42 (line 1 column 43)
 2026-12-23 12:42:53 +00:00: (node:1541558) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 2026-12-23 12:42:53 +00:00: (Use `node --trace-warnings ...` to show where the warning was created)

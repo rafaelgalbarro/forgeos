@@ -1,0 +1,82 @@
+
+=== GIT ===
+HEAD: 3e276d9 IB: efectivo por divisa y cuenta desde $LEDGER-CashBalance
+GitHub: 3e276d9 IB: efectivo por divisa y cuenta desde $LEDGER-CashBalance
+Commits del servidor que no están en GitHub:
+Commits de GitHub pendientes de desplegar:
+Cambios locales sin commit (sin .forgeos):
+ M package-lock.json
+
+=== PM2 ===
+forgeos-scanner              online   reinicios=74 uptime=143m mem=83MB
+forgeos-alerts               online   reinicios=74 uptime=143m mem=82MB
+forgeos-reports              online   reinicios=59 uptime=143m mem=76MB
+forgeos-forex                stopped  reinicios=6 uptime=0m mem=0MB
+forgeos                      online   reinicios=652 uptime=143m mem=78MB
+forgeos-watchdog             online   reinicios=1 uptime=170383m mem=1MB
+forgeos-scheduler            online   reinicios=146 uptime=143m mem=103MB
+ibkr-broker                  online   reinicios=229 uptime=143m mem=130MB
+forgeos-crypto-engine        online   reinicios=238 uptime=143m mem=77MB
+forgeos-crypto-backtest      stopped  reinicios=0 uptime=0m mem=0MB
+forgeos-eodhd-us-ws          online   reinicios=2484 uptime=143m mem=77MB
+pm2-logrotate                online   reinicios=3 uptime=93782m mem=54MB
+forgeos-forex-bot            online   reinicios=89 uptime=143m mem=76MB
+forgeos-mt5-bridge           online   reinicios=121 uptime=143m mem=3MB
+
+=== BROKER IBKR ===
+conectado= True estado= CONNECTED cuentas= ['U15513057', 'U24225949']
+  error 300 Can't find EId with tickerId:12102
+  error 10089 The required market data packages to access data via API are not subscribed. Depending on exchange requirements you may 
+  error 300 Can't find EId with tickerId:12103
+  error 10089 The required market data packages to access data via API are not subscribed. Depending on exchange requirements you may 
+  error 300 Can't find EId with tickerId:12104
+tiempo de respuesta /status: 38 ms
+
+=== ÚLTIMAS PROPUESTAS IBKR ===
+2026-12-23T14:47:07 REJECTED  BUY  GILD   qty=1.0 lmt=162.6 sl=159.34799999999998 cuenta=U15513057 ibkr=PendingSubmit motivo=IBKR status=PendingSubmit (not Submitted/PreSubmitted/Filled)
+2026-12-23T14:47:04 EXECUTED  BUY  MRK    qty=1.0 lmt=137.96499999999997 sl=135.20569999999998 cuenta=U15513057 ibkr=Filled motivo=
+2026-12-23T14:46:46 EXECUTED  BUY  QCOM   qty=1.0 lmt=163.58999999999997 sl=160.31819999999996 cuenta=U15513057 ibkr=Submitted motivo=
+2026-12-23T14:46:39 EXECUTED  BUY  NVDA   qty=1.0 lmt=135.68 sl=132.9664 cuenta=U15513057 ibkr=Submitted motivo=
+2026-12-02T15:58:29 REJECTED  BUY  SOFI   qty=6.0 lmt=13.925 sl=13.6465 cuenta=U15513057 ibkr=Inactive motivo=202 Order Canceled - reason: [BRACKET_TP id=2635]
+2026-12-02T15:40:24 REJECTED  BUY  OXY    qty=1.0 lmt=56.87 sl=55.7326 cuenta=U24225949 ibkr=Inactive motivo=202 Order Canceled - reason: [BRACKET_TP id=2632]
+2026-12-02T15:40:19 EXECUTED  BUY  NKE    qty=1.0 lmt=35.75 sl=35.035 cuenta=U24225949 ibkr=Filled motivo=
+2026-12-02T15:40:06 REJECTED  BUY  HOOD   qty=1.0 lmt=74.3 sl=72.814 cuenta=U24225949 ibkr=Inactive motivo=IBKR status=Inactive (not Submitted/PreSubmitted/Filled)
+2026-12-02T15:40:03 REJECTED  BUY  PYPL   qty=1.0 lmt=60.325 sl=59.118500000000004 cuenta=U24225949 ibkr=Inactive motivo=202 Order Canceled - reason: [BRACKET_TP id=2623]
+2026-12-02T15:39:59 REJECTED  BUY  C      qty=1.0 lmt=119.745 sl=117.3501 cuenta=U24225949 ibkr=Inactive motivo=IBKR status=Inactive (not Submitted/PreSubmitted/Filled)
+2026-12-02T15:39:57 REJECTED  BUY  SCHW   qty=1.0 lmt=94.065 sl=92.1837 cuenta=U24225949 ibkr=Inactive motivo=202 Order Canceled - reason: [BRACKET_TP id=2617]
+2026-12-02T15:39:54 REJECTED  BUY  WFC    qty=1.0 lmt=82.975 sl=81.31549999999999 cuenta=U24225949 ibkr=Inactive motivo=IBKR status=Inactive (not Submitted/PreSubmitted/Filled)
+
+=== KRAKEN FUTURES ===
+2026-12-23 15:08:10 +00:00: [Kraken/Futures] cycle margin=72.3850 symbols=13 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=7 orders=0 shadow=7
+2026-12-23 15:08:10 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=7 orders=0 held=0 10674ms
+2026-12-23 15:09:10 +00:00: [Kraken/Futures] cycle margin=72.3843 symbols=13 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=7 orders=0 shadow=7
+2026-12-23 15:09:10 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=7 orders=0 held=0 10961ms
+2026-12-23 15:10:10 +00:00: [Kraken/Futures] cycle margin=72.3816 symbols=13 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=7 orders=0 shadow=7
+2026-12-23 15:10:11 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=1s px=1s btc60=1s btcPx=1s signals=7 orders=0 held=0 11016ms
+
+=== PANEL /investment ===
+web: live= True readOnly= False modo= LIVE
+broker: CONNECTED IBKR_LIVE_READ_ONLY error= None
+accountSummary: CONNECTED error= None
+positions: None error= None
+portfolioSummary: CONNECTED error= None
+LIVE_TRADING_ENABLED en .env.local: true
+IBKR_READ_ONLY en .env.local: false
+
+=== ACCIONES: CICLO Y PRE-MERCADO (últimas líneas) ===
+11|forgeos | [Universe] SBUX price-source=rest $104.95 (EODHD-REST)
+11|forgeos | [Universe] MCD price-source=rest $285.24 (EODHD-REST)
+11|forgeos | [Universe] CMG price-source=rest $36.81 (EODHD-REST)
+11|forgeos | [Universe] ULTA price-source=rest $615.36 (EODHD-REST)
+11|forgeos | [Universe] XOM price-source=rest $158.37 (EODHD-REST)
+11|forgeos | [Universe] COP price-source=rest $135.13 (EODHD-REST)
+11|forgeos | [Universe] CVX price-source=rest $208.14 (EODHD-REST)
+11|forgeos | [Universe] SLB price-source=rest $46.29 (EODHD-REST)
+11|forgeos | [Universe] OXY price-source=rest $51.93 (EODHD-REST)
+11|forgeos | [Universe] MPC price-source=rest $364.45 (EODHD-REST)
+11|forgeos | [Universe] PSX price-source=rest $251.04 (EODHD-REST)
+11|forgeos | [Universe] VLO price-source=rest $365.17 (EODHD-REST)
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=0

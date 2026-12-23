@@ -1039,13 +1039,21 @@ case "$ACTION" in
     ibc() { curl -s --max-time 90 "$@" -H "X-Internal-API-Key: $API_KEY" -H 'Content-Type: application/json'; }
     cash() { ibc http://localhost:8002/api/ibkr/account | A="$acct" python3 -c 'import json,os,sys; d=json.load(sys.stdin).get(os.environ["A"],{}); print({k:v.get("value") for k,v in d.items() if k.startswith("CashBalance") or k in ("AvailableFunds","NetLiquidation","TotalCashValue")})'; }
     sec "IB: saldo antes ($acct)"; cash
+    px="$(node -e '
+      const fs=require("fs"); const env={}; for (const l of fs.readFileSync(".env.local","utf8").split("\n")) { const m=/^(MT5_[A-Z_]+)=(.*)$/.exec(l); if (m) env[m[1]]=m[2].replace(/^["\x27]|["\x27]$/g,""); }
+      const base=(env.MT5_BRIDGE_URL||"http://127.0.0.1:8004").replace(/\/$/,""); const h={"X-Bridge-Key":env.MT5_BRIDGE_KEY||""};
+      (async()=>{ const r=await (await fetch(`${base}/resolve?base=EUR_USD`,{headers:h})).json();
+        const a=(await (await fetch(`${base}/symbol?symbol=${encodeURIComponent(r.symbol)}`,{headers:h})).json()).bid;
+        const k=Number(Object.values((await (await fetch("https://api.kraken.com/0/public/Ticker?pair=EURUSD")).json()).result)[0].b[0]);
+        console.error("EUR/USD MT5",a,"Kraken",k); if (a>0.8 && Math.abs(a-k)/k<0.003) console.log(a); })().catch(e=>console.error(e.message));')"
+    [ -n "$px" ] || { echo "sin precio de referencia fiable: no se hace nada"; exit 7; }
     wi=true; mark="/var/www/forgeos/.forgeos/ib-convert-$(date +%F)-$acct"
     if [ "$real" = REAL ]; then
       [ -f "$mark" ] && { echo "ya se hizo un cambio real hoy en $acct: no se repite"; exit 9; }
       wi=false; date -u > "$mark"
     fi
     sec "IB: vender $eur EUR → USD (simulación=$wi)"
-    r="$(ibc -X POST http://localhost:8002/api/ibkr/convert-eur-usd -d "{\"account\":\"$acct\",\"eur\":$eur,\"what_if\":$wi}")"; echo "$r"
+    r="$(ibc -X POST http://localhost:8002/api/ibkr/convert-eur-usd -d "{\"account\":\"$acct\",\"eur\":$eur,\"what_if\":$wi,\"ref_bid\":$px}")"; echo "$r"
     if [ "$wi" = false ] && ! echo "$r" | grep -q '"status":"Filled"'; then echo "NO confirmado como ejecutado: revisar saldo antes de repetir"; fi
     sleep 6; sec "IB: saldo después"; cash
     true

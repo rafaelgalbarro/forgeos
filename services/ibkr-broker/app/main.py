@@ -2797,7 +2797,7 @@ class IBKRClient(EWrapper, EClient):
         log.info("PROTECT %s %s qty=%s SL=%s TP=%s → %s", account, symbol, quantity, sl, tp, result)
         return {"ok": all(r["status"] in IBKR_ACCEPTED_STATUSES for r in result), "oca": oca, "orders": result}
 
-    def convert_eur_to_usd(self, *, account: str, eur: float, what_if: bool = True) -> dict[str, Any]:
+    def convert_eur_to_usd(self, *, account: str, eur: float, what_if: bool = True, ref_bid: float | None = None) -> dict[str, Any]:
         """
         SELL EUR.USD on IDEALPRO (owner request 23/12). Limit 10 pips under the bid, cancelled if it has
         not filled in 45 s, so nothing stays resting. what_if=True only asks IB for margin/commission.
@@ -2808,7 +2808,8 @@ class IBKRClient(EWrapper, EClient):
         pair = get_pair("EURUSD")
         if not pair:
             raise RuntimeError("par EURUSD no definido")
-        quote = self.forex_quote(pair)
+        # ref_bid: live price from another venue when IB serves no EUR.USD quote through the API
+        quote = {"bid": ref_bid} if ref_bid else self.forex_quote(pair)
         bid = float(quote.get("bid") or 0)
         if not 0.8 < bid < 1.6:
             raise RuntimeError(f"sin cotización EUR/USD válida: {quote}")
@@ -3227,6 +3228,7 @@ class ConvertEurUsdRequest(BaseModel):
     account: str = Field(min_length=1, max_length=32)
     eur: float = Field(ge=50, le=1000)
     what_if: bool = True
+    ref_bid: float | None = Field(default=None, gt=0.8, lt=1.6)
 
 
 @app.post("/api/ibkr/convert-eur-usd", dependencies=auth)
@@ -3237,7 +3239,7 @@ def convert_eur_usd(body: ConvertEurUsdRequest):
     if not settings.live_trading_enabled or settings.ibkr_read_only:
         raise HTTPException(423, "Live trading desactivado o IBKR_READ_ONLY")
     try:
-        out = ibkr.convert_eur_to_usd(account=body.account.strip(), eur=body.eur, what_if=body.what_if)
+        out = ibkr.convert_eur_to_usd(account=body.account.strip(), eur=body.eur, what_if=body.what_if, ref_bid=body.ref_bid)
         if not body.what_if:
             audit("FX_CONVERT_EUR_USD", "EURUSD", out)
         return out

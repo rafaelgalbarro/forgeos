@@ -1,0 +1,68 @@
+
+=== GIT ===
+HEAD: 3f440d1 IB: no reiniciar el Gateway mientras espera la aprobación 2FA; acción gateway-persist para guardar la sesión entre reinicios
+GitHub: 3f440d1 IB: no reiniciar el Gateway mientras espera la aprobación 2FA; acción gateway-persist para guardar la sesión entre reinicios
+Commits del servidor que no están en GitHub:
+Commits de GitHub pendientes de desplegar:
+Cambios locales sin commit (sin .forgeos):
+ M package-lock.json
+
+=== PM2 ===
+forgeos-scanner              online   reinicios=66 uptime=3849m mem=89MB
+forgeos-alerts               online   reinicios=66 uptime=3849m mem=89MB
+forgeos-reports              online   reinicios=51 uptime=3849m mem=82MB
+forgeos-forex                stopped  reinicios=6 uptime=0m mem=0MB
+forgeos                      online   reinicios=642 uptime=3849m mem=79MB
+forgeos-watchdog             online   reinicios=1 uptime=170046m mem=1MB
+forgeos-scheduler            online   reinicios=136 uptime=3849m mem=102MB
+ibkr-broker                  online   reinicios=221 uptime=299m mem=115MB
+forgeos-crypto-engine        online   reinicios=227 uptime=3849m mem=84MB
+forgeos-crypto-backtest      stopped  reinicios=0 uptime=0m mem=0MB
+forgeos-eodhd-us-ws          online   reinicios=2476 uptime=3849m mem=84MB
+pm2-logrotate                online   reinicios=3 uptime=93446m mem=49MB
+forgeos-forex-bot            online   reinicios=80 uptime=3849m mem=83MB
+forgeos-mt5-bridge           online   reinicios=120 uptime=3849m mem=3MB
+
+=== BROKER IBKR ===
+conectado= False estado= DISCONNECTED cuentas= ['U24225949']
+tiempo de respuesta /status: 38 ms
+18|ibkr-br | Traceback (most recent call last):
+18|ibkr-br | Traceback (most recent call last):
+18|ibkr-br | Traceback (most recent call last):
+
+=== ÚLTIMAS PROPUESTAS IBKR ===
+2026-12-02T15:58:29 REJECTED  BUY  SOFI   qty=6.0 lmt=13.925 sl=13.6465 cuenta=U15513057 ibkr=Inactive motivo=202 Order Canceled - reason: [BRACKET_TP id=2635]
+2026-12-02T15:40:24 REJECTED  BUY  OXY    qty=1.0 lmt=56.87 sl=55.7326 cuenta=U24225949 ibkr=Inactive motivo=202 Order Canceled - reason: [BRACKET_TP id=2632]
+2026-12-02T15:40:19 EXECUTED  BUY  NKE    qty=1.0 lmt=35.75 sl=35.035 cuenta=U24225949 ibkr=Filled motivo=
+2026-12-02T15:40:06 REJECTED  BUY  HOOD   qty=1.0 lmt=74.3 sl=72.814 cuenta=U24225949 ibkr=Inactive motivo=IBKR status=Inactive (not Submitted/PreSubmitted/Filled)
+2026-12-02T15:40:03 REJECTED  BUY  PYPL   qty=1.0 lmt=60.325 sl=59.118500000000004 cuenta=U24225949 ibkr=Inactive motivo=202 Order Canceled - reason: [BRACKET_TP id=2623]
+2026-12-02T15:39:59 REJECTED  BUY  C      qty=1.0 lmt=119.745 sl=117.3501 cuenta=U24225949 ibkr=Inactive motivo=IBKR status=Inactive (not Submitted/PreSubmitted/Filled)
+2026-12-02T15:39:57 REJECTED  BUY  SCHW   qty=1.0 lmt=94.065 sl=92.1837 cuenta=U24225949 ibkr=Inactive motivo=202 Order Canceled - reason: [BRACKET_TP id=2617]
+2026-12-02T15:39:54 REJECTED  BUY  WFC    qty=1.0 lmt=82.975 sl=81.31549999999999 cuenta=U24225949 ibkr=Inactive motivo=IBKR status=Inactive (not Submitted/PreSubmitted/Filled)
+2026-12-02T15:39:54 EXECUTED  BUY  BAC    qty=1.0 lmt=49.06 sl=48.0788 cuenta=U24225949 ibkr=Filled motivo=
+2026-11-27T08:44:22 EXECUTED  BUY  IAG    qty=2.0 lmt=5.304 sl=5.1567 cuenta=U15513057 ibkr=Filled motivo=
+2026-11-27T08:17:50 EXECUTED  BUY  BBVA   qty=1.0 lmt=22.13 sl=21.6874 cuenta=U15513057 ibkr=Filled motivo=
+2026-11-27T08:17:50 EXECUTED  BUY  SAN    qty=1.0 lmt=10.606 sl=10.39388 cuenta=U15513057 ibkr=Submitted motivo=
+
+=== KRAKEN FUTURES ===
+2026-12-23 09:31:30 +00:00: [Kraken/Futures] cycle margin=72.5130 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=3 orders=0 shadow=3 held=[PF_LTCUSD:TREND_PULLBACK_1H_SHORT:rodaje_24_30]
+2026-12-23 09:31:30 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=3 orders=0 held=1 6942ms
+2026-12-23 09:32:29 +00:00: [Kraken/Futures] cycle margin=72.5096 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=2 orders=0 shadow=2 held=[PF_LTCUSD:TREND_PULLBACK_1H_SHORT:rodaje_24_30]
+2026-12-23 09:32:30 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=2 orders=0 held=1 6234ms
+2026-12-23 09:33:30 +00:00: [Kraken/Futures] cycle margin=72.5151 symbols=12 dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=3 orders=0 shadow=3 held=[PF_LTCUSD:TREND_PULLBACK_1H_SHORT:rodaje_24_30]
+2026-12-23 09:33:30 +00:00: [CryptoEngine] analysis ws=true dataAge 5m=0s px=0s btc60=0s btcPx=0s signals=3 orders=0 held=1 6903ms
+
+=== PANEL /investment ===
+web: live= True readOnly= False modo= LIVE
+broker: DISCONNECTED UNAVAILABLE error= None
+accountSummary: STALE error= IBKR disconnected — skipping account
+positions: None error= None
+portfolioSummary: STALE error= IBKR disconnected — skipping positions
+LIVE_TRADING_ENABLED en .env.local: true
+IBKR_READ_ONLY en .env.local: false
+
+=== ACCIONES: CICLO Y PRE-MERCADO (últimas líneas) ===
+--- preparación ---
+líneas clave: 7
+256 SHA256:2gaCgMA12wglbwm+UeREJRoiXozbzU67AIWa1JXnByM forgeos-github-actions (ED25519)
+codigo_salida=1
